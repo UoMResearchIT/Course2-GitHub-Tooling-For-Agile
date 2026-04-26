@@ -15,7 +15,6 @@ This training lesson is a hackathon for one or more groups of RSEs to put Agile 
 A typical learner for this course is a Research Software Engineer (RSEs), or anyone similar, who develops software for academic research projects. The course is for both software developers (e.g. RSEs) and software Project Managers (e.g. RSE Leaders).
 For each 2-day course event, the participants divide into one or more teams, each consisting of a project manager and 1-4 software developers. Developer and PM roles can be swapped over after day 1.
 
-
 ## Contributing Information
 We welcome all contributions to improve the lesson! Maintainers will do their best to help you if you have any
 questions, concerns, or experience any difficulties along the way.
@@ -64,29 +63,13 @@ The subtree is included for documentation purposes, so contributors do not need 
 
 ## Maintainers
 
-Maintainers of this lesson (in alphabetical order) are:
-
-2025 - now
+Maintainer of this lesson is:
 
 1. [Adina Rahim](https://github.com/Adina-Rahim)
-
-2023 - 2025
-
-1. [Ann Gledson](https://github.com/annannfryingpan)
-2. [Adrian Harwood](https://github.com/aharwood2)
-
-## Course Designers
-
-This is course is designed by:
-
-1. [Ann Gledson](https://github.com/annannfryingpan)
-2. [Adrian Harwood](https://github.com/aharwood2)
 
 ## Contact
 
 If you have any questions, contact current course maintainer [@Adina-Rahim](https://github.com/Adina-Rahim)
-
-
 
 ## License
 Instructional material from this lesson is made available under the
@@ -95,3 +78,7 @@ otherwise noted, example programs and software included as part of this lesson a
 under the [MIT licence][mit-license]. For more information, see [LICENSE.md](LICENSE.md).
 
 [workbench]: https://carpentries.github.io/sandpaper-docs/
+
+## References
+[1] "Agile Methods for RSEs" designed and developed by Ann Gledson and Adrian Harwood (private course material, RSE Department, RIT, University of Manchester)
+[2] "Agile Fundamentals" designed and developed by Adina Rahim 
