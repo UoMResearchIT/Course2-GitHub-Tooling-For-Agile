@@ -65,6 +65,25 @@ git subtree pull --prefix=external/Agile-Fundamentals-Training Agile-Fundamental
 
 The subtree is included for documentation purposes, so contributors do not need to clone the external repo separately. All files under `external/Agile-Fundamentals-Training` can be referenced with relative paths in Markdown.
 
+## 🧩 Course Design & Development
+
+This course is adapted from “Agile Methods for RSE”([see ref]()), which was originally designed for Research Software Engineers (RSEs) within a specific institutional context.
+
+It has been reshaped by [👤 Adina Rahim](https://github.com/Adina-Rahim) to suit non-technical professionals, with a focus on transferable Scrum practices. Institution-specific and coding-based elements have been replaced with a non-technical project to support broader applicability.
+
+The course aligns with the “Agile Fundamentals Course”([see ref]()), which serves as a recommended prerequisite.
+
+This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with support from multiple contributors. See the Contributors section for details.
+
+## 👨‍👩‍👧 Contributors
+
+The following individuals contributed to this course:
+
+- [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131)
+- [Andrew Gait](https://github.com/andrewgait) 
+- [Ann Gledson](https://github.com/AnnAnnFryingPan)
+- Aman Goel
+- Sarah Jaffa
 
 ## Maintainers
 
@@ -85,5 +104,6 @@ under the [MIT licence][mit-license]. For more information, see [LICENSE.md](LIC
 [workbench]: https://carpentries.github.io/sandpaper-docs/
 
 ## References
-[1] "Agile Methods for RSEs" designed and developed by Ann Gledson and Adrian Harwood (private course material, RSE Department, RIT, University of Manchester)
-[2] "Agile Fundamentals" designed and developed by Adina Rahim 
+[1] "Agile Methods for RSEs" designed and developed by _Ann Gledson_ and _Adrian Harwood_ (private course material, RSE Department, RIT, University of Manchester)
+
+[2] "Agile Fundamentals" designed and developed by _Adina Rahim_ 
