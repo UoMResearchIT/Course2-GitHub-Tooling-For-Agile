@@ -73,7 +73,7 @@ It has been reshaped by [👤 Adina Rahim](https://github.com/Adina-Rahim) to su
 
 The course aligns with the “Agile Fundamentals Course”([see ref](#references)), which serves as a recommended prerequisite.
 
-This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with support from multiple contributors. See the Contributors section for details.
+This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with support from multiple contributors. See the [Contributors](#contributors) section for details.
 
 ## 👨‍👩‍👧 Contributors
 
