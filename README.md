@@ -96,12 +96,10 @@ Maintainer of this lesson is:
 If you have any questions, contact current course maintainer [@Adina-Rahim](https://github.com/Adina-Rahim)
 
 ## License
-Instructional material from this lesson is made available under the
-[Creative Commons Attribution][cc-by-human] ([CC BY 4.0][cc-by-legal]) licence. Except where
-otherwise noted, example programs and software included as part of this lesson are made available
-under the [MIT licence][mit-license]. For more information, see [LICENSE.md](LICENSE.md).
+Instructional material from this training course is made available under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
-[workbench]: https://carpentries.github.io/sandpaper-docs/
+For more information, see [LICENSE.md](LICENSE.md).
 
 ## References
 [1] "Agile Methods for RSEs" designed and developed by _Ann Gledson_ and _Adrian Harwood_ (private course material, RSE Department, RIT, University of Manchester)
