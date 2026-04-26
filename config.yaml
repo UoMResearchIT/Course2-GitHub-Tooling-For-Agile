@@ -11,20 +11,20 @@
 carpentry: 'incubator'
 
 # Overall title for pages.
-title: 'Agile methods for RSEs'
+title: 'GitHub Tooling for Agile'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
-created: '2024-01-23'
+created: '2026-04-26'
 
 # Comma-separated list of keywords for the lesson
-keywords: 'agile, scrum, RSE, software, lesson'
+keywords: 'agile, scrum, software, lesson, GitHub, dRTPs'
 
 # Life cycle stage of the lesson
 # possible values: pre-alpha, alpha, beta, stable
 life_cycle: 'stable'
 
 # License of the lesson
-license: 'CC-BY 4.0'
+license: 'CC BY-NC-SA 4.0'
 
 # Link to the source repository for this lesson
 source: 'https://github.com/UoMResearchIT/agile-training-workshop'
@@ -33,7 +33,7 @@ source: 'https://github.com/UoMResearchIT/agile-training-workshop'
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'ann.gledson@manchester.ac.uk'
+contact: 'adina.rahim@manchester.ac.uk'
 
 # Navigation ------------------------------------------------
 #
