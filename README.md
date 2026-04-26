@@ -67,11 +67,11 @@ The subtree is included for documentation purposes, so contributors do not need 
 
 ## 🧩 Course Design & Development
 
-This course is adapted from “Agile Methods for RSE”([see ref]()), which was originally designed for Research Software Engineers (RSEs) within a specific institutional context.
+This course is adapted from “Agile Methods for RSE”([see ref](#references)), which was originally designed for Research Software Engineers (RSEs) within a specific institutional context.
 
 It has been reshaped by [👤 Adina Rahim](https://github.com/Adina-Rahim) to suit non-technical professionals, with a focus on transferable Scrum practices. Institution-specific and coding-based elements have been replaced with a non-technical project to support broader applicability.
 
-The course aligns with the “Agile Fundamentals Course”([see ref]()), which serves as a recommended prerequisite.
+The course aligns with the “Agile Fundamentals Course”([see ref](#references)), which serves as a recommended prerequisite.
 
 This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with support from multiple contributors. See the Contributors section for details.
 
