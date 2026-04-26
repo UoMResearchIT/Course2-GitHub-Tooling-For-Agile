@@ -95,7 +95,6 @@ Instructional material from this training course is made available under the
 For more information, see [LICENSE.md](LICENSE.md).
 
 ## References
-## References
 
 [1] *Agile Methods for RSE*, designed and developed by [Ann Gledson](https://github.com/AnnAnnFryingPan) and [Adrian Harwood](https://github.com/aharwood2) (private course material, RSE Department, RIT, University of Manchester).
 
