@@ -1,5 +1,5 @@
 ---
-title: Learning Objectives
+title: Contributor Code of Conduct
 author: Adina Rahim
 ref: https://docs.carpentries.org/policies/coc/
 date: 2026-04-14
