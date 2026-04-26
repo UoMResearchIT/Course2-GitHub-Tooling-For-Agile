@@ -2,7 +2,13 @@
 
 ## Lesson Description
 ### Purpose
-This training lesson is a hackathon for one or more groups of RSEs to put Agile and Scrum methods into practice with hands-on exercises. These exercises involve working collaboratively in development teams, each with a Scrum Master, to create and improve the front-end of a pet show event planning web application. The emphasis is not on the software produced but the process which is followed and how participants work together. 
+
+This training lesson provides a structured, hands-on introduction to applying Agile and Scrum practices using GitHub. Participants are expected to have completed the one-day prerequisite course *Agile Fundamentals* before attending.
+
+Participants work through the full project lifecycle—from repository setup and backlog creation to sprint planning, development, review, and refinement—using GitHub Issues, Projects, and pull requests to manage work collaboratively.
+
+The focus is not on building a specific software product, but on learning how Agile teams organise, plan, and deliver work effectively using industry-standard tooling and workflows.
+
 
 ### 📚 Learning Objectives
 
@@ -16,8 +22,7 @@ For detailed learning objectives of this course, please refer to [Learning Objec
 4.	Gain familiarity and confidence in agile activities and the key components of iterations.
 
 ### Target Audience
-A typical learner for this course is a Research Software Engineer (RSEs), or anyone similar, who develops software for academic research projects. The course is for both software developers (e.g. RSEs) and software Project Managers (e.g. RSE Leaders).
-For each 2-day course event, the participants divide into one or more teams, each consisting of a project manager and 1-4 software developers. Developer and PM roles can be swapped over after day 1.
+This 1-day course is designed for both technical and non-technical professionals involved in collaborative project delivery using Agile methods. It is suitable for learners who already use GitHub or are planning to adopt it as a project management and collaboration tool within their work environment, across a range of organisational contexts.
 
 ## Contributing Information
 We welcome all contributions to improve the lesson! Maintainers will do their best to help you if you have any
