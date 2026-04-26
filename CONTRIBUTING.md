@@ -1,20 +1,14 @@
+
 ## Contributing
 
-[The Carpentries][cp-site] ([Software Carpentry][swc-site], [Data
-Carpentry][dc-site], and [Library Carpentry][lc-site]) are open source
-projects, and we welcome contributions of all kinds: new lessons, fixes to
-existing material, bug reports, and reviews of proposed changes are all
-welcome.
+This project is open source, and we welcome contributions of all kinds, including new content, improvements to existing material, bug reports, and reviews of proposed changes.
 
-### Contributor Agreement
+## Contributor Agreement
 
-By contributing, you agree that we may redistribute your work under [our
-license](LICENSE.md). In exchange, we will address your issues and/or assess
-your change proposal as promptly as we can, and help you become a member of our
-community. Everyone involved in [The Carpentries][cp-site] agrees to abide by
-our [code of conduct](CODE_OF_CONDUCT.md).
+By contributing, you agree that your work may be redistributed under the [our
+license](LICENSE.md). In return, we aim to review issues and contributions in a timely manner and support contributors in participating in the community. All contributors are expected to follow the project’s code of conduct.
 
-### How to Contribute
+## How to Contribute
 
 The easiest way to get started is to file an issue to tell us about a spelling
 mistake, some awkward wording, or a factual error. This is a good way to
@@ -37,41 +31,23 @@ introduce yourself and to meet some of our community members.
 Note: if you want to build the website locally, please refer to [The Workbench
 documentation][template-doc].
 
-### Where to Contribute
+## Where to Contribute
 
-1. If you wish to change this lesson, add issues and pull requests here.
-2. If you wish to change the template used for workshop websites, please refer
-   to [The Workbench documentation][template-doc].
+If you wish to change this lesson, please submit issues or pull requests in this repository.
 
+If you wish to propose larger structural changes, please discuss them first via an issue or with the course [Maintainer](https://github.com/Adina-Rahim) directly.
 
-### What to Contribute
+## What to Contribute
 
-There are many ways to contribute, from writing new exercises and improving
-existing ones to updating or filling in the documentation and submitting [bug
-reports][issues] about things that do not work, are not clear, or are missing.
-If you are looking for ideas, please see [the list of issues for this
-repository][repo-issues], or the issues for [Data Carpentry][dc-issues],
-[Library Carpentry][lc-issues], and [Software Carpentry][swc-issues] projects.
+Contributions can include new exercises, improvements to explanations, updates to documentation, or bug fixes. If you are unsure what to work on, check the open issues in the repository.
 
-Comments on issues and reviews of pull requests are just as welcome: we are
-smarter together than we are on our own. **Reviews from novices and newcomers
-are particularly valuable**: it's easy for people who have been using these
-lessons for a while to forget how impenetrable some of this material can be, so
-fresh eyes are always welcome.
+Comments on issues and pull requests are also very welcome—feedback from new contributors is especially valuable.
 
-### What *Not* to Contribute
+## What Not to Contribute
 
-Our lessons already contain more material than we can cover in a typical
-workshop, so we are usually *not* looking for more concepts or tools to add to
-them. As a rule, if you want to introduce a new idea, you must (a) estimate how
-long it will take to teach and (b) explain what you would take out to make room
-for it. The first encourages contributors to be honest about requirements; the
-second, to think hard about priorities.
+This project already contains a balanced amount of material for its intended scope. Please consider the impact of adding new content, and whether anything should be removed or replaced.
 
-We are also not looking for exercises or other material that only run on one
-platform. Our workshops typically contain a mixture of Windows, macOS, and
-Linux users; in order to be usable, our lessons must run equally well on all
-three.
+We also aim to support multiple operating systems, so contributions should work across Windows, macOS, and Linux unless otherwise stated.
 
 ### Using GitHub
 
@@ -87,9 +63,6 @@ use [GitHub flow][github-flow] to manage changes:
 5. If you receive feedback, make changes on your desktop and push to your
    branch on GitHub: the pull request will update automatically.
 
-NB: The published copy of the lesson is usually in the `main` branch.
+NB: The published copy of the course is usually in the `main` branch.
 
-Each lesson has a team of maintainers who review issues and pull requests or
-encourage others to do so. The maintainers are community volunteers, and have
-final say over what gets merged into the lesson.
-
+"Maintainers" review contributions and decide what is merged into the project.
