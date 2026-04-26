@@ -3,7 +3,7 @@
 ## Lesson Description
 ### Purpose
 
-This training lesson provides a structured, hands-on introduction to applying Agile and Scrum practices using GitHub. Participants are expected to have completed the one-day prerequisite course *Agile Fundamentals* before attending.
+This training lesson provides a structured, hands-on introduction to applying Agile and Scrum practices using GitHub. Participants are expected to have completed the one-day prerequisite course "*Agile Fundamentals*"([see references section](#references)) before attending.
 
 Participants work through the full project lifecycle—from repository setup and backlog creation to sprint planning, development, review, and refinement—using GitHub Issues, Projects, and pull requests to manage work collaboratively.
 
@@ -48,7 +48,7 @@ This repository includes the full [Agile-Fundamentals-Training](https://github.c
 external/Agile-Fundamentals-Training
 ```
 
-This allows us to reference content from **Agile Fundamentals**(a prerequisite for this course)([see ref](#references))  directly using relative links. The goal is to eliminate duplicate text in this course and instead point to the relevant sections in **Agile Fundamentals Course**, keeping things simple. This approach avoids going over all the details again during this course, which would take more time and risk participants missing the content unique to this course.
+This allows us to reference content from **Agile Fundamentals**(a prerequisite for this course)([see references section](#references))  directly using relative links. The goal is to eliminate duplicate text in this course and instead point to the relevant sections in **Agile Fundamentals Course**, keeping things simple. This approach avoids going over all the details again during this course, which would take more time and risk participants missing the content unique to this course.
 
 ### Updating the Subtree
 
@@ -71,11 +71,11 @@ The subtree is included for documentation purposes, so contributors do not need 
 
 ## 🧩 Course Design & Development
 
-This course is adapted from “Agile Methods for RSE”([see ref](#references)), which was originally designed for Research Software Engineers (RSEs) within a specific institutional context.
+This course is adapted from “Agile Methods for RSE”([see references section](#references)), which was originally designed for Research Software Engineers (RSEs) within a specific institutional context.
 
 It has been reshaped by [👤 Adina Rahim](https://github.com/Adina-Rahim) to suit non-technical professionals, with a focus on transferable Scrum practices. Institution-specific and coding-based elements have been replaced with a non-technical project to support broader applicability.
 
-The course aligns with the “Agile Fundamentals Course”([see ref](#references)), which serves as a recommended prerequisite.
+The course aligns with the “Agile Fundamentals Course”([see references section](#references)), which serves as a recommended prerequisite.
 
 This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with support from multiple contributors. See the [Contributors](#contributors) section for details.
 
