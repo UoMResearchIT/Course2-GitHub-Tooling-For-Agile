@@ -1,4 +1,4 @@
-# Agile Methods for RSEs
+# GitHub Tooling for Agile
 
 ## Lesson Description
 ### Purpose
