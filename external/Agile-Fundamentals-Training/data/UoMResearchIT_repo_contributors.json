@@ -1,0 +1,2804 @@
+{
+    "extant": [
+        "tmc101"
+    ],
+    "eXegis": [
+        "gruel",
+        "Jonathan3145",
+        "hainesr"
+    ],
+    "eye-tracking-data-analysis-app": [
+        "robdunne-uom"
+    ],
+    "bb-data-viz": [
+        "robdunne-uom"
+    ],
+    "etekkatho-weblog-analysis": [
+        "robdunne-uom"
+    ],
+    "etekkatho-content-wrapper": [
+        "robdunne-uom"
+    ],
+    "mag-demaa": [
+        "robdunne-uom"
+    ],
+    "PMApp": [
+        "cipri-tom"
+    ],
+    "JNAvis": [
+        "louiselever"
+    ],
+    "Omeka-custom-themes": [
+        "TheresaTeng",
+        "louiselever"
+    ],
+    "software-installation-guides": [
+        "gcapes"
+    ],
+    "omeka-image-display": [
+        "TLATER"
+    ],
+    "mnemosyne": [
+        "TLATER",
+        "hainesr"
+    ],
+    "DaltonNuclearReactorSimulator": [
+        "ben-playgen",
+        "coldridj",
+        "jackcannon",
+        "agirisken",
+        "louiselever",
+        "jallsopp"
+    ],
+    "etekkatho-medical-library": [
+        "robdunne-uom"
+    ],
+    "OntologyEncyclopaedia": [
+        "nogradiadam"
+    ],
+    "et-scrape-british-council-resources": [
+        "robdunne-uom"
+    ],
+    "OmekaCustomTheme-Avantgarde": [
+        "TheresaTeng",
+        "louiselever"
+    ],
+    "OmekaCustomTheme-BigStuff": [
+        "TheresaTeng",
+        "louiselever"
+    ],
+    "OmekaCustomTheme-Rhythm": [
+        "TheresaTeng",
+        "louiselever"
+    ],
+    "OmekaCustomTheme-ThanksRoy": [
+        "TheresaTeng"
+    ],
+    "OmekaCustomTheme-Emiglio": [
+        "TheresaTeng"
+    ],
+    "data-vis-truthiness-hurts": [
+        "louiselever"
+    ],
+    "latex-thesis-template": [
+        "gcapes",
+        "tombishop1"
+    ],
+    "latex-course": [
+        "gcapes",
+        "tombishop1",
+        "longr"
+    ],
+    "tweepy_stream": [
+        "louiselever"
+    ],
+    "git-course": [
+        "gcapes",
+        "apawlik"
+    ],
+    "MATLAB-online-exercises": [
+        "gcapes"
+    ],
+    "Github_Tutorial": [
+        "nseidle",
+        "mhord",
+        "wbadry"
+    ],
+    "OmekaPluginModification": [
+        "TheresaTeng"
+    ],
+    "nushop": [
+        "robdunne-uom",
+        "AnjaLeBlanc"
+    ],
+    "DropInInfo": [
+        "Josh-Woodcock",
+        "SC-C",
+        "AnjaLeBlanc",
+        "Jay-Crosbie"
+    ],
+    "TARGET": [
+        "AnjaLeBlanc",
+        "robdunne-uom"
+    ],
+    "r-tidyverse-intro": [
+        "mawds",
+        "rgaiacs",
+        "naupaka",
+        "sritchie73",
+        "fmichonneau",
+        "griffinp",
+        "tomwright01",
+        "abought",
+        "hdashnow",
+        "ateucher",
+        "abbycabs",
+        "maxim-belkin",
+        "aammd",
+        "mkuzak",
+        "rmcd1024",
+        "aaren",
+        "gcapes",
+        "bkatiemills",
+        "remi-daigle",
+        "claresloggett",
+        "kbroman",
+        "katrinleinweber",
+        "nfaux",
+        "wking",
+        "jcoliver",
+        "tem11010",
+        "jdblischak",
+        "jrnold",
+        "ktoddbrown",
+        "liz-is"
+    ],
+    "MyLevureTest": [],
+    "paragait": [],
+    "paragait-docker": [
+        "gruel"
+    ],
+    "OmekaCustomTheme-ThanksRoy-Mummies": [
+        "louiselever"
+    ],
+    "DemPower": [],
+    "target-data": [
+        "AnjaLeBlanc",
+        "robdunne-uom"
+    ],
+    "DialecticsOfModernityMD": [
+        "FBilliani",
+        "SilviaCol",
+        "louiselever",
+        "Laura-pennacchietti",
+        "gianmancosu",
+        "PhilBradbury"
+    ],
+    "ManUniCast": [
+        "aharwood2",
+        "AnjaLeBlanc",
+        "douglowe"
+    ],
+    "Sphinx-Template": [
+        "gruel"
+    ],
+    "wads-wagtail": [
+        "louiselever",
+        "Josh-Woodcock",
+        "AnnieZQH",
+        "BenitoMatischen",
+        "Tianyue-Jin",
+        "fherreazcue"
+    ],
+    "wagtail-studiorum": [
+        "Josh-Woodcock",
+        "louiselever"
+    ],
+    "feynman-vr-demo": [
+        "Josh-Woodcock"
+    ],
+    "vr-interaction-demos": [
+        "Josh-Woodcock"
+    ],
+    "PROCAS2-Collator": [
+        "ajerrison-manchester"
+    ],
+    "MLM-DialectsOfKurdish": [
+        "ajerrison-manchester"
+    ],
+    "MLM-JournalDB": [
+        "ajerrison-manchester"
+    ],
+    "MLM-RomaniProject": [
+        "ajerrison-manchester"
+    ],
+    "MLM-DialectsOfArabic": [
+        "ajerrison-manchester"
+    ],
+    "HamiltonPapers": [
+        "ddenison-man",
+        "ChristineWallis",
+        "TinoOudesluijs",
+        "cassieulph",
+        "nuriyabo",
+        "Emmadk",
+        "alexmcloughlin",
+        "michaelgfalk",
+        "sadiebarlow",
+        "gcm18th",
+        "Josh-Woodcock"
+    ],
+    "wads-wagtail-apps": [
+        "Josh-Woodcock"
+    ],
+    "wagtail-darfur": [
+        "louiselever"
+    ],
+    "JAC_HL7": [
+        "AnjaLeBlanc"
+    ],
+    "BBC-CAKE-data-analysis": [
+        "Josh-Woodcock",
+        "mawds"
+    ],
+    "RG11image": [
+        "mawds"
+    ],
+    "course_feedback_analysis": [
+        "mawds"
+    ],
+    "RI_Theme": [],
+    "ReadyWater": [
+        "AnjaLeBlanc",
+        "ngnair"
+    ],
+    "bbc_data_plotly": [
+        "Josh-Woodcock",
+        "louiselever"
+    ],
+    "MathematicaTeachingMaterial_Revised": [
+        "SC-C"
+    ],
+    "python-novice-inflammation": [
+        "rgaiacs",
+        "tbekolay",
+        "valentina-s",
+        "abostroem",
+        "PBarmby",
+        "fmichonneau",
+        "abought",
+        "DamienIrving",
+        "abbycabs",
+        "dstndstn",
+        "gruel",
+        "gcapes",
+        "drlabratory",
+        "nsoranzo",
+        "aaren",
+        "tobyhodges",
+        "wking",
+        "bkatiemills",
+        "janetriley",
+        "leyder",
+        "zonca",
+        "QuLogic",
+        "jhamrick",
+        "mkcor",
+        "jdblischak",
+        "ethanwhite",
+        "benlaken",
+        "adamobeng",
+        "lonsbio",
+        "pbanaszkiewicz"
+    ],
+    "RSE4DataScience18": [
+        "hainesr",
+        "jamespjh",
+        "markdturner",
+        "martintoreilly",
+        "rosafilgueira",
+        "staeiou",
+        "valentina-s",
+        "akrause2014",
+        "agbeltran",
+        "ma595",
+        "TomRedfern",
+        "jakevdp",
+        "sdowsland",
+        "mawds",
+        "heikomuller",
+        "tpetricek",
+        "choldgraf",
+        "js947",
+        "sanazjb"
+    ],
+    "cityverve_parisio": [
+        "mawds"
+    ],
+    "etekkatho-website": [
+        "robdunne-uom"
+    ],
+    "python-advanced-jupyter": [
+        "gruel",
+        "AnnAnnFryingPan",
+        "gcapes"
+    ],
+    "decmt-exploreCytokines": [
+        "mawds"
+    ],
+    "LinguaSnapp-Distribution-Mobile": [
+        "ajerrison-manchester",
+        "aharwood2"
+    ],
+    "3d-printing_matlab_kao": [
+        "gcapes"
+    ],
+    "training": [
+        "gcapes"
+    ],
+    "2018-07-03-manchester": [
+        "rgaiacs",
+        "wking",
+        "fmichonneau",
+        "abbycabs",
+        "anenadic",
+        "willingc",
+        "gdevenyi",
+        "gcapes",
+        "pbanaszkiewicz",
+        "jduckles",
+        "lexnederbragt",
+        "maneesha",
+        "drlabratory",
+        "ethanwhite",
+        "andreww",
+        "DamienIrving",
+        "lmichael107",
+        "jiffyclub",
+        "dlebauer",
+        "konrad",
+        "vahtras",
+        "PBarmby",
+        "tomwright01",
+        "tracykteal",
+        "neon-ninja",
+        "widdowquinn",
+        "abought",
+        "stopfstedt",
+        "Spaxe",
+        "mckays630"
+    ],
+    "Linguasnapp-Web": [
+        "ajerrison-manchester"
+    ],
+    "jobarray_markjohnston": [
+        "gcapes"
+    ],
+    "decmt-biscay-load": [
+        "mawds"
+    ],
+    "WebAccessabilityChapter": [
+        "hainesr"
+    ],
+    "D-Portal": [
+        "xriss",
+        "notshi",
+        "Mattdevinit",
+        "andylolz",
+        "caprenter"
+    ],
+    "decmt-shiny-proxy": [
+        "mawds"
+    ],
+    "carpentries-manchester": [
+        "anenadic",
+        "fbacall",
+        "PhilReedData",
+        "gcapes",
+        "dependabot[bot]"
+    ],
+    "RSE18-shiny-workshop": [
+        "mawds"
+    ],
+    "britain-breathing-app": [
+        "robdunne-uom"
+    ],
+    "britain-breathing-app-1": [
+        "Josh-Woodcock",
+        "robdunne-uom"
+    ],
+    "PROCAS2-VolparaFunctions": [
+        "ajerrison-manchester"
+    ],
+    "binwang-matlab": [
+        "gcapes"
+    ],
+    "DialecticsOfModernityGraph": [
+        "louiselever",
+        "Josh-Woodcock",
+        "PhilBradbury"
+    ],
+    "brazil-breathing-app": [
+        "Josh-Woodcock",
+        "robdunne-uom"
+    ],
+    "interaction-data-visualisation-tool": [
+        "Josh-Woodcock",
+        "dependabot[bot]"
+    ],
+    "RSE18-shiny-workshop-materials": [
+        "mawds"
+    ],
+    "Linguasnapp-WebService": [],
+    "Linguasnapp-Database": [],
+    "conversions": [
+        "gcapes"
+    ],
+    "wagtail-example": [],
+    "decmt-react-viz": [
+        "mawds"
+    ],
+    "OmekaCustomTheme-Bootstrap-UoM": [
+        "Daniel-KM",
+        "gsbodine",
+        "regan008",
+        "SC-C"
+    ],
+    "MathematicaTeachingMaterials": [
+        "SC-C"
+    ],
+    "r-day-workshop": [
+        "mawds",
+        "rgaiacs",
+        "naupaka",
+        "sritchie73",
+        "fmichonneau",
+        "griffinp",
+        "tomwright01",
+        "hdashnow",
+        "abought",
+        "ateucher",
+        "abbycabs",
+        "maxim-belkin",
+        "aammd",
+        "mkuzak",
+        "rmcd1024",
+        "aaren",
+        "bkatiemills",
+        "gcapes",
+        "remi-daigle",
+        "claresloggett",
+        "kbroman",
+        "katrinleinweber",
+        "nfaux",
+        "wking",
+        "jdblischak",
+        "tem11010",
+        "jcoliver",
+        "jrnold",
+        "tbekolay",
+        "liz-is"
+    ],
+    "r-shiny-course": [
+        "mawds"
+    ],
+    "r-shiny-course-materials": [
+        "mawds"
+    ],
+    "wagtail-n8cir": [
+        "louiselever",
+        "Josh-Woodcock",
+        "merrygoat"
+    ],
+    "wagtail-darfur-visualisations": [],
+    "twidata-code": [
+        "ianhinder",
+        "martinherrerias"
+    ],
+    "r-tidyverse-digital-humanities": [
+        "mawds",
+        "rgaiacs",
+        "naupaka",
+        "sritchie73",
+        "fmichonneau",
+        "griffinp",
+        "tomwright01",
+        "hdashnow",
+        "abought",
+        "ateucher",
+        "abbycabs",
+        "maxim-belkin",
+        "aammd",
+        "mkuzak",
+        "rmcd1024",
+        "aaren",
+        "bkatiemills",
+        "gcapes",
+        "remi-daigle",
+        "claresloggett",
+        "kbroman",
+        "katrinleinweber",
+        "nfaux",
+        "wking",
+        "jdblischak",
+        "tem11010",
+        "jcoliver",
+        "jrnold",
+        "tbekolay",
+        "liz-is"
+    ],
+    "RIT_blog": [
+        "Josh-Woodcock"
+    ],
+    "whatsapp-scraper": [
+        "Josh-Woodcock"
+    ],
+    "twidata-results": [
+        "ianhinder"
+    ],
+    "decmt-cbioportal-dataload": [
+        "mawds"
+    ],
+    "TestMultiNodeMath": [
+        "ianhinder"
+    ],
+    "TARGET-extract": [
+        "mawds"
+    ],
+    "TARGET-convert": [
+        "mawds"
+    ],
+    "HAMParser": [
+        "ddenison-man"
+    ],
+    "emep-ctm": [
+        "avaldebe",
+        "gitpeterwind",
+        "andagit"
+    ],
+    "vcf2maf": [
+        "ckandoth",
+        "jjgao",
+        "mawds",
+        "qwangmsk",
+        "mattions",
+        "alexpenson",
+        "OvoiDs",
+        "adamstruck",
+        "inodb",
+        "ShwetaCh"
+    ],
+    "EAV-base": [],
+    "WRF": [
+        "davegill",
+        "dudhia",
+        "weiwangncar",
+        "SGPeckham",
+        "jamiebresch",
+        "mkavulich",
+        "TomBlack-NOAA",
+        "llpcarson",
+        "smileMchen",
+        "xinzhang8noaa",
+        "kkeene44",
+        "huangwei5934",
+        "kwman44",
+        "mgduda",
+        "liujake",
+        "stacywalters",
+        "barlage",
+        "bonnland",
+        "joeolson42",
+        "cenlinhe",
+        "gthompsnWRF",
+        "matzegoebel",
+        "kayeekayee",
+        "jordanschnell",
+        "twjuliano",
+        "pedro-jm",
+        "graupely",
+        "MicroTed",
+        "saneku",
+        "ravanah"
+    ],
+    "decmt-shiny-docs": [
+        "mawds"
+    ],
+    "BrazilBreathingWebsite": [
+        "Josh-Woodcock"
+    ],
+    "brazil-breathing-website": [
+        "nicolas-van",
+        "Josh-Woodcock",
+        "pedromatosb"
+    ],
+    "giulio-camillo-vr": [
+        "OscarSeip",
+        "Josh-Woodcock"
+    ],
+    "WPS": [
+        "mgduda",
+        "davegill",
+        "jimbresch",
+        "weiwangncar",
+        "kkeene44",
+        "prasanthvkrishna",
+        "Fergui",
+        "powersjg",
+        "gthompsnWRF",
+        "twjuliano",
+        "ozanmert",
+        "smileMchen",
+        "douglowe",
+        "kwadrat"
+    ],
+    "matlab-wentao": [
+        "gcapes"
+    ],
+    "2019-02-21-manchester": [
+        "rgaiacs",
+        "fmichonneau",
+        "wking",
+        "maxim-belkin",
+        "abbycabs",
+        "anenadic",
+        "katrinleinweber",
+        "willingc",
+        "maneesha",
+        "tracykteal",
+        "pbanaszkiewicz",
+        "jduckles",
+        "gdevenyi",
+        "lexnederbragt",
+        "mkcor",
+        "ErinBecker",
+        "ethanwhite",
+        "drlabratory",
+        "andreww",
+        "DamienIrving",
+        "gcapes",
+        "lmichael107",
+        "jiffyclub",
+        "jsta",
+        "abought",
+        "tomwright01",
+        "PBarmby",
+        "vahtras",
+        "konrad",
+        "mawds"
+    ],
+    "wagtail-carbonates": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "2019-05-09-manchester": [
+        "rgaiacs",
+        "fmichonneau",
+        "wking",
+        "maxim-belkin",
+        "abbycabs",
+        "anenadic",
+        "katrinleinweber",
+        "willingc",
+        "maneesha",
+        "tracykteal",
+        "pbanaszkiewicz",
+        "jduckles",
+        "gdevenyi",
+        "lexnederbragt",
+        "mkcor",
+        "ErinBecker",
+        "ethanwhite",
+        "gcapes",
+        "drlabratory",
+        "andreww",
+        "DamienIrving",
+        "lmichael107",
+        "jiffyclub",
+        "jsta",
+        "abought",
+        "tomwright01",
+        "PBarmby",
+        "vahtras",
+        "konrad",
+        "mawds"
+    ],
+    "wagtail-urban-observatory": [
+        "louiselever",
+        "AnnAnnFryingPan",
+        "Josh-Woodcock"
+    ],
+    "EMEP_Development_Code": [
+        "douglowe"
+    ],
+    "infra-slides": [
+        "dnisbet"
+    ],
+    "infra-scripts": [
+        "georgel99"
+    ],
+    "FOCA": [
+        "aharwood2",
+        "maczokni"
+    ],
+    "Xamarin-PrototypeX1": [
+        "aharwood2"
+    ],
+    "info-services": [
+        "louiselever",
+        "AnjaLeBlanc"
+    ],
+    "wagtail-climatebudget": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "PICo-InputData": [
+        "ianhinder"
+    ],
+    "aristeidis": [
+        "gcapes"
+    ],
+    "PICo-SimControl": [
+        "ianhinder"
+    ],
+    "wagtail-brain-imaging": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "DotNet-Research-IT-Core": [
+        "aharwood2",
+        "ajerrison-manchester"
+    ],
+    "PACTApp": [
+        "aharwood2"
+    ],
+    "EMEP_Operational_Scripts": [
+        "douglowe"
+    ],
+    "MinervaImages": [
+        "TheresaTeng"
+    ],
+    "wagtail-ansible-playbooks": [
+        "Josh-Woodcock"
+    ],
+    "EAV-SQL": [],
+    "lab-manual": [
+        "hainesr"
+    ],
+    "wagtail-wrf": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "EAVTestApp": [],
+    "InMemoryDataAdapter": [],
+    "DialecticsOfModernityGraph-live": [
+        "Josh-Woodcock",
+        "louiselever",
+        "PhilBradbury"
+    ],
+    "MindTheRisk": [
+        "aapaolaza"
+    ],
+    "RSESkillsGraph": [
+        "ianhinder",
+        "iancottam",
+        "AnjaLeBlanc",
+        "dependabot[bot]",
+        "aharwood2",
+        "rowleya",
+        "TheresaTeng",
+        "ajerrison-manchester",
+        "hainesr",
+        "SJaffa",
+        "PhilBradbury",
+        "OliverWoolland",
+        "louiselever",
+        "AnnAnnFryingPan",
+        "Adina-Rahim",
+        "Scottan",
+        "CatherineMcGuire",
+        "awaisk0",
+        "gcapes",
+        "DrJonnyT",
+        "AbbyGavin",
+        "emmasimp",
+        "cjfullerton",
+        "nigeldgreen",
+        "Josh-Woodcock",
+        "jiawu-2",
+        "sinnottj-rse",
+        "nimpo",
+        "fherreazcue",
+        "martinherrerias"
+    ],
+    "hermesv3_gr": [
+        "carlestena"
+    ],
+    "TARN_ISS_Calculator": [
+        "aharwood2"
+    ],
+    "OmekaTheme-BigStuffHRL": [],
+    "cinema-user-review-scraper": [
+        "Josh-Woodcock"
+    ],
+    "MuSTEM": [
+        "HamishGBrown",
+        "douglowe",
+        "xjtuwj"
+    ],
+    "MuSTEM5.3_PGIcommunity19.4": [
+        "domuhe",
+        "douglowe"
+    ],
+    "BritainBreathing-XFRehash": [
+        "aharwood2"
+    ],
+    "staged-recipes": [
+        "ocefpaf",
+        "jakirkham",
+        "scopatz",
+        "bgruening",
+        "isuruf",
+        "chrisburr",
+        "pmlandwehr",
+        "sodre",
+        "synapticarbors",
+        "cbrueffer",
+        "jan-janssen",
+        "marcelotrevisani",
+        "mariusvniekerk",
+        "sannykr",
+        "CJ-Wright",
+        "beckermr",
+        "looooo",
+        "pelson",
+        "dbast",
+        "xhochy",
+        "djsutherland",
+        "MathiasHaudgaard",
+        "CurtLH",
+        "dpryan79",
+        "johanneskoester",
+        "mwcraig",
+        "ericdill",
+        "carlodri",
+        "notestaff",
+        "duncanmmacleod"
+    ],
+    "calm_pipe_analysis": [
+        "AnnAnnFryingPan"
+    ],
+    "BrazilBreathing-XFRehash": [
+        "aharwood2"
+    ],
+    "prismatic": [
+        "apryor6",
+        "lerandc",
+        "thomasaarholt",
+        "douglowe",
+        "ialxn",
+        "cophus",
+        "prism-em"
+    ],
+    "ELOPER": [
+        "aharwood2"
+    ],
+    "AMICO": [
+        "daducci",
+        "davidrs06",
+        "mdesco",
+        "dicemt",
+        "steelec",
+        "samuelstjean",
+        "tomwright01",
+        "arnaudbore",
+        "cfhammill",
+        "anbai106",
+        "kohske",
+        "octomike",
+        "cookpa",
+        "annaauria",
+        "fullbat"
+    ],
+    "TestStorageConnect": [
+        "aharwood2",
+        "ajerrison-manchester"
+    ],
+    "MinervaLiveLandingPage": [],
+    "turing_air_quality_scratch": [
+        "douglowe",
+        "AnnAnnFryingPan"
+    ],
+    "CIN_CITY": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "MetPy": [
+        "dopplershift",
+        "jrleeman",
+        "jthielen",
+        "zbruick",
+        "lesserwhirls",
+        "ahaberlie",
+        "kpozsonyi",
+        "tjwixtrom",
+        "kgoebber",
+        "sgdecker",
+        "eliteuser26",
+        "akrherz",
+        "mwilson14",
+        "deeplycloudy",
+        "leouieda",
+        "ShawnMurd",
+        "WEP11",
+        "bryanguarente",
+        "mmorello1",
+        "abkenyon",
+        "Meteodan",
+        "jjhelmus",
+        "JoyMonteiro",
+        "lsterzinger",
+        "mjames-upc",
+        "tsupinie",
+        "kstilwell",
+        "asselapathirana",
+        "brianmapes",
+        "dennissergeev"
+    ],
+    "CAPECode": [
+        "ianhinder",
+        "am-thyst"
+    ],
+    "start_jupyter_cm": [
+        "francisco-dlp",
+        "ericpre",
+        "douglowe"
+    ],
+    "HearX-www-container": [
+        "aapaolaza",
+        "ajerrison-manchester"
+    ],
+    "HearX-data-server": [
+        "aapaolaza",
+        "ajerrison-manchester"
+    ],
+    "AgroDoc": [
+        "aharwood2",
+        "PBarnby"
+    ],
+    "BBWebpage": [
+        "pedromatosb"
+    ],
+    "SleepOT": [
+        "aharwood2"
+    ],
+    "BasicGitTutorial": [
+        "ianhinder"
+    ],
+    "OmekaCustomeTheme-ThanksRoy2.5.1": [],
+    "mine-the-gaps": [
+        "AnnAnnFryingPan",
+        "dependabot[bot]",
+        "douglowe"
+    ],
+    "uomresearchit.github.io-brazil-breathing-site": [
+        "pedromatosb",
+        "Josh-Woodcock"
+    ],
+    "MinervaLanding_Bootstrap": [
+        "anthony-evans"
+    ],
+    "NDTMS4": [
+        "simonlmason",
+        "TheresaTeng",
+        "MichaelVose2",
+        "ajerrison-manchester",
+        "slmason"
+    ],
+    "Minerva-Support-Site-HTML": [
+        "anthony-evans"
+    ],
+    "BackupTopTip": [
+        "ianhinder"
+    ],
+    "2019-11-18-manchester": [
+        "rgaiacs",
+        "fmichonneau",
+        "wking",
+        "maxim-belkin",
+        "abbycabs",
+        "katrinleinweber",
+        "anenadic",
+        "willingc",
+        "maneesha",
+        "tracykteal",
+        "pbanaszkiewicz",
+        "lexnederbragt",
+        "jduckles",
+        "gdevenyi",
+        "AnnAnnFryingPan",
+        "ErinBecker",
+        "mkcor",
+        "Denubis",
+        "ethanwhite",
+        "drlabratory",
+        "tobyhodges",
+        "jiffyclub",
+        "lmichael107",
+        "DamienIrving",
+        "andreww",
+        "jsta",
+        "abought",
+        "tomwright01",
+        "PBarmby",
+        "vahtras"
+    ],
+    "Minerva_Omeka_Demo_Sites_HTML": [],
+    "Minerva_Omeka_Demo_Site_Common": [],
+    "Minerva_Omeka_Support_Site": [],
+    "wagtail-pericene": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "Minerva_Irish_in_Italy_HTML": [],
+    "Germans_in_Manchester_HTML": [],
+    "sim": [
+        "ianhinder"
+    ],
+    "wagtail-user-guide": [
+        "Josh-Woodcock"
+    ],
+    "CCE": [
+        "ianhinder",
+        "altorapier"
+    ],
+    "Cohere": [
+        "aharwood2",
+        "PBarnby"
+    ],
+    "region-estimators": [
+        "AnnAnnFryingPan",
+        "hainesr"
+    ],
+    "PICo-CSF": [
+        "ianhinder"
+    ],
+    "DRiFT": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "Minerva_Irish_in_Italy_CSSEditor": [],
+    "Minerva_New_Granada_CSSEditor": [],
+    "OmekaCustomTheme-ThanksRoy-NewGranada": [],
+    "Minerva_Manchester_Art_Museum_HTML": [],
+    "WhiskerMan": [
+        "AndreaColinsR"
+    ],
+    "MANSAFT": [
+        "gcapes"
+    ],
+    "shell-programming-course": [
+        "rgaiacs",
+        "fmichonneau",
+        "gvwilson",
+        "maxim-belkin",
+        "douglowe",
+        "abbycabs",
+        "katrinleinweber",
+        "JoaoRodrigues",
+        "twitwi",
+        "pbanaszkiewicz",
+        "mawds",
+        "ErinBecker",
+        "wclose",
+        "mr-c",
+        "jsta",
+        "tracykteal",
+        "neon-ninja",
+        "evanwill",
+        "brownsarahm",
+        "raynamharris",
+        "synesthesiam",
+        "jduckles",
+        "pipitone",
+        "jpallen",
+        "IanLee1521",
+        "brandoncurtis",
+        "anacost",
+        "alee",
+        "josephmje",
+        "remram44"
+    ],
+    "CHaPEL": [
+        "aharwood2",
+        "PhilBradbury",
+        "p71873sl"
+    ],
+    "TARGET-Christie": [
+        "AnjaLeBlanc"
+    ],
+    "MinervaTechGuide": [],
+    "dembase": [
+        "johnrbryant",
+        "markscambary",
+        "jennyongit",
+        "merrygoat"
+    ],
+    "MuSTEM_GPA": [
+        "sinnottj-rse"
+    ],
+    "NCISH": [
+        "TheresaTeng"
+    ],
+    "university-slt-activity-radar-plot": [
+        "louiselever"
+    ],
+    "DialecticsOfModernityWebApp": [
+        "PhilBradbury"
+    ],
+    "Xamarin-App-Center-Test": [
+        "aharwood2"
+    ],
+    "AuthorMatching": [
+        "AnjaLeBlanc",
+        "andreanini"
+    ],
+    "ProGRess-Training-Hub": [
+        "PhilBradbury"
+    ],
+    "Optometry-Dark-Adaptation-Project": [
+        "PhilBradbury"
+    ],
+    "MHS-Proteins-Project": [
+        "PhilBradbury"
+    ],
+    "wads-wagtail-rit": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "RSEAdmin": [
+        "mondus",
+        "willfurnass",
+        "louiselever"
+    ],
+    "Forms-Squared-Shell": [
+        "sebrichards",
+        "aharwood2"
+    ],
+    "StorageConnect": [
+        "aharwood2",
+        "mihai02t",
+        "ajerrison-manchester"
+    ],
+    "BSRBR-RA-Setup": [
+        "PhilBradbury"
+    ],
+    "N1_RMS_migration_to_graphDB_scripts": [
+        "AnnAnnFryingPan"
+    ],
+    "JIAHub": [
+        "TheresaTeng"
+    ],
+    "JIAHubMigration": [
+        "TheresaTeng"
+    ],
+    "JIAHubAdmin": [
+        "TheresaTeng"
+    ],
+    "UoM_AQ_Data_Tools": [
+        "AnnAnnFryingPan",
+        "douglowe"
+    ],
+    "UMCApp": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "Romani_database_webapp": [
+        "AnnAnnFryingPan"
+    ],
+    "SpicerApp": [],
+    "MDS-Essentials": [
+        "aharwood2"
+    ],
+    "BB_EMEP_Ops": [
+        "douglowe"
+    ],
+    "mtex-csf": [
+        "gcapes"
+    ],
+    "turing-bb-analysis": [
+        "AnnAnnFryingPan"
+    ],
+    "PainMonitor": [
+        "aharwood2",
+        "PhilBradbury",
+        "PBarnby"
+    ],
+    "basement-membraneBASE": [
+        "veselink1",
+        "Josh-Woodcock",
+        "ajerrison-manchester"
+    ],
+    "wads-wagtail-app-maps": [
+        "Josh-Woodcock"
+    ],
+    "wads-wagtail-app-quiz": [
+        "Josh-Woodcock"
+    ],
+    "wads-bootswatch": [
+        "thomaspark",
+        "m5o",
+        "frapontillo",
+        "XhmikosR",
+        "jenil",
+        "markhalliwell",
+        "mladenplavsic",
+        "pat270",
+        "louiselever",
+        "electblake",
+        "kedrap",
+        "youngmd",
+        "sethb0",
+        "jochenberger",
+        "dependabot[bot]",
+        "hungryzi",
+        "Panman82",
+        "jonathanhefner",
+        "jaywilliams",
+        "lifeofguenter",
+        "Flokx",
+        "gurudigital",
+        "cvrebert",
+        "zmaril",
+        "tkuther",
+        "robertsoniv",
+        "rwe",
+        "hebbet",
+        "Josh-Woodcock",
+        "HarmvZ"
+    ],
+    "ExposureBee": [
+        "sinnottj-rse"
+    ],
+    "gajjar-matlab-parfor": [
+        "gcapes"
+    ],
+    "Desk-Space-App": [
+        "aharwood2"
+    ],
+    "pandas_twyford": [
+        "gcapes",
+        "AnnAnnFryingPan"
+    ],
+    "FLIGHT": [
+        "afilippone"
+    ],
+    "wagtail": [
+        "gasman",
+        "kaedroho",
+        "thibaudcolas",
+        "jacobtoppm",
+        "BertrandBordage",
+        "mx-moth",
+        "zerolab",
+        "tomdyson",
+        "m1kola",
+        "davecranwell",
+        "lb-",
+        "nealtodd",
+        "spapas",
+        "nimasmi",
+        "allcaps",
+        "ababic",
+        "JoshBarr",
+        "DanielSwain",
+        "wren-hearn",
+        "chosak",
+        "alexgleason",
+        "coredumperror",
+        "atombrella",
+        "tomchristie",
+        "chrxr",
+        "mvantellingen",
+        "benjaoming",
+        "sir-sigurd",
+        "timorieber",
+        "KalobTaulien"
+    ],
+    "wagtail-village-stories": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "ERAapp": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "wads-wagtail-vrmcr": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "SALVE": [
+        "AdieResearch",
+        "aharwood2",
+        "PBarnby",
+        "amangoel185",
+        "PhilBradbury",
+        "BMVC2020"
+    ],
+    "wagtail-coronet": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "Gryphon": [
+        "aharwood2"
+    ],
+    "CORONET": [
+        "oskwys"
+    ],
+    "SiperPortalAdmin": [
+        "TheresaTeng"
+    ],
+    "CCD-Camera-Interface": [
+        "aharwood2"
+    ],
+    "REVISiT": [
+        "PhilBradbury",
+        "rw251"
+    ],
+    "msal-example": [
+        "merrygoat"
+    ],
+    "env_scripting_2021": [
+        "douglowe"
+    ],
+    "eForms-Form2-Issue-Tracker": [
+        "aharwood2"
+    ],
+    "NDEC-App": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "LinguaSnapp-Xamarin-Mobile": [
+        "aharwood2"
+    ],
+    "wagtailcore-test": [
+        "Josh-Woodcock"
+    ],
+    "britain_breathing_ops_inputs": [
+        "douglowe"
+    ],
+    "LanguageCentreLibrary": [
+        "PhilBradbury"
+    ],
+    "wads-wagtail-app-forms": [
+        "Josh-Woodcock"
+    ],
+    "WADS-Wagtail-Dialectics": [
+        "louiselever",
+        "Josh-Woodcock"
+    ],
+    "wads-wagtail-cmm": [
+        "louiselever",
+        "Josh-Woodcock",
+        "CatherineMcGuire",
+        "nigeldgreen",
+        "TheresaTeng"
+    ],
+    "wads-wagtail-CovidRecovery": [
+        "louiselever",
+        "Josh-Woodcock",
+        "TheresaTeng"
+    ],
+    "WellAtBrentX": [
+        "PBarnby",
+        "aharwood2"
+    ],
+    "programming_with_python": [
+        "douglowe",
+        "merrygoat",
+        "AnnAnnFryingPan",
+        "anthony-evans"
+    ],
+    "Manchester-Multi-Rotor": [
+        "aharwood2"
+    ],
+    "wads-wagtail-documentation": [
+        "Josh-Woodcock",
+        "BenitoMatischen",
+        "louiselever",
+        "AnnAnnFryingPan",
+        "merrygoat",
+        "gcapes",
+        "AnnieZQH"
+    ],
+    "freeWake-demo": [
+        "gcapes"
+    ],
+    "LocationLogger": [
+        "aharwood2",
+        "PhilBradbury",
+        "PBarnby"
+    ],
+    "KOKU-Android": [
+        "DaveReason"
+    ],
+    "KOKU-iOS": [
+        "DaveReason"
+    ],
+    "IMuSync": [
+        "ianhinder"
+    ],
+    "SBC-Partsgenie": [
+        "timfur15"
+    ],
+    "wads-carbon-cost": [
+        "louiselever",
+        "TheresaTeng",
+        "Josh-Woodcock",
+        "gcapes",
+        "jonnyhuck"
+    ],
+    "SkinAtlas": [
+        "aharwood2",
+        "PBarnby"
+    ],
+    "Breast-Cancer-App": [
+        "aharwood2",
+        "PBarnby",
+        "PhilBradbury"
+    ],
+    "SBC-Selprom": [
+        "timfur15"
+    ],
+    "SBC-Selenzyme": [
+        "timfur15"
+    ],
+    "forkprint_api": [
+        "jingxuanchen916"
+    ],
+    "forkprint_api_resources": [],
+    "HighFive": [
+        "adevress",
+        "ferdonline",
+        "alkino",
+        "tdegeus",
+        "henryiii",
+        "tristan0x",
+        "matz-e",
+        "acdemiralp",
+        "wolfv",
+        "contre",
+        "tklauser",
+        "alexsavulescu",
+        "mivade",
+        "emmenlau",
+        "kerim371",
+        "JaWSnl",
+        "spacescientist",
+        "marianheil",
+        "guoxiaoyu543",
+        "eudoxos",
+        "plusangel",
+        "tvandera",
+        "tuxu",
+        "sergiorg-hpc",
+        "nritsche",
+        "jrs65",
+        "ptoharia",
+        "nicojahn",
+        "metab0t",
+        "mgeplf"
+    ],
+    "SBC-Combigenie": [
+        "timfur15"
+    ],
+    "SBC-Biochem4j": [],
+    "wagtail-slt-activity": [
+        "louiselever",
+        "Josh-Woodcock",
+        "OliverWoolland"
+    ],
+    "r-shinysender": [
+        "mawds",
+        "martinherrerias"
+    ],
+    "tinydb": [
+        "msiemens",
+        "wearp",
+        "noirbizarre",
+        "jean",
+        "dutchovenbread",
+        "hugovk",
+        "daidai21",
+        "wolfg1969",
+        "graingert",
+        "asmfreak",
+        "mottosso",
+        "lrcusack",
+        "deemson",
+        "ofek",
+        "pylipp",
+        "parkerduckworth",
+        "pjrule",
+        "paul-hammant",
+        "Phiwa",
+        "sserrata",
+        "timgates42",
+        "usmanatron",
+        "vstoykov",
+        "tirkarthi",
+        "rainwoodman",
+        "alshapton",
+        "wuarmin",
+        "benetherington",
+        "bluppfisk",
+        "cemrehancavdar"
+    ],
+    "python-imu-api": [
+        "markfinger"
+    ],
+    "imusync_mdc": [
+        "ianhinder"
+    ],
+    "wads-api-carbon-cost": [
+        "gcapes",
+        "jonnyhuck"
+    ],
+    "MDS-Repository-Template": [
+        "aharwood2"
+    ],
+    "wads-decent-work": [
+        "BenitoMatischen",
+        "louiselever",
+        "Tianyue-Jin",
+        "merrygoat",
+        "nigeldgreen",
+        "Josh-Woodcock"
+    ],
+    "matlab-mex-wesley": [
+        "gcapes"
+    ],
+    "aif-prototyping-workshop": [
+        "mawds"
+    ],
+    "matlab-hamdan-parallel": [
+        "gcapes"
+    ],
+    "PRoMS-test": [
+        "Josh-Woodcock"
+    ],
+    "matlab-compile-for-csf": [
+        "gcapes"
+    ],
+    "SBC-ICE": [],
+    "SBC-K8S": [
+        "timfur15"
+    ],
+    "ivanti-macros": [
+        "merrygoat"
+    ],
+    "wads-african-cities": [
+        "Josh-Woodcock",
+        "louiselever",
+        "nigeldgreen",
+        "Tianyue-Jin",
+        "AnnAnnFryingPan"
+    ],
+    "iCapied-Hub": [
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "iCapied-WebApp": [
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "iCapied-MobileApp": [
+        "PhilBradbury",
+        "aharwood2"
+    ],
+    "ecare_forkprint_extension": [
+        "kkh451",
+        "rishi-ravikumar"
+    ],
+    "wads-nursing-tech": [
+        "louiselever",
+        "TheresaTeng",
+        "Josh-Woodcock",
+        "BenitoMatischen"
+    ],
+    "regressiontests": [
+        "ianhinder"
+    ],
+    "Research-Connection-Tool": [
+        "TheresaTeng",
+        "PBarnby",
+        "ajerrison-manchester"
+    ],
+    "cidar-project": [
+        "douglowe"
+    ],
+    "USMPy": [
+        "merrygoat"
+    ],
+    "Omeka-S-Custom-Theme": [],
+    "geocaret": [
+        "kkh451",
+        "tomjanus"
+    ],
+    "iCaPIED-Interfaces": [
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "CIN-CITY-Distributable": [
+        "aharwood2"
+    ],
+    "mo-community-detection-bipartite": [
+        "hbmanchester",
+        "mawds"
+    ],
+    "r-shinyservice": [
+        "mawds"
+    ],
+    "MDS-Awais-Testing-App": [],
+    "royce-catalogue-utils": [
+        "kkh451"
+    ],
+    "CapX": [
+        "aharwood2",
+        "rowleya",
+        "ianhinder"
+    ],
+    "climate-just": [
+        "richardpkingston"
+    ],
+    "dsh-www": [
+        "richardpkingston"
+    ],
+    "cwl-novice-tutorial-data": [
+        "douglowe",
+        "mr-c"
+    ],
+    "NeMO": [
+        "awaisk0",
+        "PBarnby",
+        "aharwood2"
+    ],
+    "rds_share_database": [
+        "merrygoat"
+    ],
+    "CSTPipe": [
+        "cjfullerton"
+    ],
+    "UM_Operational_Scripts": [
+        "douglowe",
+        "bassettrj"
+    ],
+    "GiantKillers": [
+        "aharwood2"
+    ],
+    "aif_company_finder": [
+        "gcapes",
+        "cjfullerton",
+        "mawds",
+        "emmasimp"
+    ],
+    "Prehab-MobileApp": [
+        "PhilBradbury",
+        "amangoel185",
+        "awaisk0",
+        "PBarnby",
+        "aharwood2"
+    ],
+    "wrf_emep_cwl_workflow": [
+        "douglowe",
+        "OliverWoolland"
+    ],
+    "wads-wagtail-politics-of-equality": [
+        "Josh-Woodcock"
+    ],
+    "EMEP-docker": [
+        "douglowe",
+        "OliverWoolland"
+    ],
+    "wads-wagtail-dshub": [
+        "louiselever",
+        "Josh-Woodcock",
+        "AnnAnnFryingPan"
+    ],
+    "wads-wagtail-thinking-ware": [
+        "AnnieZQH",
+        "BenitoMatischen",
+        "Josh-Woodcock"
+    ],
+    "aif_ai_examples": [
+        "mawds",
+        "gcapes"
+    ],
+    "wrf-docker": [
+        "douglowe",
+        "OliverWoolland",
+        "fherreazcue"
+    ],
+    "aif_cyberliver": [
+        "mawds"
+    ],
+    "CFD-Virtual-Wind-Tunnel": [
+        "aharwood2",
+        "martacamps",
+        "awaisk0"
+    ],
+    "ansible-spack": [
+        "jpellman"
+    ],
+    "REACT-REFLECT": [
+        "PBarnby",
+        "awaisk0",
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "nxctTransfer": [
+        "lundiem"
+    ],
+    "RVM_auditor": [
+        "merrygoat"
+    ],
+    "air-quality-prediciton-galaxy": [
+        "OliverWoolland"
+    ],
+    "OACPv2Changes": [
+        "Lijinyan88",
+        "uom-nilani",
+        "LeoMessen",
+        "tomhigginsuom"
+    ],
+    "wads-wagtail-FHA": [
+        "fherreazcue"
+    ],
+    "wads-sharing-student-projects": [
+        "louiselever",
+        "Josh-Woodcock",
+        "AnnieZQH",
+        "BenitoMatischen"
+    ],
+    "SpanishPlumeAnalysis": [
+        "fherreazcue"
+    ],
+    "RLP-account-matching": [
+        "nigeldgreen"
+    ],
+    "nowcast": [
+        "kkh451"
+    ],
+    "wads-wagtail-proms-website": [
+        "nigeldgreen"
+    ],
+    "slurm-docker": [
+        "ianhinder"
+    ],
+    "aif_business_powerpack": [
+        "gcapes",
+        "mawds",
+        "Adina-Rahim"
+    ],
+    "aif_hazaar": [
+        "cjfullerton",
+        "mawds"
+    ],
+    "rlp_company_match": [
+        "mawds"
+    ],
+    "aif_bbc_topic_modelling": [
+        "gcapes"
+    ],
+    "RIP-docker": [
+        "fherreazcue",
+        "douglowe"
+    ],
+    "nds-hub-mockup": [
+        "fdq09eca",
+        "gisvlasta"
+    ],
+    "RSE-Team-Levelling-Up-Programme": [
+        "aharwood2"
+    ],
+    "cwl-novice-tutorial-owool": [
+        "rgaiacs",
+        "fmichonneau",
+        "gvwilson",
+        "maxim-belkin",
+        "tobyhodges",
+        "mr-c",
+        "gcapes",
+        "abbycabs",
+        "douglowe",
+        "katrinleinweber",
+        "ErinBecker",
+        "JoaoRodrigues",
+        "raynamharris",
+        "zkamvar",
+        "ALuesink",
+        "twitwi",
+        "mawds",
+        "pbanaszkiewicz",
+        "jsta",
+        "stain",
+        "wclose",
+        "orchid00",
+        "bcosc",
+        "neon-ninja",
+        "tracykteal",
+        "evanwill",
+        "brownsarahm",
+        "unode",
+        "AGoetzee",
+        "OliverWoolland"
+    ],
+    "SEEK_Ansible": [
+        "fherreazcue"
+    ],
+    "grass-project-API": [
+        "nigeldgreen"
+    ],
+    "aif_tracker": [
+        "cjfullerton",
+        "mawds"
+    ],
+    "RTP-23_inf_vacc_uptake_data": [
+        "kkh451"
+    ],
+    "RTP-23_inf_vacc_uptake_pub": [
+        "kkh451"
+    ],
+    "grass-project-UI": [
+        "nigeldgreen",
+        "osteer"
+    ],
+    "wads-wagtail-studiorum": [
+        "louiselever",
+        "Josh-Woodcock",
+        "AnnieZQH",
+        "BenitoMatischen",
+        "Tianyue-Jin",
+        "fherreazcue"
+    ],
+    "ghcr-test": [
+        "ianhinder"
+    ],
+    "RTP-23_inf_vacc_uptake_analysis": [
+        "Adina-Rahim",
+        "kkh451"
+    ],
+    "manchester-i-docker": [
+        "OliverWoolland"
+    ],
+    "container-cron": [
+        "OliverWoolland"
+    ],
+    "DisasterPlan": [
+        "LeoMessen",
+        "awaisk0",
+        "PBarnby",
+        "aharwood2"
+    ],
+    "aif_dustid": [
+        "Adina-Rahim",
+        "cjfullerton"
+    ],
+    "OmekaTheme-Birds": [
+        "anthony-evans"
+    ],
+    "docker-introduction-archive": [
+        "rgaiacs",
+        "fmichonneau",
+        "gvwilson",
+        "sstevens2",
+        "ChristinaLK",
+        "dme26",
+        "maxim-belkin",
+        "aturner-epcc",
+        "jcohen02",
+        "abbycabs",
+        "OliverWoolland",
+        "katrinleinweber",
+        "jhidding",
+        "fherreazcue",
+        "ErinBecker",
+        "twitwi",
+        "colinsauze",
+        "mawds",
+        "dmwelch",
+        "pbanaszkiewicz",
+        "unode",
+        "wclose",
+        "mr-c",
+        "jsta",
+        "MCMaurer",
+        "mmalenta",
+        "neon-ninja",
+        "tracykteal",
+        "evanwill",
+        "vinisalazar"
+    ],
+    "ClimateJust_Revamp": [
+        "fdq09eca"
+    ],
+    "mcri-frontend": [
+        "EttoreHector",
+        "EttoreM"
+    ],
+    "DisasterPlan-Backend": [
+        "LeoMessen"
+    ],
+    "mcri-backend": [
+        "EttoreHector",
+        "EttoreM",
+        "OliverWoolland"
+    ],
+    "aif-grafmarine": [
+        "emmasimp"
+    ],
+    "WillTestApp": [
+        "Will-Davies95"
+    ],
+    "wads-wagtail-app-wagtailstreamforms": [
+        "Josh-Woodcock"
+    ],
+    "wads-wagtail-translationpathways": [
+        "Josh-Woodcock",
+        "louiselever",
+        "AnnieZQH",
+        "BenitoMatischen"
+    ],
+    "epilepsy_ml_r": [
+        "kkh451"
+    ],
+    "epilepsy_ml_py": [
+        "kkh451"
+    ],
+    "AWS_API_tools": [
+        "merrygoat"
+    ],
+    "fbmh_pafa": [
+        "mawds"
+    ],
+    "TrustHaven": [
+        "aharwood2"
+    ],
+    "grass": [
+        "nigeldgreen"
+    ],
+    "docker-nginx-proxy": [
+        "nigeldgreen"
+    ],
+    "iHelpApp": [
+        "awaisk0",
+        "PBarnby",
+        "LeoMessen",
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "aif-hazaar-recommender": [
+        "cjfullerton"
+    ],
+    "MDS-MAUIEssentials": [
+        "PBarnby"
+    ],
+    "AmanTestApp": [
+        "amangoel185"
+    ],
+    "wrf-libraries-docker": [
+        "OliverWoolland",
+        "douglowe",
+        "fherreazcue"
+    ],
+    "wrf-software-libraries-docker": [
+        "douglowe",
+        "OliverWoolland",
+        "fherreazcue"
+    ],
+    "atmos-tools-library": [
+        "douglowe"
+    ],
+    "aif_git2timesheet": [
+        "mawds"
+    ],
+    "wads-wagtail-app-wagtailmenus": [
+        "ababic",
+        "MrCordeiro",
+        "martey",
+        "nickmoreton",
+        "DanielSwain",
+        "bloodywing",
+        "hongquan",
+        "schlich",
+        "sir-sigurd",
+        "Josh-Woodcock",
+        "danbentley",
+        "tomdyson",
+        "philippbosch",
+        "sekanitembo",
+        "pyMan",
+        "mvdwaeter",
+        "ajf-sa",
+        "yhoiseth",
+        "trumpet2012",
+        "tleguijt",
+        "bigmassa",
+        "pierremanceaux",
+        "obestwalter",
+        "OktayAltay",
+        "ayanftw",
+        "kevinhowbrook",
+        "jeromelebleu",
+        "frague59",
+        "deeprave",
+        "ArnarTumi"
+    ],
+    "atmos-workflows-issues": [
+        "douglowe"
+    ],
+    "ndsh-metasearch": [
+        "fdq09eca"
+    ],
+    "BSRBR-RA": [
+        "PhilBradbury",
+        "hsn953"
+    ],
+    "ContainerTestingDemo": [
+        "OliverWoolland"
+    ],
+    "wads-docker": [
+        "nigeldgreen"
+    ],
+    "WRF_Tool-Library-Docker": [
+        "douglowe"
+    ],
+    "BenitoMatischenTestApp": [
+        "BenitoMatischen"
+    ],
+    "MANC-RISK-SCREEN": [
+        "stuwrighthealthecon",
+        "martinherrerias",
+        "gbrlrgrs"
+    ],
+    "AnnieTestApp": [
+        "AnnieZQH"
+    ],
+    "aif_wildfire-ecommerce": [
+        "gcapes",
+        "Sean12697"
+    ],
+    "aif_mhm": [
+        "mawds"
+    ],
+    "Prehab-WebApp": [
+        "sinnottj-rse"
+    ],
+    "fnd-nlp": [
+        "kkh451"
+    ],
+    "KOKU-API": [
+        "sinnottj-rse"
+    ],
+    "KOKU-WebApp": [
+        "sinnottj-rse"
+    ],
+    "wads-tools": [
+        "louiselever"
+    ],
+    "wads-utility-admin": [
+        "louiselever",
+        "Tianyue-Jin"
+    ],
+    "matlab-novice": [
+        "rgaiacs",
+        "gcapes",
+        "fmichonneau",
+        "maxim-belkin",
+        "fherreazcue",
+        "zkamvar",
+        "abought",
+        "IsaKiko",
+        "cjfullerton",
+        "abbycabs",
+        "tobyhodges",
+        "katrinleinweber",
+        "ErinBecker",
+        "jmxpearson",
+        "JoaoRodrigues",
+        "DrAtbas",
+        "wking",
+        "aaren",
+        "raynamharris",
+        "tbekolay",
+        "unode",
+        "pbanaszkiewicz",
+        "jduckles",
+        "jdblischak",
+        "mawds",
+        "jsta",
+        "mr-c",
+        "orchid00",
+        "brownsarahm",
+        "wclose"
+    ],
+    "python-inetrmediate-rivercatchment": [
+        "AnjaLeBlanc"
+    ],
+    "python-inetermediate-rivercatchmet": [
+        "AnjaLeBlanc"
+    ],
+    "aif-hopstair": [
+        "emmasimp"
+    ],
+    "DSH-SemanticSearch": [
+        "emmasimp"
+    ],
+    "aif_sosquared": [
+        "Adina-Rahim",
+        "mawds"
+    ],
+    "wrf_emep_cwl_linear_workflow": [
+        "douglowe",
+        "OliverWoolland"
+    ],
+    "cdsapi-docker": [
+        "douglowe"
+    ],
+    "PTSDHub": [
+        "amangoel185"
+    ],
+    "wads-bootswatch-5": [
+        "Josh-Woodcock"
+    ],
+    "RTP-122_text_mining_tool": [
+        "Adina-Rahim"
+    ],
+    "SoMe": [
+        "awaisk0",
+        "PBarnby",
+        "BenitoMatischen",
+        "amangoel185",
+        "AnnieZQH",
+        "aharwood2",
+        "PhilBradbury"
+    ],
+    "pet-show-planning": [
+        "AnnAnnFryingPan",
+        "fdq09eca",
+        "aharwood2",
+        "EttoreM",
+        "nimpo",
+        "emmasimp",
+        "Scottan"
+    ],
+    "omniverse-workflows-fusion": [
+        "OliverWoolland"
+    ],
+    "wrf_cwl_CIDAR_workflows": [
+        "douglowe",
+        "OliverWoolland"
+    ],
+    "k8s-jupyterhub-aws": [
+        "danielcorbett"
+    ],
+    "aif-nuntaire_media": [
+        "emmasimp",
+        "mawds"
+    ],
+    "RTP-115_painbiomarkers": [
+        "Adina-Rahim"
+    ],
+    "iHelpAppXF": [
+        "PBarnby",
+        "awaisk0",
+        "PhilBradbury",
+        "aharwood2",
+        "LeoMessen"
+    ],
+    "sandpaper-docker": [
+        "fherreazcue",
+        "OliverWoolland"
+    ],
+    "aif-local-LLM-demo": [
+        "cjfullerton"
+    ],
+    "python_intro": [
+        "nigeldgreen"
+    ],
+    "docker-introduction": [
+        "rgaiacs",
+        "fmichonneau",
+        "gvwilson",
+        "sstevens2",
+        "ChristinaLK",
+        "dme26",
+        "maxim-belkin",
+        "aturner-epcc",
+        "jcohen02",
+        "abbycabs",
+        "fherreazcue",
+        "OliverWoolland",
+        "katrinleinweber",
+        "jhidding",
+        "ErinBecker",
+        "carpentries-bot",
+        "twitwi",
+        "unode",
+        "pbanaszkiewicz",
+        "dmwelch",
+        "mawds",
+        "colinsauze",
+        "MCMaurer",
+        "mmalenta",
+        "wclose",
+        "mr-c",
+        "jsta",
+        "tracykteal",
+        "neon-ninja",
+        "evanwill"
+    ],
+    "fusion-challenge-jenkins-tools": [
+        "douglowe"
+    ],
+    "cellauto_corrosion": [
+        "martinherrerias",
+        "robertakid",
+        "DrAtbas"
+    ],
+    "matlab-parallel-gridengine-plugin": [
+        "jmcave"
+    ],
+    "wads-wagtail-productivitylab": [
+        "nigeldgreen",
+        "sinnottj-rse",
+        "hidonkey2018",
+        "ianhinder",
+        "Josh-Woodcock",
+        "Tianyue-Jin"
+    ],
+    "proteomics-web-app": [
+        "fherreazcue",
+        "emmasimp",
+        "mychelmorais"
+    ],
+    "leap-pregnancy": [
+        "douglowe"
+    ],
+    "Clinical_Dashboard": [
+        "HamzahAbbasi1997",
+        "AnjaLeBlanc"
+    ],
+    "radnet-documents": [
+        "martinherrerias",
+        "douglowe",
+        "MRdep"
+    ],
+    "fnd-nlp-prepare": [
+        "kkh451"
+    ],
+    "ManUniCastWeb": [
+        "douglowe",
+        "mbasssma",
+        "aharwood2"
+    ],
+    "machine-learning-neural-python": [
+        "tompollard",
+        "DrJonnyT",
+        "hwarden162",
+        "menomaths",
+        "zkamvar",
+        "MCMaurer"
+    ],
+    "wads-wagtail-maintenance": [
+        "Josh-Woodcock"
+    ],
+    "fnd-nlp-ctakes": [
+        "kkh451"
+    ],
+    "fnd-nlp-umls": [
+        "kkh451"
+    ],
+    "RTP-33_SpanishPlume": [
+        "douglowe"
+    ],
+    "fnd-nlp-jate": [
+        "kkh451"
+    ],
+    "Cai_Lab_Webpage": [
+        "hidonkey2018",
+        "JLeung818",
+        "rwanwork"
+    ],
+    "fnd-nlp-keybert": [
+        "kkh451"
+    ],
+    "NLP-ST": [
+        "kkh451"
+    ],
+    "fnd-nlp-analyses": [
+        "kkh451"
+    ],
+    "RTP-23_inf_vacc_uptake_utils": [
+        "kkh451"
+    ],
+    "quality_assurance": [
+        "HamzahAbbasi1997",
+        "AnjaLeBlanc"
+    ],
+    "wads-wagtail-django-multiselectfield": [
+        "goinnn",
+        "blag",
+        "tomasgarzon",
+        "nanorepublica",
+        "alpden550",
+        "dmitry-krasilnikov",
+        "LeilaniAnn",
+        "litchfield",
+        "aleh-rymasheuski",
+        "Aramgutang",
+        "superdmp",
+        "jamesandres",
+        "daimon99",
+        "ar0ne",
+        "ThijsBoehme",
+        "wernerhp",
+        "atten",
+        "hirokinko",
+        "tsuyukimakoto"
+    ],
+    "brit2-aboutus": [
+        "ajerrison-manchester"
+    ],
+    "OmekaHideButtonsModule": [
+        "anthony-evans"
+    ],
+    "TICM-Demo": [
+        "DrAtbas"
+    ],
+    "qmri-workflows": [
+        "martinherrerias"
+    ],
+    "TIC-menubot": [
+        "DrJonnyT"
+    ],
+    "BRIT2_KSS": [
+        "DrAtbas",
+        "eddtempest",
+        "ajerrison-manchester",
+        "berradag",
+        "gabe-hh"
+    ],
+    "GiFT": [
+        "dkfellows",
+        "andrewgait",
+        "fherreazcue",
+        "dependabot[bot]"
+    ],
+    "btb-tears": [
+        "CatherineMcGuire"
+    ],
+    "wads-wagtail-web-dashboard": [],
+    "RSE-Dev-Environment-Reqs": [
+        "douglowe",
+        "aharwood2"
+    ],
+    "r-tidyverse-intro-admin": [
+        "martinherrerias"
+    ],
+    "rse-how-to": [
+        "gcapes",
+        "Josh-Woodcock"
+    ],
+    "manunicast_operational_scripts": [
+        "douglowe"
+    ],
+    "mujoco-py": [
+        "wojzaremba",
+        "jonasschneider",
+        "machinaut",
+        "welinder",
+        "MillionIntegrals",
+        "gdb",
+        "tlbtlbtlb",
+        "roboticsdashboard",
+        "aray-openai",
+        "bayesian",
+        "rfong",
+        "tylerneylon",
+        "ilge",
+        "douglowe",
+        "bowenbaker",
+        "bmcgrew",
+        "bchess",
+        "siemanko",
+        "rubendsa",
+        "dementrock",
+        "nimrod-gileadi",
+        "ntezak",
+        "matthiasplappert",
+        "maciekcc",
+        "kevinzakka",
+        "wookayin",
+        "jeffkaufman",
+        "hponde",
+        "gautam1858",
+        "ethanabrooks"
+    ],
+    "matlab_autotest": [
+        "martinherrerias"
+    ],
+    "HilmiPaksoy": [
+        "AnjaLeBlanc"
+    ],
+    "radnet_core_pipelines": [
+        "michaelberks",
+        "martinherrerias",
+        "MRdep"
+    ],
+    "madym_cxx": [
+        "michaelberks",
+        "martinherrerias"
+    ],
+    "BSRBR-RA-.NET-Blazor": [
+        "AbbyGavin"
+    ],
+    "RSE-Utilities": [
+        "Josh-Woodcock"
+    ],
+    "RSE-Hosting-Platform-Reqs": [
+        "aharwood2"
+    ],
+    "agile-training-workshop-internal-issues": [
+        "AnnAnnFryingPan",
+        "aharwood2"
+    ],
+    "agile-training-workshop-old-template": [
+        "AnnAnnFryingPan"
+    ],
+    "python-intermediate-development-earth-sciences": [
+        "anenadic",
+        "steve-crouch",
+        "rgaiacs",
+        "fmichonneau",
+        "maxim-belkin",
+        "jag1g13",
+        "gvwilson",
+        "bielsnohr",
+        "douglowe",
+        "tobyhodges",
+        "zkamvar",
+        "thomaskileyukaea",
+        "abbycabs",
+        "JacalynLaird",
+        "sstevens2",
+        "katrinleinweber",
+        "ErinBecker",
+        "JoaoRodrigues",
+        "smangham",
+        "raynamharris",
+        "m-bluteau",
+        "unode",
+        "twitwi",
+        "mawds",
+        "pbanaszkiewicz",
+        "jsta",
+        "wclose",
+        "orchid00",
+        "mr-c",
+        "tracykteal"
+    ],
+    "prometheus-slurm-exporter": [
+        "abhinavDhulipala",
+        "ianhinder",
+        "kbroch-rivosinc"
+    ],
+    "leap_issue_only": [
+        "douglowe"
+    ],
+    "rvm-jenkins": [
+        "ianhinder",
+        "shadinua"
+    ],
+    "Software_Release_Demo": [
+        "douglowe"
+    ],
+    "apperture": [
+        "OliverWoolland",
+        "fherreazcue"
+    ],
+    "LotkaVolterra": [
+        "ianhinder",
+        "laura-mm"
+    ],
+    "Agile-Methods-Training": [
+        "AnnAnnFryingPan",
+        "aharwood2",
+        "amangoel185"
+    ],
+    "cwl_madym": [
+        "martinherrerias"
+    ],
+    "PersonalExposureModel": [
+        "rowleya"
+    ],
+    "petshow-docker": [
+        "nigeldgreen"
+    ],
+    "RTP-135--TIC-Project-Tracker": [
+        "cjfullerton"
+    ],
+    "julia-atmchembox": [
+        "douglowe"
+    ],
+    "wads-translation-pathways-documentation": [
+        "Josh-Woodcock"
+    ],
+    "RTP-137_DareFX_Issues": [
+        "douglowe"
+    ],
+    "wads-documentation-mkdocs": [
+        "Josh-Woodcock"
+    ],
+    "RSE-Repository-Template": [
+        "aharwood2"
+    ],
+    "ToolTinder": [
+        "awaisk0",
+        "PhilBradbury"
+    ],
+    "Best-In-Show-Client-PythonCLI": [
+        "andrewgait",
+        "rowleya",
+        "Adina-Rahim",
+        "emmasimp"
+    ],
+    "Best-In-Show-Client-Streamlit": [
+        "ianhinder",
+        "cjfullerton",
+        "DrJonnyT"
+    ],
+    "MDS-Release-Console": [
+        "aharwood2",
+        "awaisk0",
+        "Tianyue-Jin",
+        "PhilBradbury"
+    ],
+    "RTP-197-Personal-Exposure-Model": [
+        "rowleya"
+    ],
+    "rvm-doc": [
+        "gdonval"
+    ],
+    "SeamlyConversionScript": [
+        "AnjaLeBlanc",
+        "Josh-Woodcock"
+    ],
+    "TOGETHER": [
+        "amangoel185"
+    ],
+    "Streamlit-App-Template": [
+        "Adina-Rahim",
+        "ianhinder"
+    ],
+    "Xamarin-App-Template": [
+        "aharwood2"
+    ],
+    "SPFFinalReport": [
+        "matthewllthomas",
+        "AnnAnnFryingPan",
+        "DIMEX2022"
+    ],
+    "Blazor-App-Tutorial": [
+        "emmasimp"
+    ],
+    "Cell-Matrix-Platform-Issue-Only": [],
+    "matlab-ticket-846426": [
+        "gcapes"
+    ],
+    "Java-Web-Template": [
+        "rowleya"
+    ],
+    "Django-App-Template": [
+        "rowleya"
+    ],
+    "leap_UoM_working_code": [
+        "douglowe"
+    ],
+    "hydra-mpi-issues": [
+        "ianhinder"
+    ],
+    "TIC_adverts": [
+        "AbbyGavin",
+        "DrAtbas"
+    ],
+    "kaggle-llm-prompt-recovery": [
+        "DrJonnyT"
+    ],
+    "PRIME196": [
+        "martinherrerias"
+    ],
+    "RRCSF": [
+        "martinherrerias"
+    ],
+    "rvm-doc-internal": [],
+    "iHelp-Issue-Only": [
+        "aharwood2",
+        "douglowe"
+    ],
+    "cwl_BIDS_tests": [
+        "martinherrerias"
+    ],
+    "ontology_lookup_example": [],
+    "gene_prediction_tool": [
+        "fherreazcue"
+    ],
+    "remora-engagement": [
+        "merrygoat"
+    ],
+    "Blazor-NET8-Template": [
+        "aharwood2"
+    ],
+    "Timesheet-Cleaner-Chrome-Extension": [
+        "awaisk0"
+    ],
+    "AgileGroupE-Net6": [
+        "AbbyGavin",
+        "TheresaTeng",
+        "ajerrison-manchester",
+        "aharwood2"
+    ],
+    "INTERNAL-April-2024-Agile-Training-Group-C": [
+        "DrJonnyT",
+        "amangoel185",
+        "martinherrerias",
+        "douglowe",
+        "fherreazcue"
+    ],
+    "Agile-Training-Group-F": [
+        "DrAtbas",
+        "PhilBradbury",
+        "Tianyue-Jin",
+        "awaisk0"
+    ],
+    "Agile-Training-Group-D": [
+        "OliverWoolland",
+        "ianhinder",
+        "sinnottj-rse",
+        "nigeldgreen",
+        "anthony-evans",
+        "CatherineMcGuire"
+    ],
+    "Agile-Training-Group-B": [
+        "dkfellows",
+        "nimpo"
+    ],
+    "Agile-Training-Group-A": [
+        "AnjaLeBlanc",
+        "JLeung818",
+        "nimpo",
+        "HamzahAbbasi1997"
+    ],
+    "ro-crate_snakemake_tooling": [
+        "tbrown91",
+        "douglowe",
+        "fbartusch"
+    ],
+    "RTP-123-BioDT-Project-Management": [],
+    "iHelp-Comfortage-REFLECT": [
+        "amangoel185"
+    ],
+    "wads-wagtail-baldwin-in-britain": [
+        "louiselever",
+        "Josh-Woodcock",
+        "CatherineMcGuire",
+        "nigeldgreen",
+        "TheresaTeng"
+    ],
+    "PhotonPropagation-Issue-Only": [
+        "andrewgait"
+    ],
+    "RTP-167-OACP-v2-part-4": [
+        "rowleya"
+    ],
+    "VR-Mindfulness": [
+        "ajerrison-manchester"
+    ],
+    "wads-decent-work-docker": [
+        "nigeldgreen"
+    ],
+    "productivity-lab-docker": [
+        "nigeldgreen",
+        "ianhinder",
+        "sinnottj-rse"
+    ],
+    "wads-wagtail-bib": [
+        "CatherineMcGuire",
+        "nigeldgreen"
+    ],
+    "RTP-241-Web-Physician-Scraping": [
+        "SJaffa",
+        "douglowe"
+    ],
+    "copyright-license-add-action": [
+        "rowleya"
+    ],
+    "mcfelab": [
+        "raska-s",
+        "williamjsmith15",
+        "JLeung818",
+        "jacthyli"
+    ],
+    "TPI_ONS_app": [
+        "TPI-Productivity-Lab"
+    ],
+    "Comfortage-Web-API": [
+        "PhilBradbury"
+    ],
+    "testrepo1": [
+        "DrJonnyT"
+    ],
+    "testrepo2": [
+        "DrJonnyT",
+        "DrAtbas"
+    ],
+    "omeka": [],
+    "apps-support": [],
+    "RTP-227-internal": [
+        "amangoel185"
+    ],
+    "PhotonPropagation-Geometry-Conversion": [
+        "andrewgait"
+    ],
+    "wads-wagtail-bib-docker": [
+        "CatherineMcGuire",
+        "nigeldgreen"
+    ],
+    "RTP-224-Issues-Only": [
+        "douglowe"
+    ],
+    "RTP-224-UMFRAD": [
+        "SJaffa",
+        "clairelittle",
+        "douglowe"
+    ],
+    "RTP-247-Nuclear-Energy-GFA-Tool": [
+        "louiselever",
+        "SJaffa",
+        "mikey247",
+        "dependabot[bot]"
+    ],
+    "RTP-247-Nuclear-GFA-Issues-Only": [
+        "SJaffa"
+    ],
+    "Brighter-Time-Open-Sourcing": [
+        "PhilBradbury"
+    ],
+    "MDS-Brighter-Time--Open-Sourcing": [
+        "PhilBradbury"
+    ],
+    "argdown": [
+        "martinherrerias"
+    ],
+    "wads-wagtail-test-project": [],
+    "REACH": [
+        "amangoel185"
+    ],
+    "omeka-s411-docker": [
+        "spatialscientist"
+    ],
+    "RTP-211-Interactive-Web-based-Image-Annotations": [
+        "rowleya"
+    ],
+    "Continuous-Peak-Fit": [
+        "S-Hunt",
+        "tieneupin",
+        "daniellefenech"
+    ],
+    "Interactive-Web-based-Image-Annotations": [
+        "hidonkey2018"
+    ],
+    "RTP-264-Issue-Only": [
+        "douglowe"
+    ]
+}
