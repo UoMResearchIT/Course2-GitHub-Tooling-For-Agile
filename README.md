@@ -84,12 +84,6 @@ The following individuals contributed to this course:
 - [Aman Goel](https://github.com/amangoel185)
 - [Sarah Jaffa](https://github.com/SJaffa)
 
-## Maintainers
-
-Maintainer of this lesson is:
-
-1. [Adina Rahim](https://github.com/Adina-Rahim)
-
 ## Contact
 
 If you have any questions, contact current course maintainer [@Adina-Rahim](https://github.com/Adina-Rahim)
@@ -101,6 +95,9 @@ Instructional material from this training course is made available under the
 For more information, see [LICENSE.md](LICENSE.md).
 
 ## References
-[1] "Agile Methods for RSEs" designed and developed by _Ann Gledson_ and _Adrian Harwood_ (private course material, RSE Department, RIT, University of Manchester)
+## References
 
-[2] "Agile Fundamentals" designed and developed by _Adina Rahim_ 
+[1] *Agile Methods for RSE*, designed and developed by [Ann Gledson](https://github.com/AnnAnnFryingPan) and [Adrian Harwood](https://github.com/aharwood2) (private course material, RSE Department, RIT, University of Manchester).
+
+[2] *Agile Fundamentals*, designed and developed by [Adina Rahim](https://github.com/Adina-Rahim).
+
