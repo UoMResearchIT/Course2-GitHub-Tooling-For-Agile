@@ -5,7 +5,12 @@ This lesson is a template lesson that uses [The Carpentries Workbench][workbench
 ### Purpose
 This training lesson is a hackathon for one or more groups of RSEs to put Agile and Scrum methods into practice with hands-on exercises. These exercises involve working collaboratively in development teams, each with a Scrum Master, to create and improve the front-end of a pet show event planning web application. The emphasis is not on the software produced but the process which is followed and how participants work together. 
 
-### Learning Outcomes
+### 📚 Learning Objectives
+
+For detailed learning objectives of this course, please refer to [Learning Objectives](learning_objectives.md).
+
+### 🧠 Learning Outcomes
+
 1.	Understand the agile workflow and its constituent steps and inputs and outputs.
 2.	Know the divisions of responsibility and ownership of the elements of the process.
 3.	Work confidently with Git and GitHub as part of the Agile process in a consistent manner.
