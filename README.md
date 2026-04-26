@@ -35,7 +35,7 @@ Look for tags ![good_first_issue](https://img.shields.io/badge/-good%20first%20i
 ![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg). 
 This indicates that the maintainers will welcome pull requests fixing such issues.
 
-## "[Agile Fundamentals Course](#references)" Subtree
+## [Agile Fundamentals Course](#references)" Subtree
 
 This repository includes the full [Agile-Fundamentals-Training](https://github.com/UoMResearchIT/Agile-Fundamentals-Training) repository as a subtree under:
 
@@ -43,7 +43,7 @@ This repository includes the full [Agile-Fundamentals-Training](https://github.c
 external/Agile-Fundamentals-Training
 ```
 
-This allows us to reference content from **Agile-Fundamentals-Training** (a prerequisite for this course) directly using relative links. The goal is to eliminate duplicate text in this course and instead point to the relevant sections in **Agile-Fundamentals-Training**, keeping things simple. This approach avoids going over all the details again during this course, which would take more time and risk participants missing the content unique to this course.
+This allows us to reference content from **Agile Fundamentals**(a prerequisite for this course)([see ref](#references))  directly using relative links. The goal is to eliminate duplicate text in this course and instead point to the relevant sections in **Agile Fundamentals Course**, keeping things simple. This approach avoids going over all the details again during this course, which would take more time and risk participants missing the content unique to this course.
 
 ### Updating the Subtree
 
