@@ -35,9 +35,9 @@ Look for tags ![good_first_issue](https://img.shields.io/badge/-good%20first%20i
 ![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg). 
 This indicates that the maintainers will welcome pull requests fixing such issues.
 
-## Agile-Fundamentals-Training Subtree
+## "[Agile Fundamentals Course](#references)" Subtree
 
-This repository includes the full **[Agile-Fundamentals-Training](https://github.com/UoMResearchIT/Agile-Fundamentals-Training)** repository as a subtree under:
+This repository includes the full [Agile-Fundamentals-Training](https://github.com/UoMResearchIT/Agile-Fundamentals-Training) repository as a subtree under:
 
 ```
 external/Agile-Fundamentals-Training
