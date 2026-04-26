@@ -1,5 +1,4 @@
 # Agile Methods for RSEs
-This lesson is a template lesson that uses [The Carpentries Workbench][workbench].
 
 ## Lesson Description
 ### Purpose
@@ -82,8 +81,8 @@ The following individuals contributed to this course:
 - [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131)
 - [Andrew Gait](https://github.com/andrewgait) 
 - [Ann Gledson](https://github.com/AnnAnnFryingPan)
-- Aman Goel
-- Sarah Jaffa
+- [Aman Goel](https://github.com/amangoel185)
+- [Sarah Jaffa](https://github.com/SJaffa)
 
 ## Maintainers
 
