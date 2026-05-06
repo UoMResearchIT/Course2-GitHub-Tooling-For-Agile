@@ -5,10 +5,6 @@ on:
     types:
       [opened, synchronize, reopened]
 
-permissions:
-  pull-requests: read
-  contents: read
-  
 concurrency:
   group: ${{ github.ref }}
   cancel-in-progress: true
@@ -20,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       is_valid: ${{ steps.check-pr.outputs.VALID }}
+    permissions:
+      pull-requests: read
+      contents: read
     steps:
       - name: "Record PR number"
         id: record
@@ -55,11 +54,13 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ needs.test-pr.outputs.is_valid == 'true' }}
     env:
-      GITHUB_PAT: ${{ secrets.ACTIONS_REPO_TOKEN }}
+      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       RENV_PATHS_ROOT: ~/.local/share/renv/
       CHIVE: ${{ github.workspace }}/site/chive
       PR: ${{ github.workspace }}/site/pr
       MD: ${{ github.workspace }}/site/built
+    permissions:
+      contents: write
     steps:
       - name: "Check Out Main Branch"
         uses: actions/checkout@v3
