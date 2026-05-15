@@ -5,7 +5,7 @@
 
 This training lesson provides a structured, hands-on introduction to applying Agile and Scrum practices using GitHub. Participants are expected to have completed the one-day prerequisite course "*Agile Fundamentals*"([see references section](#references)) before attending.
 
-Participants work through the full project lifecycle—from repository setup and backlog creation to sprint planning, development, review, and refinement—using GitHub Issues, Projects, and pull requests to manage work collaboratively..
+Participants work through the full project lifecycle—from repository setup and backlog creation to sprint planning, development, review, and refinement—using GitHub Issues, Projects, and pull requests to manage work collaboratively.
 
 The focus is not on building a specific software product, but on learning how Agile teams organise, plan, and deliver work effectively using industry-standard tooling and workflows.
 
