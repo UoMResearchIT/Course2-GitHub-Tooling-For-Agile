@@ -10,6 +10,9 @@
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/aio.html</loc>
+  </url>
+  <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/backlog_refinement.html</loc>
   </url>
   <url>
@@ -17,6 +20,9 @@
   </url>
   <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/handbook.html</loc>
+  </url>
+  <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/images.html</loc>
   </url>
   <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/index.html</loc>
@@ -31,6 +37,9 @@
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/LICENSE.html</loc>
   </url>
   <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/aio.html</loc>
+  </url>
+  <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/backlog_refinement.html</loc>
   </url>
   <url>
@@ -40,10 +49,19 @@
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/handbook.html</loc>
   </url>
   <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/images.html</loc>
+  </url>
+  <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/index.html</loc>
   </url>
   <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/instructor-notes.html</loc>
+  </url>
+  <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/key-points.html</loc>
   </url>
   <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/learning_objectives.html</loc>
@@ -70,7 +88,13 @@
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor/sprint_review_and_retro.html</loc>
   </url>
   <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/instructor-notes.html</loc>
+  </url>
+  <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/introduction.html</loc>
+  </url>
+  <url>
+    <loc>https://UoMResearchIT.github.io/agile-training-workshop/key-points.html</loc>
   </url>
   <url>
     <loc>https://UoMResearchIT.github.io/agile-training-workshop/learning_objectives.html</loc>
