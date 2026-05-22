@@ -58,7 +58,7 @@
         </ul></div>
     </div>
   </div>
-  <hr></header><nav class="navbar navbar-expand-xl bottom-nav incubator" aria-label="Main Navigation"><div class="container-fluid nav-container">
+</header><nav class="navbar navbar-expand-xl bottom-nav incubator" aria-label="Main Navigation"><div class="container-fluid nav-container">
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle Navigation">
       <span class="navbar-toggler-icon"></span>
       <span class="menu-title">Menu</span>
@@ -107,12 +107,8 @@
     -->
     <a id="search-button" class="btn btn-primary" href="../instructor/aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
-</nav><aside class="col-md-12 lesson-progress"><div style="width: 5%" class="percentage">
-    5%
-  </div>
-  <div class="progress incubator">
-    <div class="progress-bar incubator" role="progressbar" aria-label="Lesson Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5" style="width: 5%">
-    </div>
+</nav><aside class="col-md-12 lesson-progress"><div class="progress incubator">
+    <div class="progress-bar incubator" role="progressbar" style="width: 5%" aria-valuenow="5" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">5%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -168,7 +164,7 @@
               </div><!--div.sidenav-view-selector -->
             </div><!--/div.col -->
 
-            <hr></div><!--/div.mobile-row -->
+          </div><!--/div.mobile-row -->
 
           <div class="accordion accordion-flush" id="accordion-chapters-toggle">
             <div class="accordion-item">
@@ -309,8 +305,8 @@
         <!-- START: inst/pkgdown/templates/content-instructor.html -->
   <div class="col-xl-8 col-lg-12 primary-content">
     <nav class="lesson-content mx-md-4" aria-label="Previous and Next Chapter Top"><!-- content for small screens --><div class="d-block d-sm-block d-md-none">
-        <a class="chapter-link" href="../instructor/introduction.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>
-        <a class="chapter-link float-end" href="../instructor/requirements.html">Next<i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
+        <a class="chapter-link" href="../instructor/introduction.html" rel="prev"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>
+        <a class="chapter-link float-end" href="../instructor/requirements.html" rel="next">Next<i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
       </div>
       <!-- content for large screens -->
       <div class="d-none d-sm-none d-md-block">
@@ -323,9 +319,9 @@
           <i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i>
         </a>
       </div>
-      <hr></nav><main id="main-content" class="main-content"><div class="container lesson-content">
+    </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Setting Up Your GitHub Repo and Project</h1>
-        <p>Last updated on 2026-05-15 |
+        <p>Last updated on 2026-05-22 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/github_setup.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -344,12 +340,13 @@
 the product, the participants (hopefully) do not have to worry about
 learning a new or unfamiliar language or framework throughout the course
 as this would detract from achieving the learning outcomes.</li>
-<li>Hence, we will use the <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">departmental
-GitHub Repo Template</a> that will help us understand the agile
+<li>Hence, we will use <a href="https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository" class="external-link">a
+template repository</a> that will help us understand the agile
 process.</li>
-<li>There is also a <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
-GitHub Projects template</a> that already exists for the UoM RSE
-department, the link to which is also provided below.</li>
+<li>There is also a <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">GitHub
+Projects template</a> that we will use, the link to which is also
+provided below when you need to set up your project board for this
+training.</li>
 </ul><div id="callout1" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -357,9 +354,9 @@ department, the link to which is also provided below.</li>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>If any screenshots are difficult to read in the dark mode, you can
-switch the course notes to light mode using the sun/moon icon in the
-top-right corner (next to “Learner View”).</p>
+<p>If any screenshots are difficult to read in dark mode, you can switch
+the course notes to light mode using the sun/moon icon in the top-right
+corner (next to “Learner View”).</p>
 </div>
 </div>
 </div>
@@ -394,7 +391,7 @@ in the README to turn this feature on.</p>
 </div>
 <figure><img src=".././fig/create_repo.png" alt="Screenshot of repo creation screen" class="figure mx-auto d-block"><div class="figcaption">GitHub repo creation screen</div>
 </figure></section><section><h2 class="section-heading" id="template-github-project">Template GitHub Project<a class="anchor" aria-label="anchor" href="#template-github-project"></a></h2>
-<hr class="half-width"><p>New projects should be created from the <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
+<hr class="half-width"><p>New projects should be created from the <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">training
 project template</a> and named starting with the RTP reference followed
 by a capitalised name e.g. RTP-123 My Cool Project as per the
 conventions established in the <a href="handbook.html#departmental-repo-and-project-templates">Agile
@@ -420,17 +417,13 @@ share</strong> and talk your Development Team through each step. Point
 out where to find key elements in the GitHub interface and explain what
 you’re doing as you go. This will help ensure your team understands the
 process and can follow it in future.</p>
-<ul><li>Create your template repo in GitHub
-<ul><li>Open the Template repo</li>
-<li>Click on the green ‘Use this template’ button then ‘Create a new
-repository’</li>
-<li>Name your repo, using our repo naming guidelines (see above)</li>
-<li>Leave the repo as Private</li>
+<ul><li>Access your template repo in GitHub
+<ul><li>Open the repo that has been provided to you by the facilitator</li>
 <li>Ensure GitFlow is enforced for all repository users (see ‘callout’
 above) by following the instructions in the README</li>
 </ul></li>
 <li>Create your GitHub Project
-<ul><li>Open the <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
+<ul><li>Open the <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">training
 project template</a>
 </li>
 <li>Click on the green ‘Use this template’ button</li>
@@ -475,11 +468,11 @@ template repo, and get your local repositories set up.</p>
 <h3 class="callout-title">Challenge 2</h3>
 <div class="callout-content">
 <p><strong>Scrum Masters</strong>:</p>
-<p>While completing this challenge, you should <strong>screen
-share</strong> and talk your Development Team through each step. Point
-out where to find key elements in the GitHub interface and explain what
-you’re doing as you go. This will help ensure your team understands the
-process and can follow it in future.</p>
+<p>While completing this challenge, you should talk your Development
+Team through each step (<strong>screen share</strong> if you are
+online). Point out where to find key elements in the GitHub interface
+and explain what you’re doing as you go. This will help ensure your team
+understands the process and can follow it in future.</p>
 <ul><li>Link the repo to the Project
 <ul><li>Open the Template Repo</li>
 <li>Go to the ‘Projects’ tab</li>
@@ -487,14 +480,26 @@ process and can follow it in future.</p>
 <li>Find the new project by typing its name into the edit box and and
 then select it.</li>
 </ul></li>
+<li>Add your developers to the Project
+<ul><li>Facilitators should already have added them to the linked repo</li>
+<li>In the project, go to Settings (in the <code>...</code> menu),
+choose “Manage access” on the left and then Invite collaborators by
+searching via username in the search box</li>
+<li>Reference: <a href="https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-access-to-your-projects" class="external-link">Managing
+access to GitHub Projects</a>
+</li>
+</ul></li>
 </ul><p><strong>Developers</strong>:</p>
 <ul><li>Set up your local environment
 <ul><li>Clone your team’s new repository to your local machine</li>
 <li>Open your new local repo in the IDE (or follow README instructions
 if command line based)</li>
+<li>“Watch” your repository so that you receive notifications about it
+by email during the training</li>
 </ul></li>
 </ul><p><strong>Everyone</strong>:</p>
-<ul><li>Open the new GitHub Project
+<ul><li>Open the new GitHub Project (you may need to accept an invite first,
+which may have come via email or )
 <ul><li>Open up your team’s new GitHub Project.</li>
 <li>This is currently empty, but your team will soon be populating it
 with <a href="reference.html#user-story">Stories</a>, <a href="reference.html#epic">Epics</a> and <a href="reference.html#task">Tasks</a>, during the upcoming
@@ -525,10 +530,10 @@ or the organisers at any time. Don’t struggle alone!</p>
 <span class="callout-header">Key Points</span>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>There is a <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">departmental
+<ul><li>There is a <a href="https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository" class="external-link">departmental
 repository template</a> which should be used as the basis of all GitHub
 Repositories.</li>
-<li>There is a <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
+<li>There is a <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">departmental
 project template</a> which should be used as the basis of all GitHub
 Projects.</li>
 <li>Some additional setup is required to new repos and projects,
@@ -582,7 +587,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC BY-NC-SA 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.20.1" class="external-link">sandpaper (0.20.1)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.7.9" class="external-link">pegboard (0.7.9)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.0" class="external-link">varnish (1.1.0)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.20.2" class="external-link">sandpaper (0.20.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.7.9" class="external-link">pegboard (0.7.9)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.1" class="external-link">varnish (1.1.1)</a></p>
 		</div>
 		</footer></div> <!-- / div.container -->
 	<div id="to-top">
@@ -604,8 +609,8 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/github_setup.html",
   "identifier": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/github_setup.html",
   "dateCreated": "2026-04-26",
-  "dateModified": "2026-05-15",
-  "datePublished": "2026-05-19"
+  "dateModified": "2026-05-22",
+  "datePublished": "2026-05-22"
 }
 
   </script><script>
