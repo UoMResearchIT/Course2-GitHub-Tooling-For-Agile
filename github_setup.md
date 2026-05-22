@@ -7,12 +7,12 @@ exercises: 0
 ## Outline
 
 - For this activity to be more about the development process and not the product, the participants (hopefully) do not have to worry about learning a new or unfamiliar language or framework throughout the course as this would detract from achieving the learning outcomes.
-- Hence, we will use the [departmental GitHub Repo Template](https://github.com/UoMResearchIT/RSE-Repository-Template) that will help us understand the agile process.
-- There is also a [departmental GitHub Projects template](https://github.com/orgs/UoMResearchIT/projects/33) that already exists for the UoM RSE department, the link to which is also provided below.
+- Hence, we will use [a template repository](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) that will help us understand the agile process.
+- There is also a [GitHub Projects template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) that we will use, the link to which is also provided below when you need to set up your project board for this training.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-If any screenshots are difficult to read in the dark mode, you can switch the course notes to light mode using the sun/moon icon in the top-right corner (next to "Learner View").
+If any screenshots are difficult to read in dark mode, you can switch the course notes to light mode using the sun/moon icon in the top-right corner (next to "Learner View").
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -36,7 +36,7 @@ There are also associated rulesets to be imported to ensure GitFlow is enforced 
 
 ## Template GitHub Project
 
-New projects should be created from the [departmental project template](https://github.com/orgs/UoMResearchIT/projects/33) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). For the training course, we do not have an RTP reference so you can use a name such as "__[INTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
+New projects should be created from the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). For the training course, we do not have an RTP reference so you can use a name such as "__[INTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
 
 ## Have a Go
 
@@ -50,15 +50,12 @@ __Scrum Masters__:
 
 While completing this challenge, you should __screen share__ and talk your Development Team through each step. Point out where to find key elements in the GitHub interface and explain what you're doing as you go. This will help ensure your team understands the process and can follow it in future.
 
-- Create your template repo in GitHub
-  - Open the Template repo
-  - Click on the green 'Use this template' button then 'Create a new repository'
-  - Name your repo, using our repo naming guidelines (see above)
-  - Leave the repo as Private
+- Access your template repo in GitHub
+  - Open the repo that has been provided to you by the facilitator
   - Ensure GitFlow is enforced for all repository users (see 'callout' above) by following the instructions in the README
 
 - Create your GitHub Project
-  - Open the [departmental project template](https://github.com/orgs/UoMResearchIT/projects/33)
+  - Open the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1)
   - Click on the green 'Use this template' button
   - Name your project, using our project naming guidelines (see above)
   - Click the green 'Use template' button
@@ -88,7 +85,7 @@ local repositories set up.
 
 __Scrum Masters__:
 
-While completing this challenge, you should __screen share__ and talk your Development Team through each step. Point out where to find key elements in the GitHub interface and explain what you're doing as you go. This will help ensure your team understands the process and can follow it in future.
+While completing this challenge, you should talk your Development Team through each step (__screen share__ if you are online). Point out where to find key elements in the GitHub interface and explain what you're doing as you go. This will help ensure your team understands the process and can follow it in future.
 
 - Link the repo to the Project
   - Open the Template Repo
@@ -96,15 +93,21 @@ While completing this challenge, you should __screen share__ and talk your Devel
   - Click on 'Link Project'
   - Find the new project by typing its name into the edit box and and then select it.
 
+- Add your developers to the Project
+  - Facilitators should already have added them to the linked repo
+  - In the project, go to Settings (in the `...` menu), choose "Manage access" on the left and then Invite collaborators by searching via username in the search box
+  - Reference: [Managing access to GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-access-to-your-projects)
+
 __Developers__:
 
 - Set up your local environment
   - Clone your team's new repository to your local machine
   - Open your new local repo in the IDE (or follow README instructions if command line based)
+  - "Watch" your repository so that you receive notifications about it by email during the training
 
 __Everyone__:
 
-- Open the new GitHub Project
+- Open the new GitHub Project (you may need to accept an invite first, which may have come via email or )
   - Open up your team's new GitHub Project.
   - This is currently empty, but your team will soon be populating it with [Stories](../learners/reference.md#user-story), [Epics](../learners/reference.md#epic) and [Tasks](../learners/reference.md#task), during the upcoming exercises.
   - It is recommended to have the project open throughout the day as a developer and keep [Issues](../learners/reference.md#issue-github) up-to-date with regular comments.
@@ -119,8 +122,8 @@ If you have any problems, remember that you can ask your team mates or the organ
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
-- There is a [departmental repository template](https://github.com/UoMResearchIT/RSE-Repository-Template) which should be used as the basis of all GitHub Repositories.
-- There is a [departmental project template](https://github.com/orgs/UoMResearchIT/projects/33) which should be used as the basis of all GitHub Projects.
+- There is a [departmental repository template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) which should be used as the basis of all GitHub Repositories.
+- There is a [departmental project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) which should be used as the basis of all GitHub Projects.
 - Some additional setup is required to new repos and projects, specifically the importing of rulesets and the addition of workflows respectively.
 - Your newly created project can be linked to your repos via their "Projects" tab.
 
