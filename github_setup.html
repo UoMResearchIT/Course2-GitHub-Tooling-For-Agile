@@ -321,7 +321,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Setting Up Your GitHub Repo and Project</h1>
-        <p>Last updated on 2026-05-22 |
+        <p>Last updated on 2026-05-23 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/github_setup.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -359,43 +359,19 @@ corner (next to “Learner View”).</p>
 </div>
 </div>
 </section><section><h2 class="section-heading" id="template-repo">Template Repo<a class="anchor" aria-label="anchor" href="#template-repo"></a></h2>
-<hr class="half-width"><p>There is a departmental repo template that you will use for all the
-tasks during this course. It is also the template you should use as part
-of your day-to-day job:</p>
-<ul><li><a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">RSE
-Repository Template</a></li>
-</ul><p>New repositories should be created from the above template and named
-with capitalised words and dashes between words e.g. My-New-Repo as per
-the conventions established in the <a href="handbook.html#departmental-repo-and-project-templates">Agile
-Methods for RSEs Handbook</a>. Something like
-“Agile-Training-YEAR-Group-A” would be a suitable name.</p>
-<div id="callout2" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div class="callout-inner">
-<div class="callout-content">
-<p>Note that when setting the repository on GitHub, you need to select
-the template from the dropdown. Leave <code>Include all branches</code>
-unchecked. You will note that a <code>main</code> branch is not created.
-This is fine as this can be created when you first create a release as
-you will discover in a later lesson.</p>
-<p>There are also associated rulesets to be imported to ensure GitFlow
-is enforced for all repository users. Be sure to follow the instructions
-in the README to turn this feature on.</p>
-</div>
-</div>
-</div>
-<figure><img src="./fig/create_repo.png" alt="Screenshot of repo creation screen" class="figure mx-auto d-block"><div class="figcaption">GitHub repo creation screen</div>
-</figure></section><section><h2 class="section-heading" id="template-github-project">Template GitHub Project<a class="anchor" aria-label="anchor" href="#template-github-project"></a></h2>
+<hr class="half-width"><p>There is a repository template that has been specifically created for
+this course, based on the RSE Department at the University of
+Manchester’s official repository template. It has been prepared by the
+course authors and includes some pre-populated epics and user stories
+that you will use throughout the course.</p>
+<p><em>This template will be shared with each group during the course by
+their facilitator.</em></p>
+
+</section><section><h2 class="section-heading" id="template-github-project">Template GitHub Project<a class="anchor" aria-label="anchor" href="#template-github-project"></a></h2>
 <hr class="half-width"><p>New projects should be created from the <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">training
-project template</a> and named starting with the RTP reference followed
-by a capitalised name e.g. RTP-123 My Cool Project as per the
-conventions established in the <a href="handbook.html#departmental-repo-and-project-templates">Agile
-Methods for RSEs Handbook</a>. For the training course, we do not have
-an RTP reference so you can use a name such as “<strong>[INTERNAL] Agile
-Training <code>&lt;year&gt;</code> Group A</strong>” (make sure that
+project template</a> provided by the course authors. Please ensure the
+project name follows this format: “<strong>[EXTERNAL] Agile Training
+<code>&lt;year&gt;</code> Group A</strong>” (make sure that
 <strong><code>&lt;year&gt;</code></strong> is replaced with the current
 year).</p>
 </section><section><h2 class="section-heading" id="have-a-go">Have a Go<a class="anchor" aria-label="anchor" href="#have-a-go"></a></h2>
@@ -416,33 +392,30 @@ out where to find key elements in the GitHub interface and explain what
 you’re doing as you go. This will help ensure your team understands the
 process and can follow it in future.</p>
 <ul><li>Access your template repo in GitHub
-<ul><li>Open the repo that has been provided to you by the facilitator</li>
-<li>Ensure GitFlow is enforced for all repository users (see ‘callout’
-above) by following the instructions in the README</li>
+<ul><li>Open the repo that has been provided to you by the facilitator.</li>
 </ul></li>
 <li>Create your GitHub Project
 <ul><li>Open the <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">training
 project template</a>
 </li>
 <li>Click on the green ‘Use this template’ button</li>
-<li>Name your project, using our project naming guidelines (see
-above)</li>
+<li>Name your project, using our project naming guidelines (<a href="#template-github-project">see Template GitHub Project
+section</a>)</li>
 <li>Click the green ‘Use template’ button</li>
 </ul></li>
 </ul></div>
 </div>
 </div>
-<div id="callout3" class="callout">
+<div id="callout2" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
 </div>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>Be sure to follow the handbook closely when setting up a new project
-from the template. You will want to ensure that you have configured and
-enabled the “Auto-Add to Project” workflow to ensure that Issues added
-to the repositories feeding the project are added automatically to the
+<p>You will want to ensure that you have configured and enabled the
+“Auto-Add to Project” workflow to ensure that Issues added to the
+repositories feeding the project are added automatically to the
 Backlog.</p>
 </div>
 </div>
@@ -487,14 +460,34 @@ searching via username in the search box</li>
 access to GitHub Projects</a>
 </li>
 </ul></li>
-</ul><p><strong>Developers</strong>:</p>
-<ul><li>Set up your local environment
-<ul><li>Clone your team’s new repository to your local machine</li>
-<li>Open your new local repo in the IDE (or follow README instructions
-if command line based)</li>
-<li>“Watch” your repository so that you receive notifications about it
-by email during the training</li>
+</ul><p><strong>Developers:</strong></p>
+<ul><li><p>Set up your working environment for the course.</p></li>
+<li>
+<p><em>If you are comfortable with Git and IDEs:</em></p>
+<ul><li>Clone your team’s new repository to your local machine.</li>
+<li>Open the repository in your preferred IDE.</li>
+<li>Follow the instructions in the README if the project uses a
+command-line workflow.</li>
 </ul></li>
+<li>
+<p><em>If you are new to Git or development tools:</em></p>
+<ul><li>You can download the repository as a <strong>ZIP file</strong>
+directly from GitHub. (see how to <a href="#how-to-download-a-repository-from-github-without-using-git-beginners">download
+section</a> below)</li>
+<li>Unzip it and open the folder in your file explorer.</li>
+<li>Most of the work in this course involves editing <strong>Markdown
+(.md) files</strong>, which can be edited using simple text editors (no
+IDE required).</li>
+</ul></li>
+<li>
+<p>To submit changes:</p>
+<ul><li>You can upload edited files directly back to GitHub using the
+<strong>“Add files”</strong> option in the browser (no Git commands
+required). (see how to <a href="#how-to-upload-files-directly-on-github-without-using-git-beginners">upload
+section</a> below)</li>
+</ul></li>
+<li><p>Finally, enable notifications (“Watch” the repository) so you
+receive updates during the training.</p></li>
 </ul><p><strong>Everyone</strong>:</p>
 <ul><li>Open the new GitHub Project (you may need to accept an invite first,
 which may have come via email or )
@@ -509,7 +502,33 @@ up-to-date with regular comments.</li>
 </ul></div>
 </div>
 </div>
-<div id="callout4" class="callout">
+</div>
+<div class="section level3">
+<h3 id="how-to-download-a-repository-from-github-without-using-git-beginners">How to download a repository from GitHub without using Git
+(beginners)<a class="anchor" aria-label="anchor" href="#how-to-download-a-repository-from-github-without-using-git-beginners"></a></h3>
+<figure><img src="./fig/download_repo.png" alt="Downloading a GitHub repository as a ZIP file" class="figure mx-auto d-block"><div class="figcaption">How to download a repository without
+cloning</div>
+</figure></div>
+<div class="section level3">
+<h3 id="how-to-upload-files-directly-on-github-without-using-git-beginners">How to upload files directly on GitHub without using Git?
+(beginners)<a class="anchor" aria-label="anchor" href="#how-to-upload-files-directly-on-github-without-using-git-beginners"></a></h3>
+<ol style="list-style-type: decimal"><li><p>Open your team’s GitHub repository in your web browser.</p></li>
+<li><p>Navigate to the folder where you want to upload your updated
+file(s).</p></li>
+<li><p>Select <strong>Add file</strong> near the top-right of the file
+list.</p></li>
+<li><p>Choose <strong>Upload files</strong> from the dropdown
+menu.</p></li>
+<li><p>Drag and drop your edited file(s) into the upload area, or select
+them manually from your computer.</p></li>
+<li><p>Wait for GitHub to finish processing the uploaded files.</p></li>
+<li><p>Scroll to the bottom of the page and add a short description of
+your changes in the <strong>Commit changes</strong> box.</p></li>
+<li><p>Select <strong>Commit changes</strong> to upload the files to the
+repository.</p></li>
+</ol><figure><img src="./fig/upload_files.png" alt="Uploading files directly on GitHub without using Git" class="figure mx-auto d-block"><div class="figcaption">How to upload files directly on GitHub without
+using Git</div>
+</figure><div id="callout3" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
 </div>
@@ -517,7 +536,7 @@ up-to-date with regular comments.</li>
 <div class="callout-inner">
 <div class="callout-content">
 <p>If you have any problems, remember that you can ask your team mates
-or the organisers at any time. Don’t struggle alone!</p>
+or the facilitators at any time. Don’t struggle alone!</p>
 </div>
 </div>
 </div>
@@ -528,11 +547,11 @@ or the organisers at any time. Don’t struggle alone!</p>
 <span class="callout-header">Key Points</span>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>There is a <a href="https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository" class="external-link">departmental
-repository template</a> which should be used as the basis of all GitHub
-Repositories.</li>
-<li>There is a <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">departmental
-project template</a> which should be used as the basis of all GitHub
+<ul><li>There is a <a href="https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository" class="external-link">repository
+template</a> which should be used as the basis of all GitHub
+Repositories during this course.</li>
+<li>There is a <a href="https://github.com/orgs/UoMResearchIT/projects/270/views/1" class="external-link">project
+template</a> which should be used as the basis of all GitHub
 Projects.</li>
 <li>Some additional setup is required to new repos and projects,
 specifically the importing of rulesets and the addition of workflows
@@ -607,7 +626,7 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/agile-training-workshop/github_setup.html",
   "identifier": "https://UoMResearchIT.github.io/agile-training-workshop/github_setup.html",
   "dateCreated": "2026-04-26",
-  "dateModified": "2026-05-22",
+  "dateModified": "2026-05-23",
   "datePublished": "2026-05-23"
 }
 
