@@ -37,18 +37,6 @@ When naming the repository, please use capitalised words separated by dashes. Fo
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-
-
-::::::::::::::::::::::::::::::::::::: callout
-
-Note that when setting the repository on GitHub, you need to select the template from the dropdown. Leave `Include all branches` unchecked. You will note that a `main` branch is not created. This is fine as this can be created when you first create a release as you will discover in a later lesson.
-
-There are also associated rulesets to be imported to ensure GitFlow is enforced for all repository users. Be sure to follow the instructions in the README to turn this feature on.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
-
-![GitHub repo creation screen](./fig/create_repo.png){alt='Screenshot of repo creation screen'}
-
 ## Template GitHub Project
 
 New projects should be created from the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). For the training course, we do not have an RTP reference so you can use a name such as "__[INTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
