@@ -18,11 +18,26 @@ If any screenshots are difficult to read in dark mode, you can switch the course
 
 ## Template Repo
 
-There is a departmental repo template that you will use for all the tasks during this course. It is also the template you should use as part of your day-to-day job:
+There is a repository template that has been specifically created for this course, based on the RSE Department at the University of Manchester’s official repository template. It has been prepared by the facilitators and includes pre-populated tasks that you will use throughout the course.
 
-- [RSE Repository Template](https://github.com/UoMResearchIT/RSE-Repository-Template)
+This template will be shared with each group during the course by their facilitator.
 
-New repositories should be created from the above template and named with capitalised words and dashes between words e.g. My-New-Repo as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). Something like "Agile-Training-YEAR-Group-A" would be a suitable name.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+**INSTRUCTOR NOTE: Creating a Repository from the Template**
+
+New repositories should be created from this [template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository).
+
+Please read the README file in the template repository before creating the repository for your group. It explains how to correctly generate a new repository from the template, including ensuring that all pre-populated issues created by the course authors are copied into your new repository.
+
+When naming the repository, please use capitalised words separated by dashes. For example:
+`Agile-Training-DisCouRSE-YEAR-Group-A` is an appropriate naming format.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+
 
 ::::::::::::::::::::::::::::::::::::: callout
 
