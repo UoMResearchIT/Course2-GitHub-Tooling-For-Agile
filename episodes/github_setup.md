@@ -99,12 +99,29 @@ While completing this challenge, you should talk your Development Team through e
   - In the project, go to Settings (in the `...` menu), choose "Manage access" on the left and then Invite collaborators by searching via username in the search box
   - Reference: [Managing access to GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-access-to-your-projects)
 
-__Developers__:
 
-- Set up your local environment
-  - Clone your team's new repository to your local machine
-  - Open your new local repo in the IDE (or follow README instructions if command line based)
-  - "Watch" your repository so that you receive notifications about it by email during the training
+**Developers:**
+
+* Set up your working environment for the course.
+
+* _If you are comfortable with Git and IDEs:_
+
+  * Clone your team’s new repository to your local machine.
+  * Open the repository in your preferred IDE.
+  * Follow the instructions in the README if the project uses a command-line workflow.
+
+* _If you are new to Git or development tools:_
+
+  * You can download the repository as a **ZIP file** directly from GitHub.
+  * Unzip it and open the folder in your file explorer.
+  * Most of the work in this course involves editing **Markdown (.md) files**, which can be edited using simple text editors (no IDE required).
+
+* To submit changes:
+
+  * You can upload edited files directly back to GitHub using the **“Upload files”** option in the browser (no Git commands required).
+
+* Finally, enable notifications (“Watch” the repository) so you receive updates during the training.
+
 
 __Everyone__:
 
