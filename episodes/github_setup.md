@@ -112,13 +112,13 @@ While completing this challenge, you should talk your Development Team through e
 
 * _If you are new to Git or development tools:_
 
-  * You can download the repository as a **ZIP file** directly from GitHub. (see how to (download section)[#how-to-download-a-repository-from-github-without-using-git-beginners] below)
+  * You can download the repository as a **ZIP file** directly from GitHub. (see how to [download section](#how-to-download-a-repository-from-github-without-using-git-beginners) below)
   * Unzip it and open the folder in your file explorer.
   * Most of the work in this course involves editing **Markdown (.md) files**, which can be edited using simple text editors (no IDE required).
 
 * To submit changes:
 
-  * You can upload edited files directly back to GitHub using the **“Add files”** option in the browser (no Git commands required). (see how to (upload section)[#how-to-upload-files-directly-on-github-without-using-git-beginners] below)
+  * You can upload edited files directly back to GitHub using the **“Add files”** option in the browser (no Git commands required). (see how to [upload section](#how-to-upload-files-directly-on-github-without-using-git-beginners) below)
 
 * Finally, enable notifications (“Watch” the repository) so you receive updates during the training.
 
