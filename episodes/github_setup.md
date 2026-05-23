@@ -123,8 +123,8 @@ If you have any problems, remember that you can ask your team mates or the organ
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
-- There is a [departmental repository template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) which should be used as the basis of all GitHub Repositories.
-- There is a [departmental project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) which should be used as the basis of all GitHub Projects.
+- There is a [repository template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) which should be used as the basis of all GitHub Repositories during this course.
+- There is a [project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) which should be used as the basis of all GitHub Projects.
 - Some additional setup is required to new repos and projects, specifically the importing of rulesets and the addition of workflows respectively.
 - Your newly created project can be linked to your repos via their "Projects" tab.
 
