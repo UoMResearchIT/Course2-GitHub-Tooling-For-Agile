@@ -32,14 +32,14 @@ New repositories should be created from this [template](https://github.com/UoMRe
 Please read the README file in the template repository before creating the repository for your group. It explains how to correctly generate a new repository from the template, including ensuring that all pre-populated issues created by the course authors are copied into your new repository.
 
 When naming the repository, please use capitalised words separated by dashes. For example:
-`Agile-Training-DisCouRSE-YEAR-Group-A` is an appropriate naming format.
+`Agile-Training-External-YEAR-Group-A` is an appropriate naming format.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## Template GitHub Project
 
-New projects should be created from the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). For the training course, we do not have an RTP reference so you can use a name such as "__[INTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
+New projects should be created from the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) provided by the course authors. Please ensure the project name follows this format: "__[EXTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
 
 ## Have a Go
 
