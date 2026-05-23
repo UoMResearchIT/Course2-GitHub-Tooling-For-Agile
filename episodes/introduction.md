@@ -17,7 +17,7 @@ Roles will be guided as follows:
   All participants will primarily work as [Developer](../learners/reference.md#developer), focusing on delivering tasks, collaborating within the team, and contributing to the sprint goals.
 
 * **Facilitator / Product Owner:**
-In this course we include participants acting as a [Facilitator](../profiles/profiles.html#facilitator). This is not a formal [Scrum](../learners/reference.md#scrum) role, but for the purposes of the course, the facilitator will take on a [Product Owner](../learners/reference.md#product-owner) like responsibility, representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. There will also be an opportunity for you to step into a [Product Owner](../learners/reference.md#product-owner) role during selected activities, reflecting situations where you may need to interpret or represent stakeholder needs in practice.
+In this course we include participants acting as a [Facilitator](../profiles/profiles.html#facilitator). This is not a formal [Scrum](../learners/reference.md#scrum) role, but for the purposes of the course, the facilitator will take on a [Product Owner](../learners/reference.md#product-owner) like responsibility, representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. There will also be an opportunity for you to step into a [Product Owner](../learners/reference.md#product-owner) role during selected challenges, reflecting situations where you may need to interpret or represent stakeholder needs in practice.
 
 
 
