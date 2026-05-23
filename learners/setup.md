@@ -3,13 +3,13 @@ title: "Setup"
 ---
 
 
-## 1. Prerequisites for Course Participants
+## Prerequisites for Course Participants
 
 This course builds on the "**Agile Fundamentals**" course. Before attending this course, all participants are expected to complete the "**Agile Fundamentals**" course as a prerequisite.
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq 
 
-### For Both Online and In-Person Participants
+### Both Online and In-Person Participants
 
 #### Learn Scrum Roles
 
