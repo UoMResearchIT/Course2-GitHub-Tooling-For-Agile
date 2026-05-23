@@ -53,8 +53,7 @@ __Scrum Masters__:
 While completing this challenge, you should __screen share__ and talk your Development Team through each step. Point out where to find key elements in the GitHub interface and explain what you're doing as you go. This will help ensure your team understands the process and can follow it in future.
 
 - Access your template repo in GitHub
-  - Open the repo that has been provided to you by the facilitator
-  - Ensure GitFlow is enforced for all repository users (see 'callout' above) by following the instructions in the README
+  - Open the repo that has been provided to you by the facilitator.
 
 - Create your GitHub Project
   - Open the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1)
