@@ -112,7 +112,7 @@ While completing this challenge, you should talk your Development Team through e
 
 * _If you are new to Git or development tools:_
 
-  * You can download the repository as a **ZIP file** directly from GitHub.
+  * You can download the repository as a **ZIP file** directly from GitHub. (see image below)
   * Unzip it and open the folder in your file explorer.
   * Most of the work in this course involves editing **Markdown (.md) files**, which can be edited using simple text editors (no IDE required).
 
@@ -131,6 +131,8 @@ __Everyone__:
   - It is recommended to have the project open throughout the day as a developer and keep [Issues](../learners/reference.md#issue-github) up-to-date with regular comments.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
+
+![How to download a repository without cloning](./fig/download_repo.png){alt='Downloading a GitHub repository as a ZIP file'}
 
 ::::::::::::::::::::::::::::::::::::: callout
 
