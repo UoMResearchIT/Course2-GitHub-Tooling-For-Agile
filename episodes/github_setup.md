@@ -160,7 +160,7 @@ __Everyone__:
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-If you have any problems, remember that you can ask your team mates or the organisers at any time. Don't struggle alone!
+If you have any problems, remember that you can ask your team mates or the facilitators at any time. Don't struggle alone!
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
