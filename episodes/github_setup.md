@@ -58,7 +58,7 @@ While completing this challenge, you should __screen share__ and talk your Devel
 - Create your GitHub Project
   - Open the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1)
   - Click on the green 'Use this template' button
-  - Name your project, using our project naming guidelines (see above)
+  - Name your project, using our project naming guidelines ([see Template GitHub Project section](#template-github-project))
   - Click the green 'Use template' button
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
