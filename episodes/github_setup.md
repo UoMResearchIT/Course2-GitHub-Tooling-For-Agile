@@ -112,13 +112,13 @@ While completing this challenge, you should talk your Development Team through e
 
 * _If you are new to Git or development tools:_
 
-  * You can download the repository as a **ZIP file** directly from GitHub. (see image below)
+  * You can download the repository as a **ZIP file** directly from GitHub. (see how to (download section)[#how-to-download-a-repository-from-github-without-using-git-beginners] below)
   * Unzip it and open the folder in your file explorer.
   * Most of the work in this course involves editing **Markdown (.md) files**, which can be edited using simple text editors (no IDE required).
 
 * To submit changes:
 
-  * You can upload edited files directly back to GitHub using the **“Upload files”** option in the browser (no Git commands required).
+  * You can upload edited files directly back to GitHub using the **“Add files”** option in the browser (no Git commands required). (see how to (upload section)[#how-to-upload-files-directly-on-github-without-using-git-beginners] below)
 
 * Finally, enable notifications (“Watch” the repository) so you receive updates during the training.
 
@@ -132,7 +132,31 @@ __Everyone__:
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+### How to download a repository from GitHub without using Git (beginners)
+
 ![How to download a repository without cloning](./fig/download_repo.png){alt='Downloading a GitHub repository as a ZIP file'}
+
+### How to upload files directly on GitHub without using Git? (beginners)
+
+1. Open your team’s GitHub repository in your web browser.
+
+2. Navigate to the folder where you want to upload your updated file(s).
+
+3. Select **Add file** near the top-right of the file list.
+
+4. Choose **Upload files** from the dropdown menu.
+
+5. Drag and drop your edited file(s) into the upload area, or select them manually from your computer.
+
+6. Wait for GitHub to finish processing the uploaded files.
+
+7. Scroll to the bottom of the page and add a short description of your changes in the **Commit changes** box.
+
+8. Select **Commit changes** to upload the files to the repository.
+
+
+
+![How to upload files directly on GitHub without using Git](./fig/upload_files.png){alt='Uploading files directly on GitHub without using Git'}
 
 ::::::::::::::::::::::::::::::::::::: callout
 
