@@ -2,25 +2,39 @@
 title: "Setup"
 ---
 
-## Pre-Reading
-Before arriving on day one, please complete the following:
 
-- **Introductory Presentation**  
-Watch the [Introductory Presentation](https://youtu.be/T5E7PMWtIN0).
+## Prerequisites for Course Participants
 
-- **Agile Methods for RSEs Handbook & Glossary**  
-Read the [Agile Methods for RSEs Handbook](../learners/handbook.md) and [Glossary](../learners/reference.md#glossary). The handbook is the single point of truth for how we, as an RSE department, conduct our RSE service delivery operation. This course is an opportunity for you to put this operational manual into practice in a sandbox environment. For some of you, the process will be unfamiliar. For others, it may simply be small changes to what you have been doing for many years.  
+This course builds on the "**Agile Fundamentals**" course. Before attending this course, all participants are expected to complete the "**Agile Fundamentals**" course as a prerequisite.
 
-> **Note:** This handbook will remain live for reference during and after the course and will be updated with any changes in future policy.
+::::::::::::::::::::::::::::::::::::::::::  prereq 
 
-- **Roles in Learner Profiles**  
-Review and familiarise yourself with the [defined roles for this course](../profiles/profiles.html). These will help clarify expectations for your participation in the course.
- 
-- **[Optional] Scrum Guide**  
-For a broader understanding of Scrum as an Agile methodology, you can refer to the official [Scrum Guide](https://scrumguides.org/scrum-guide.html), though it's not required for this course.
+### Both Online and In-Person Participants
 
-::::::::::::::::::::::::::::::::::::: callout
+#### Learn Scrum Roles
 
-How the RSE department uses Git and GitHub, as well as our agile service delivery process, is all defined in the [Agile Methods for RSEs Handbook](../learners/handbook.md). The content within the handbook has been agreed by our Project and Service Management Team and, through your duties as an RSE (not just on the training course!), you are expected to practice development and project management as set out in the handbook.
+1. Check your assigned role for the course, which will be shared with you before the workshop:
 
-::::::::::::::::::::::::::::::::::::::::::::::::
+   * [Developer](../learners/reference.md#developer)
+   * [Scrum Master](../learners/reference.md#scrum-master)
+   * [Product Owner](../learners/reference.md#product-owner)
+
+2. Review the [Learner Profiles](../profiles/profiles.html) to understand:
+
+   * Your role and responsibilities
+   * Expectations during the course
+   * How you will participate in workshop activities
+
+#### Create a GitHub Account
+
+Please make sure you have a GitHub account before attending the workshop.
+
+* If you already have an account, no further action is needed.
+* If you do not have an account yet, please sign up at:
+
+  * [GitHub](https://github.com/)
+
+Having a GitHub account ready in advance will help ensure a smooth setup and participation experience during the workshop.
+
+::::::::::::::::::::::::::::::::::::::::::
+
