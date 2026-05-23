@@ -6,11 +6,20 @@ exercises: 0
 
 ## Outline
 
-* You are going to be part of a [Scrum Team](../learners/reference.md#scrum-team) for the next day working on a micro-project.
-* On this course, you will assume the following roles based on the duties you are expected to perform at your grade:
-  * **G7s**: At least 1 sprint as [Scrum Master](../learners/reference.md#scrum-master). Potentially switching to a [Developer](../learners/reference.md#developer) role if there is more than one G7 in your team. As a [Scrum Master](../learners/reference.md#scrum-master) in this course, your expected responsibilities are outlined [here](../profiles/profiles.html#scrum-master).
-  * **G4/G5/G6**: All sprints as [Developer](../learners/reference.md#developer). You can find the expected responsibilities for the Developer role [here](../profiles/profiles.html#developer).
-Where this course varies to a real department project, is that we also have people acting a **[Facilitator](../profiles/profiles.html#facilitator)**. This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, will assume the role of [Product Owner](../learners/reference.md#product-owner), representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)) who are only "lightly engaged" with the process, and will help you clarify requirements as needed. There will be an opportunity for you to act as a [Product Owner](../learners/reference.md#product-owner) yourself during some of the challenges, as this is something you will likely need to do in reality from time to time.
+You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short micro-project together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
+
+Roles will be guided as follows:
+
+* **Scrum Master (rotation-based):**
+  If you have a background in project management or coordination, you are encouraged to take on the [Scrum Master](../learners/reference.md#scrum-master) role. If more than one person fits this description, you can rotate this responsibility between sprints so everyone gets a chance to experience it.
+
+* **Developers (default role):**
+  All participants will primarily work as [Developer](../learners/reference.md#developer), focusing on delivering tasks, collaborating within the team, and contributing to the sprint goals.
+
+* **Facilitator / Product Owner:**
+In this course we include participants acting as a [Facilitator](../profiles/profiles.html#facilitator). This is not a formal [Scrum](../learners/reference.md#scrum) role, but for the purposes of the course, the facilitator will take on a [Product Owner](../learners/reference.md#product-owner) like responsibility, representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. There will also be an opportunity for you to step into a [Product Owner](../learners/reference.md#product-owner) role during selected activities, reflecting situations where you may need to interpret or represent stakeholder needs in practice.
+
+
 
 ## Agenda
 
