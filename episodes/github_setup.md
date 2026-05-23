@@ -18,7 +18,7 @@ If any screenshots are difficult to read in dark mode, you can switch the course
 
 ## Template Repo
 
-There is a repository template that has been specifically created for this course, based on the RSE Department at the University of Manchester’s official repository template. It has been prepared by the facilitators and includes pre-populated tasks that you will use throughout the course.
+There is a repository template that has been specifically created for this course, based on the RSE Department at the University of Manchester’s official repository template. It has been prepared by the course authors and includes pre-populated tasks that you will use throughout the course.
 
 This template will be shared with each group during the course by their facilitator.
 
