@@ -65,7 +65,7 @@ While completing this challenge, you should __screen share__ and talk your Devel
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-Be sure to follow the handbook closely when setting up a new project from the template. You will want to ensure that you have configured and enabled the "Auto-Add to Project" workflow to ensure that Issues added to the repositories feeding the project are added automatically to the Backlog.
+You will want to ensure that you have configured and enabled the "Auto-Add to Project" workflow to ensure that Issues added to the repositories feeding the project are added automatically to the Backlog.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
