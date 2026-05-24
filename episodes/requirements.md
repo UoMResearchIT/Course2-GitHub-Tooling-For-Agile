@@ -40,18 +40,6 @@ These items (known as [Issues](../learners/reference.md#issue-github) in GitHub 
 
 As part of [Sprint Planning](../learners/sprint_planning.md), the [Development Team](../learners/reference.md#development-team) will use the [Issues](../learners/reference.md#issue-github) developed by the [Product Owner](../learners/reference.md#product-owner) to generate more granular tasks for them to complete during a Sprint.
 
-## Types of Requirements
-
-### Functional Requirements
-[Functional Requirements](../learners/reference.md#functional-requirements) are based on the functionality that the user wants to see, in order for the product to fulfil their specific needs. 
-
-### Non-Functional Requirements
-[Non-Functional Requirements](../learners/reference.md#non-functional-requirements) are based on expectations of the system, rather than specific tasks that the user wants to perform. They related to things like usability, scalability and performance. They are usually defined by the developers, rather than by the user.
-
-The following table shows the main differences between the two types of requirements:
-![Functional vs Non-Functional Requirements](./fig/Requirements_func_nonfunc.png){alt='Table of functional vs non-functional requirements.'}
-[Figure source: www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/](https://www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/)
-
 ## Requirements Prioritisation using MuSCoW
 A list of requirements (both [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements)) can be ellicited from the stakeholder needs by the [Product Owner](../learners/reference.md#product-owner) (the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) in today's set-up). These can 
 each be assigned one of the following categories: 
