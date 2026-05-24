@@ -42,7 +42,7 @@ As part of [Sprint Planning](../learners/sprint_planning.md), the [Development T
 
 ## Requirements Prioritisation using MoSCoW
 
-As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation frameworks [[you can see list here](https://www.atlassian.com/agile/product-management/prioritization-framework)], but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](../../external/Agile-Fundamentals-Training/episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) for more details or for recap.
+As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation frameworks [[you can see list here](https://www.atlassian.com/agile/product-management/prioritization-framework)], but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](../external/Agile-Fundamentals-Training/episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) for more details or for recap.
 
 As a quick recap, MoSCoW stands for:
 
