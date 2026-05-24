@@ -81,17 +81,20 @@ Figure source: [https://www.atlassian.com/agile/project-management/epics-stories
 Next we can begin to consider how these high-level requirements can be translated into [Issues](../learners/reference.md#issue-github) residing in our [GitHub Project](../learners/reference.md#github-project). In [Scrum](../learners/reference.md#scrum), [Functional Requirements](../learners/reference.md#functional-requirements) are expressed as [User Stories](../learners/reference.md#user-story), requirements written from the perspective of an end-user.
 
 #### A User Story Template and Some Examples
-What defines a user story is how it is expressed. It uses a sentence template:
+What defines a User Story is the way it is expressed. As a recap from the Agile Fundamentals course, User Stories should use a consistent structure:
 
-_"As a [persona], I [want to], [so that]."_
+```
+As a <user role>,
+I want <activity>
+so that <business value>
+```
 
 - As a postgrad, I want to collaborate with fellow students on the system to run analyses on the data.
 - As a researcher, I want to calibrate our model by uploading existing data sets as text files. 
 - As a manager, I want to be able to view my colleagues progress graphically, so I can better report our success and failures.
 
- Where possible, [Functional Requirements](../learners/reference.md#functional-requirements) must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [department repo template](https://github.com/UoMResearchIT/RSE-Repository-Template). As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear what the [Definition of Done](../learners/reference.md#definition-of-done) looks like.
-
-[Non-Functional Requirements](../learners/reference.md#non-functional-requirements) can be simply stated without any particular syntax.  
+Where possible, requirements must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [repo template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) provided to you by your course facilitator. As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear what the [Definition of Done](../learners/reference.md#definition-of-done) looks like.
+ 
  
 ## Epics
 Epics are large bodies of work that take multiple sprints to complete (e.g. the application needs to have a low memory footprint, or it needs to run fast). They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple repositories. (See the [Issue Hierarchies](../learners/handbook.md#issue-hierarchies) section of the handbook for more details on Managing Epics.) The departmental [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/33) provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
