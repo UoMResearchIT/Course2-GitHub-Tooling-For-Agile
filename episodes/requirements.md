@@ -24,7 +24,7 @@ exercises: 0
 
 ## Introduction
 
-As covered in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in the [Product Discovery chapter](../../external/Agile-Fundamentals-Training/episodes/requirements.md), 
+As covered in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in the [Product Discovery chapter](../external/Agile-Fundamentals-Training/episodes/requirements.md), 
 
 > “In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.”
 
