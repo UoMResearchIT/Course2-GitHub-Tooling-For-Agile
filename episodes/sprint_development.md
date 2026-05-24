@@ -15,7 +15,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Learn about the Git and GitHub conventions followed by the RSE dept.
+- Learn about some GitHub conventions that you can use.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
