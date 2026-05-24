@@ -40,16 +40,19 @@ These items (known as [Issues](../learners/reference.md#issue-github) in GitHub 
 
 As part of [Sprint Planning](../learners/sprint_planning.md), the [Development Team](../learners/reference.md#development-team) will use the [Issues](../learners/reference.md#issue-github) developed by the [Product Owner](../learners/reference.md#product-owner) to generate more granular tasks for them to complete during a Sprint.
 
-## Requirements Prioritisation using MuSCoW
-A list of requirements (both [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements)) can be ellicited from the stakeholder needs by the [Product Owner](../learners/reference.md#product-owner) (the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) in today's set-up). These can 
-each be assigned one of the following categories: 
+## Requirements Prioritisation using MoSCoW
 
-- **Mu**st have
-- **S**hould have
-- **Co**uld have
-- **W**on't have
+As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation techniques, but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](https://fluffy-carnival-z2my5yg.pages.github.io/requirements.html#prioritisation-of-user-stories-release-planning) for more details.
 
-When the time comes to translate these into GitHub [Issues](../learners/reference.md#issue-github), the template project you have been given provides a custom field for categorising the Issues by MuSCoW.
+As a quick recap, MoSCoW stands for:
+
+* **Mu**st have
+* **S**hould have
+* **Co**uld have
+* **W**on’t have
+
+As the purpose of this course is to help you become proficient in using GitHub as a tool for Agile project management, when the time comes to translate requirements into GitHub [Issues](../learners/reference.md#issue-github), the template project you have been provided includes a custom field for categorising Issues using the MoSCoW prioritisation method.
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -59,37 +62,18 @@ When the time comes to translate these into GitHub [Issues](../learners/referenc
 1. **Identify Requirements:**
 
    * Your facilitator will act in the **P.O.** role.
-   * They will have drawn up a list of requirements. You need to separate them into:
-
-     * [Functional Requirements](../learners/reference.md#functional-requirements)
-     * [Non-Functional Requirements](../learners/reference.md#non-functional-requirements)
-   * Use the [RSE Request Document](../learners/rse_request_doc.md#rse-request-document-for-micro-project) as a guide.
-   * You can do this on a shared whiteboard online or a sheet of paper in-person.
+   * They will have drawn up a list of requirements. You need to :
 
 2. **Assign Priorities:**
 
    * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs.
-   * Present the MuSCoW priorities to the Facilitator acting as stakeholder.
+   * Present the MuSCoW priorities to the Facilitator representing stakeholders acting as P.O.
+   * Use the [Request Document](../learners/rse_request_doc.md#rse-request-document-for-micro-project) as a guide.
 
 3. **Further Instructions:**
 
    * **Scrum Masters:** Ensure that all members of the team are involved.
 
-:::::::::::::::::::::::: solution 
-
-## Output
-A document or whiteboard with identified high-level requirements:
-
-```output
- E.g. functional requirement: 
- 'Each recipe should be stored in the correct cuisine folder, with the file named using underscores instead of spaces.' 
- [Should Have]
- 
- E.g. [Non-Functional Requirement](../learners/reference.md#non-functional-requirements): 
- 'All recipes should follow a consistent format with sections for Ingredients, Method, and Serving Suggestions.' [Must Have]
-```
-
-::::::::::::::::::::::::
 :::::::::::::::::::::::::::::::::::::
 
 ## Breaking Requirements Down into User Stories and Tasks
