@@ -34,7 +34,13 @@ A recap from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pag
 - Using the combination of priority scores and story points, [Development Team](../learners/reference.md#development-team) evaluates whether the Sprint Goal matches the team’s capacity:
     - If the Sprint Goal is too large or too small, the Development Team negotiates adjustments with the Product Owner. Once updated, the tasks relevant to the new Sprint Goal are finalised for inclusion in the upcoming sprint.
     - If the Sprint Goal matches the team’s capacity, no update is needed, and the selected tasks are simply added to the upcoming sprint.
- 
+
+In short, the main steps involved in the sprint planning meeting, which you learned in detail in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under [Sprint Planning chapter](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#33-conduct-the-sprint-planning-meeting), are as follows:
+
+1. Define the Sprint Goal
+2. Identify candidate backlog items
+3. Estimate Effort / Story Points
+4. Create the Sprint Backlog & Commit for the Next Sprint
 
 ## Creating new Sprint Iterations in GitHub
 Each new sprint [Iteration](../learners/reference.md#iteration) needs to be added to the [GitHub Project](../learners/reference.md#github-project) manually, with the sprint's start and end dates added. To do this, in your [GitHub Project](../learners/reference.md#github-project)'s web-page, click on the ellipse ("...") on the top right-hand side. Select 'Settings' and then select 'Sprints' on the left-hand column of the 'Settings' page. On the 'Sprint Field Settings' page, select 'Add Iteration' and set the start and end dates of the new sprint. 
