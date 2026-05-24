@@ -58,19 +58,16 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 ## Challenge 1: Can you do it?
 
-
-1. **Identify Requirements:**
-
    * Your facilitator will act in the **P.O.** role.
    * They will have drawn up a list of requirements. You need to :
 
-2. **Assign Priorities:**
+1. **Assign Priorities:**
 
-   * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs.
+   * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs. You can do this on a whiteboard or sheet of paper.
    * Present the MuSCoW priorities to the Facilitator representing stakeholders acting as P.O.
    * Use the [Request Document](../learners/rse_request_doc.md#rse-request-document-for-micro-project) as a guide.
 
-3. **Further Instructions:**
+2. **Further Instructions:**
 
    * **Scrum Masters:** Ensure that all members of the team are involved.
 
