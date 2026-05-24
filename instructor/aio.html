@@ -626,7 +626,7 @@ their facilitator.</em></p>
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Instructor Note </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <p><strong>INSTRUCTOR NOTE: Creating a Repository from the
 Template</strong></p>
@@ -976,7 +976,7 @@ the product backlog for the sprint planning meeting. There are many
 prioritisation frameworks [<a href="https://www.atlassian.com/agile/product-management/prioritization-framework" class="external-link">you
 can see list here</a>], but the one we learned and used in the Agile
 Fundamentals course is MoSCoW, which we will also use in this course.
-Please see the <a href="../../external/Agile-Fundamentals-Training/episodes/requirements.html#22115-prioritisation-of-user-stories--release-planning">Prioritise
+Please see the <a href="../external/Agile-Fundamentals-Training/episodes/requirements.html#22115-prioritisation-of-user-stories--release-planning">Prioritise
 Stories using MoSCoW section in the Agile Fundamentals Course</a> for
 more details or for recap.</p>
 <p>As a quick recap, MoSCoW stands for:</p>
@@ -1370,7 +1370,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-sprint_planning"><p>Content from <a href="sprint_planning.html">Sprint Planning</a></p>
 <hr>
-<p>Last updated on 2026-05-15 |
+<p>Last updated on 2026-05-24 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/sprint_planning.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 20 minutes</p>
@@ -1410,19 +1410,16 @@ team</li>
 <section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
 </h2>
 <hr class="half-width">
-<p>At the beginning of each sprint cycle, the <a href="reference.html#development-team">Development Team</a>, Project
-Manager (<a href="reference.html#scrum-master">Scrum Master</a>) and <a href="reference.html#product-owner">Product Owner</a> will attend a <a href="reference.html#sprint-planning">Sprint Planning</a> meeting, to
-agree the scope of the upcoming <a href="reference.html#sprint">Sprint</a>. More detail on this event can
-be found in the <a href="handbook.html#sprint-planning">Sprint Planning
-section of the handbook</a>.</p>
-<p>Where an RSE is working on a project at 40%, work must be planned in
-4-week “Sprints” (equivelant to 8 days of effort for one RSE). This
-ensures that the customer (<a href="reference.html#product-owner">Product Owner</a>) is regularly
-engaged and progress is kept under review by the Project Manager (<a href="reference.html#scrum-master">Scrum Master</a>).</p>
+<p>A recap from the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a>: At the beginning of each sprint cycle, the <a href="reference.html#development-team">Development Team</a>, <a href="reference.html#scrum-master">Scrum Master</a>(This could be a
+Project Manager in your team, depending on how your team operates) and
+<a href="reference.html#product-owner">Product Owner</a> will attend a
+<a href="reference.html#sprint-planning">Sprint Planning</a> meeting, to
+agree the scope of the upcoming <a href="reference.html#sprint">Sprint</a>.</p>
 <ul>
 <li>The <a href="reference.html#scrum-master">Scrum Master</a> (Project
-Manager G7 RSE) chairs the meeting, ensures the procedure is followed
-and gets everyone to agree the sprint’s start and end dates.</li>
+Manager) chairs the meeting, ensures the procedure is followed and gets
+everyone to agree the sprint’s start and end dates.</li>
 <li>The <a href="reference.html#product-owner">Product Owner</a> will
 share the highest priority <a href="reference.html#issue-github">Issues</a> (Stories and Tasks) and
 possibly <a href="reference.html#epic">Epics</a> too.</li>
@@ -1446,9 +1443,16 @@ and the selected tasks are simply added to the upcoming sprint.</li>
 </ul>
 </li>
 </ul>
-<p>Here is a reminder of the slide that visualises the <a href="reference.html#sprint-planning">Sprint Planning</a> meeting. <img src=".././fig/sprint_planning_from_slide.png" alt="Sprint Planning visualisation from slides" class="figure"> The following
-challenges will walk us through this process.</p>
-</section><section><h2 class="section-heading" id="creating-new-sprint-iterations-in-github">Creating new Sprint Iterations in GitHub<a class="anchor" aria-label="anchor" href="#creating-new-sprint-iterations-in-github"></a>
+<p>In short, the main steps involved in the sprint planning meeting,
+which you learned in detail in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a> under <a href="../external/Agile-Fundamentals-Training/episodes/sprint_planning.html#33-conduct-the-sprint-planning-meeting">Sprint
+Planning chapter</a>, are as follows:</p>
+<ol style="list-style-type: decimal">
+<li>Define the Sprint Goal</li>
+<li>Identify candidate backlog items</li>
+<li>Estimate Effort / Story Points</li>
+<li>Create the Sprint Backlog &amp; Commit for the Next Sprint</li>
+</ol></section><section><h2 class="section-heading" id="creating-new-sprint-iterations-in-github">Creating new Sprint Iterations in GitHub<a class="anchor" aria-label="anchor" href="#creating-new-sprint-iterations-in-github"></a>
 </h2>
 <hr class="half-width">
 <p>Each new sprint <a href="reference.html#iteration">Iteration</a>
@@ -1610,7 +1614,7 @@ Goal</a> to aim for and the Sprint is now ready to begin.</p>
 <div class="callout-content">
 <ul>
 <li>At the start of each sprint, there is a <a href="reference.html#sprint-planning">Sprint Planning</a> Meeting</li>
-<li>The Sprint Planning Meeting is attended by the <a href="reference.html#scrum-team">Scrum Team</a>: The <a href="reference.html#product-owner">Product Owner</a>, <a href="reference.html#scrum-master">Scrum Master</a> and <a href="reference.html#development-team">Development Team</a>
+<li>The Sprint Planning Meeting is attended by the <a href="reference.html#scrum-team">Scrum Team</a>, <a href="reference.html#product-owner">Product Owner</a>, and <a href="reference.html#development-team">Development Team</a>
 </li>
 <li>The <a href="reference.html#product-owner">Product Owner</a> ensures
 that the highest priority <a href="reference.html#issue-github">Issues</a> are highlighted.</li>
