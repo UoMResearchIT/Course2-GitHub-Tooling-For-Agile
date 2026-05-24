@@ -14,7 +14,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Get hands-on experience of breaking down an RSE Request document into requirements.
+- Get hands-on experience of breaking down a Request document into requirements.
 - Learn how to state requirements as Stories and Tasks and add these to a [GitHub Project](../learners/reference.md#github-project).
 - Know how to prioritise a list of requirements using [GitHub Project](../learners/reference.md#github-project) labels and fields.
 - Learn about how we use [Epics](../learners/reference.md#epic) to represent larger bodies of work.
@@ -164,7 +164,7 @@ It is important to write clear titles and descriptions for all [Issues](../learn
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-It may be necessary to create an [Issue-Only Repository](../learners/handbook.md#issue-only-repositories) and aggregate [Issues](../learners/reference.md#issue-github) onto a single project backlog from multiple repositories to ensure the full scope of the project is visible. The [GitHub Project](../learners/reference.md#github-project) must be created at the organisation level from the department template (see [Setup](../episodes/setup.md)) and linked to all relevant repositories. Auto-add workflows for each member repository can be configured by duplicating the default workflow provided in the project template.
+The steps in this course may feel different to you from the Agile Fundamentals course, but remember that the purpose of this course is not to repeat the Agile Fundamentals course. You have already learned core Agile principles there. Since this is a one-day course, our focus is instead on how we can use GitHub as a tool for Agile project management, allowing more time to practice GitHub features while still applying Agile concepts at a higher level.
 
 ::::::::::::::::::::::::::::::::::::: 
 
@@ -200,7 +200,7 @@ Our [Product Backlog](../learners/reference.md#product-backlog-backlog) is now u
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- The RSE Request document forms the basis for gathering [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) requirements.
+- The Request document forms the basis for gathering requirements.
 - We can use the MuSCoW strategy to help Stakeholders to prioritise the list of requirements.
 - Requirements are broken down into [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are added to the [GitHub Project](../learners/reference.md#github-project) as [Issues](../learners/reference.md#issue-github).
 - The new Issues added to the [Product Backlog](../learners/reference.md#product-backlog-backlog) must to be prioritised, led by the [Product Owner](../learners/reference.md#product-owner).
