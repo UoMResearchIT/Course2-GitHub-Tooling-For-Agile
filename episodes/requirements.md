@@ -50,7 +50,7 @@ each be assigned one of the following categories:
 - **Co**uld have
 - **W**on't have
 
-When the time comes to translate these into GitHub [Issues](../learners/reference.md#issue-github), the departmental [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/33) provides a custom field for categorising the Issues by MuSCoW.
+When the time comes to translate these into GitHub [Issues](../learners/reference.md#issue-github), the template project you have been given provides a custom field for categorising the Issues by MuSCoW.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -59,13 +59,13 @@ When the time comes to translate these into GitHub [Issues](../learners/referenc
 
 1. **Identify Requirements:**
 
-   * In your teams, take on the **P.O.** role.
-   * Draw up a list of requirements, separating them into:
+   * Your facilitator will act in the **P.O.** role.
+   * They will have drawn up a list of requirements. You need to separate them into:
 
      * [Functional Requirements](../learners/reference.md#functional-requirements)
      * [Non-Functional Requirements](../learners/reference.md#non-functional-requirements)
    * Use the [RSE Request Document](../learners/rse_request_doc.md#rse-request-document-for-micro-project) as a guide.
-   * You can do this on a whiteboard or sheet of paper.
+   * You can do this on a shared whiteboard online or a sheet of paper in-person.
 
 2. **Assign Priorities:**
 
@@ -130,28 +130,33 @@ An [Issue](../learners/reference.md#issue-github) in GitHub Projects is a generi
 To add a new Issue, go to your [GitHub Project](../learners/reference.md#github-project), find the [Product Backlog](../learners/reference.md#product-backlog-backlog) view and then click on the '+' symbol next to "Add Item" text and click on "Create a New Issue". If adding an Issue directly in the project view like this you will see that it is created as a "draft" or note to begin with. You must convert these drafts into Issues as soon as possible. In the side panel displayed when the Issue is clicked you can select "Convert to Issue" to assign the Issue to a repository and enabled all the options. It may be necessary to create an [Issue-Only Repository](../learners/handbook.md#issue-only-repositories) to hold issues that wouldn't make sense living alongside code. You can aggregate Issues from multiple repositories in the same project and even ducplicate the auto-add workflow to automatically add issues from multiple repositories.
 
 ### Examples of User Stories for the Micro Project
-Below is an example of some [User Stories](../learners/reference.md#user-story) that have been generated from the request document. These are written in the User Story style and map directly onto one of the stakeholder needs in the request document. They may all be considered to be part of an [Epic](../learners/reference.md#epic) called "Displaying Data on the UI".
+Below is an example of some [User Stories](../learners/reference.md#user-story) that have been generated from the request document. These are written in the User Story style and map directly onto one of the stakeholder needs in the request document. They may all be considered to be part of an [Epic](../learners/reference.md#epic) called "Project Setup & Content Standards".
 
 | Req. # (from request doc) | Task Detail         |
 | ------------- | ----------------------------------------------------------|
-| 1             | As a user, I would like to see a list of all recipes in a table along with their cuisine category and contributer's name |
-| 1             | As a user, I would like to see a list of ingreadiants, methods and serving suggestions |
-| 1             | As a contributor, I would like to include preperation and cooking times so that readers can plan their meals |
+| 1             | As a contributor, I want a standard Markdown recipe template, so that all recipes are consistent and easy to edit and publish |
+| 1             | As a project editor, I want a defined folder and filename structure, so that recipes are easy to organise and locate by cuisine. |
+| 1             | As a community contributor, I want clear submission guidelines, so that I know how to format and submit my recipe correctly. |
 
 
-It is important to write clear titles and descriptions for all [Issues](../learners/reference.md#issue-github) being added. If you need to add an Issue quickly, you can begin with just a title, but other details should be added as early as possible. For example a good description that makes it clear what the Issue is about and what its [Definition of Done](../learners/reference.md#definition-of-done) is.
+It is important to write clear titles and descriptions for all [Issues](../learners/reference.md#issue-github) being added. If you need to add an Issue quickly, you can begin with just a title, but other details should be added as early as possible. For example, a good description that makes it clear what the Issue is about and what its [Definition of Done](../learners/reference.md#definition-of-done) is.
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 2: 
 
-1. Acting as P.O. again, re-interpret your requirements from the previous challenge as user stories and add to your [GitHub Project](../learners/reference.md#github-project) for the Collaborative Multicultural Recipe Book project.
+1. The facilitator, acting as **P.O.**, has interpreted the requirements from the previous challenge as user stories and put them into the repository that has been provided for you.  You need to add them to your [GitHub Project](../learners/reference.md#github-project) for the Collaborative Multicultural Recipe Book project.
 
 2. **Add Stories and Tasks to GitHub Project:**
 
    -  Open your [GitHub Project](../learners/reference.md#github-project) for the **Collaborative Multicultural Recipe Book**.
-   -  Use the **“ + Add Item”** button to add your new **Stories** and **Tasks** to the [Product Backlog](../learners/reference.md#product-backlog-backlog).
-   -  Include:
+   -  Use the **“ + Add Item”** button to add **Stories** and **Tasks** to the [Product Backlog](../learners/reference.md#product-backlog-backlog).
+   -  As in this instance, the **P.O.** has already created some issues, you can add these directly to your project
+
+       -  After clicking on the **+**, select **Add item from repository**
+       -  This will open a window giving you the pre-populated user stories which you can now add
+       -  You are free to edit any of these issues if your conversation with the **P.O.** leads to a change in requirements
+   -  These **Stories** and **Tasks** include:
 
        -  Clear **titles**
        -  **Descriptions** with sufficient detail
@@ -202,7 +207,7 @@ An [Epic](../learners/reference.md#epic) field already exists in the template pr
 
 ## Challenge 3: 
 - Try adding more labels to the "Labels" field to group [Issues](../learners/reference.md#issue-github). For example, your team could add labels like: "Italian Cuisine", "Recipe Formatting", or "Translation", using the above instructions. 
-- Have a go at editing the "Epic" field and replacing the placeholder values with one or two Epics relating to your project.
+- Have a go at editing the "Epic" field and replacing the placeholder values by naming the Epics appropriately for your project.
 - Mark each new Issue with the relevant options in the "Label" and "Priority" fields. (Feel free to ask the Stakeholders (represented by the course Facilitators) their thoughts about the level of priority for each Issue.)
 - If any Issues belong to [Epics](../learners/reference.md#epic), have a go at assigning that Epic to the Issue.
 
