@@ -41,24 +41,12 @@ In the world of [Scrum](../learners/reference.md#scrum), limiting the number of 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Select a task to work on
 
-- Each RSE working in the [Developer](../learners/reference.md#developer) role, select a [Task](../learners/reference.md#task) from the [Sprint Backlog](../learners/reference.md#sprint-backlog), assign it to yourself and mark its status as "In Progress".
-- Only one developer ought to be assigned to each [Issue](../learners/reference.md#issue-github) so ownership of the Issue is clear. To explore how to handle scenarios involving multiple contributors, see the [Handling Multiple Owners of Issues](../learners/handbook.md#handling-mid-sprint-requirement-changes) section of the handbook.
+- Each participant working in the [Developer](../learners/reference.md#developer) role, select a [Task](../learners/reference.md#task) from the [Sprint Backlog](../learners/reference.md#sprint-backlog), assign it to yourself and mark its status as "In Progress".
+- Only one developer ought to be assigned to each [Issue](../learners/reference.md#issue-github) so ownership of the Issue is clear. If an issue is large enough that it requires more than one developer to complete, it should be broken down into smaller issues or tasks, with each developer taking responsibility for an individual task.
 - As you update the status, check the "Current Sprint" view in your team's [GitHub Project](../learners/reference.md#github-project). What happens to the location of the Issue on the [Kanban](../learners/reference.md#kanban) board, as its status is updated? You can also update an Issue's status by dragging it between columns on the Kanban board.
 
 ::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: callout
-
-## API Reminder
-
-URL for obtaining a list of all available API functions:    
-- http://10.99.53.60/api/ui
-
-Example calls to the API:    
-- http://10.99.53.60/api/customers    
-- http://10.99.53.60/api/venues
-
-:::::::::::::::::::::::::::::::::::::
 
 ## Issue Status Updates
 Each [Issue](../learners/reference.md#issue-github) in the project has a comments field, where any progress updates, assumptions and any other notes relevant to the  [Task](../learners/reference.md#task) can be recorded. The first comment is the Issue Description and can contain Task lists and other meta data. Comments can also be used to link to other Issues in the Project (or related repos), for example if they are blocking progress. To link to other Issues, type a `#` symbol and select from the drop-down list. They can be used to mention/tag other GitHub users in your team (they will receive a notification) and to notify them of anything important or to ask a question. They can add another comment to reply. To tag people, use the `@` symbol and select the user from the drop-down list.
