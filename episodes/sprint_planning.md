@@ -23,12 +23,10 @@ exercises: 0
 
 
 ## Introduction
-At the beginning of each sprint cycle, the [Development Team](../learners/reference.md#development-team), Project Manager ([Scrum Master](../learners/reference.md#scrum-master)) and [Product Owner](../learners/reference.md#product-owner) will attend a [Sprint Planning](../learners/reference.md#sprint-planning) meeting, to agree the scope of the upcoming [Sprint](../learners/reference.md#sprint). More detail on this event can be found in the [Sprint Planning section of the handbook](../learners/handbook.md#sprint-planning).
+A recap from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/): At the beginning of each sprint cycle, the [Development Team](../learners/reference.md#development-team), [Scrum Master](../learners/reference.md#scrum-master)(This could be a Project Manager in your team, depending on how your team operates) and [Product Owner](../learners/reference.md#product-owner) will attend a [Sprint Planning](../learners/reference.md#sprint-planning) meeting, to agree the scope of the upcoming [Sprint](../learners/reference.md#sprint). 
 
-Where an RSE is working on a project at 40%, work must be planned in 4-week "Sprints" (equivelant to 8 days of 
-effort for one RSE). This ensures that the customer ([Product Owner](../learners/reference.md#product-owner)) is regularly engaged and progress is kept under review by the Project Manager ([Scrum Master](../learners/reference.md#scrum-master)). 
 
-- The [Scrum Master](../learners/reference.md#scrum-master) (Project Manager G7 RSE) chairs the meeting, ensures the procedure is followed and gets everyone to agree the sprint's start and end dates.
+- The [Scrum Master](../learners/reference.md#scrum-master) (Project Manager) chairs the meeting, ensures the procedure is followed and gets everyone to agree the sprint's start and end dates.
 - The [Product Owner](../learners/reference.md#product-owner) will share the highest priority [Issues](../learners/reference.md#issue-github) (Stories and Tasks) and possibly [Epics](../learners/reference.md#epic) too. 
 - Collectively, the [Scrum Team](../learners/reference.md#scrum-team) decide on a [Sprint Goal](../learners/reference.md#sprint-goal) that represents what is to be achieved during the sprint.
 - The [Development Team](../learners/reference.md#development-team) selects candidate backlog items that align with the Sprint Goal.
@@ -37,10 +35,6 @@ effort for one RSE). This ensures that the customer ([Product Owner](../learners
     - If the Sprint Goal is too large or too small, the Development Team negotiates adjustments with the Product Owner. Once updated, the tasks relevant to the new Sprint Goal are finalised for inclusion in the upcoming sprint.
     - If the Sprint Goal matches the team’s capacity, no update is needed, and the selected tasks are simply added to the upcoming sprint.
  
-
-Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
-![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
-The following challenges will walk us through this process.
 
 ## Creating new Sprint Iterations in GitHub
 Each new sprint [Iteration](../learners/reference.md#iteration) needs to be added to the [GitHub Project](../learners/reference.md#github-project) manually, with the sprint's start and end dates added. To do this, in your [GitHub Project](../learners/reference.md#github-project)'s web-page, click on the ellipse ("...") on the top right-hand side. Select 'Settings' and then select 'Sprints' on the left-hand column of the 'Settings' page. On the 'Sprint Field Settings' page, select 'Add Iteration' and set the start and end dates of the new sprint. 
@@ -113,7 +107,7 @@ We now have a current Sprint in the [GitHub Project](../learners/reference.md#gi
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
 - At the start of each sprint, there is a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting
-- The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team): The [Product Owner](../learners/reference.md#product-owner), [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team)
+- The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team), [Product Owner](../learners/reference.md#product-owner), and [Development Team](../learners/reference.md#development-team)
 - The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority [Issues](../learners/reference.md#issue-github) are highlighted.
 - Collectively, the [Scrum Team](../learners/reference.md#scrum-team) decide on a [Sprint Goal](../learners/reference.md#sprint-goal) that represents what is to be achieved during the sprint.
 - The [Development Team](../learners/reference.md#development-team) selects candidate backlog items that align with the Sprint Goal.
