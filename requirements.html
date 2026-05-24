@@ -218,8 +218,7 @@
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
         <ul><li><a href="#introduction">Introduction</a></li>
-<li><a href="#types-of-requirements">Types of Requirements</a></li>
-<li><a href="#requirements-prioritisation-using-muscow">Requirements Prioritisation using MuSCoW</a></li>
+<li><a href="#requirements-prioritisation-using-moscow">Requirements Prioritisation using MoSCoW</a></li>
 <li><a href="#breaking-requirements-down-into-user-stories-and-tasks">Breaking Requirements Down into User Stories and Tasks</a></li>
 <li><a href="#epics">Epics</a></li>
 <li><a href="#adding-stories-tasks-and-epics-to-our-github-project">Adding Stories, Tasks and Epics to our GitHub Project</a></li>
@@ -324,7 +323,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Requirements Gathering</h1>
-        <p>Last updated on 2026-05-15 |
+        <p>Last updated on 2026-05-24 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/requirements.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -352,8 +351,8 @@
 <div class="card-body">
 <div class="inner bordered">
 <h3 class="card-title">Objectives</h3>
-<ul><li>Get hands-on experience of breaking down an RSE Request document
-into requirements.</li>
+<ul><li>Get hands-on experience of breaking down a Request document into
+requirements.</li>
 <li>Learn how to state requirements as Stories and Tasks and add these
 to a <a href="reference.html#github-project">GitHub Project</a>.</li>
 <li>Know how to prioritise a list of requirements using <a href="reference.html#github-project">GitHub Project</a> labels and
@@ -366,52 +365,61 @@ represent larger bodies of work.</li>
 </div>
 </div>
 <section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a></h2>
-<hr class="half-width"><p>The initial scope of a project, along with high-level stakeholder
-needs, is captured in an RSE Request Document completed at the beginning
-of the demand process. This document is used by us to communicate a
-likely scope for the project to reserachers and includes the initial
-costing for the service. After a project kicks off, this scoping
-document forms the basis of the initial population of the backlog with
-more granular <a href="reference.html#issue-github">Issues</a>, (see the
-<a href="handbook.html#requirements-capture-and-development">Requirements
-Capture and Development section in the Handbook</a>).</p>
-<p>The <a href="reference.html#product-owner">Product Owner</a> (P.O.)
-represents the needs of the stakeholders and owns and defines end-user
-requirements. These are divided into <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>
-which are described below. The P.O. will then break these requirements
-down into a set of high-level, prioritised <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a> which are entered as new items in
-the <a href="reference.html#github-project">GitHub Project</a>. These
-items (called <a href="reference.html#issue-github">Issues</a> in GitHub
-terminology) can also be linked to larger bodies of work called <a href="reference.html#epic">Epics</a>, which may span multiple
-repositories (see the <a href="handbook.html#issue-hierarchies">Issue
-Hierarchies section in the handbook</a>.) The departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
+<hr class="half-width"><p>As covered in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a> in the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html">Product
+Discovery chapter</a>,</p>
+<blockquote>
+<p>“In Agile, projects don’t start with long requirement documents.
+Instead, they begin with a Product Vision. The Product Vision explains
+the purpose of the product, the value it should deliver, and the people
+it is intended to serve.”</p>
+</blockquote>
+<p>Building on that knowledge from basic Agile, in our research
+environments where Agile is not yet an established practice in research
+teams and academia, requests from our customers/academics may arrive in
+various forms. <strong>For example</strong>, <em>in our RSE department
+at the University of Manchester, the initial scope of a project, along
+with high-level stakeholder needs, is captured in an RSE Request
+Document completed at the beginning of the demand process. This document
+is used by us to communicate a likely scope for the project to
+researchers and includes the initial costing for the service. After a
+project kicks off, this scoping document forms the basis of the initial
+population of the backlog with more granular <a href="reference.html#issue-github">Issues</a>.</em></p>
+<p><strong>You may follow different strategies for gathering
+requirements from your customers depending on your department’s existing
+workflows and organisational context.</strong></p>
+<p>For this course, we have created a request document that mimics the
+less formally structured requirements often seen in research
+environments where Agile practices are not yet well established. Rather
+than providing a formal Agile Product Vision, customers may instead
+supply requirements in a simple document format. During this course, you
+will use this document to extract and interpret the customer
+requirements.</p>
+<p>Also, as we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a>, the <a href="reference.html#product-owner">Product Owner</a> (P.O.) represents
+the needs of stakeholders and is responsible for defining and owning
+end-user requirements. The P.O. then breaks these requirements down into
+a set of high-level, prioritised <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a>, which we will see in this chapter
+how to enter as new items in the <a href="reference.html#github-project">GitHub Project</a>.</p>
+<p>These items (known as <a href="reference.html#issue-github">Issues</a> in GitHub terminology) can
+also be linked to larger bodies of work called <a href="reference.html#epic">Epics</a>. The <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub Project
+template</a> that you will be using during this course provides custom
+fields for assigning <a href="reference.html#issue-github">Issues</a> to
+<a href="reference.html#epic">Epics</a>.</p>
 <p>As part of <a href="sprint_planning.html">Sprint Planning</a>, the <a href="reference.html#development-team">Development Team</a> will use the
 <a href="reference.html#issue-github">Issues</a> developed by the <a href="reference.html#product-owner">Product Owner</a> to generate more
 granular tasks for them to complete during a Sprint.</p>
-</section><section><h2 class="section-heading" id="types-of-requirements">Types of Requirements<a class="anchor" aria-label="anchor" href="#types-of-requirements"></a></h2>
-<hr class="half-width"><div class="section level3">
-<h3 id="functional-requirements">Functional Requirements<a class="anchor" aria-label="anchor" href="#functional-requirements"></a></h3>
-<p><a href="reference.html#functional-requirements">Functional
-Requirements</a> are based on the functionality that the user wants to
-see, in order for the product to fulfil their specific needs.</p>
-</div>
-<div class="section level3">
-<h3 id="non-functional-requirements">Non-Functional Requirements<a class="anchor" aria-label="anchor" href="#non-functional-requirements"></a></h3>
-<p><a href="reference.html#non-functional-requirements">Non-Functional
-Requirements</a> are based on expectations of the system, rather than
-specific tasks that the user wants to perform. They related to things
-like usability, scalability and performance. They are usually defined by
-the developers, rather than by the user.</p>
-<p>The following table shows the main differences between the two types
-of requirements: <img src="./fig/Requirements_func_nonfunc.png" alt="Table of functional vs non-functional requirements." class="figure"><a href="https://www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/" class="external-link">Figure
-source:
-www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/</a></p>
-</div>
-</section><section><h2 class="section-heading" id="requirements-prioritisation-using-muscow">Requirements Prioritisation using MuSCoW<a class="anchor" aria-label="anchor" href="#requirements-prioritisation-using-muscow"></a></h2>
-<hr class="half-width"><p>A list of requirements (both <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>)
-can be ellicited from the stakeholder needs by the <a href="reference.html#product-owner">Product Owner</a> (the <a href="reference.html#scrum-master">Scrum Master</a> and <a href="reference.html#development-team">Development Team</a> in today’s
-set-up). These can each be assigned one of the following categories:</p>
+</section><section><h2 class="section-heading" id="requirements-prioritisation-using-moscow">Requirements Prioritisation using MoSCoW<a class="anchor" aria-label="anchor" href="#requirements-prioritisation-using-moscow"></a></h2>
+<hr class="half-width"><p>As we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a>, requirements need to be prioritised by the <a href="reference.html#product-owner">Product Owner</a> (P.O.) to prepare
+the product backlog for the sprint planning meeting. There are many
+prioritisation frameworks [<a href="https://www.atlassian.com/agile/product-management/prioritization-framework" class="external-link">you
+can see list here</a>], but the one we learned and used in the Agile
+Fundamentals course is MoSCoW, which we will also use in this course.
+Please see the <a href="../external/Agile-Fundamentals-Training/episodes/requirements.html#22115-prioritisation-of-user-stories--release-planning">Prioritise
+Stories using MoSCoW section in the Agile Fundamentals Course</a> for
+more details or for recap.</p>
+<p>As a quick recap, MoSCoW stands for:</p>
 <ul><li>
 <strong>Mu</strong>st have</li>
 <li>
@@ -420,37 +428,30 @@ set-up). These can each be assigned one of the following categories:</p>
 <strong>Co</strong>uld have</li>
 <li>
 <strong>W</strong>on’t have</li>
-</ul><p>When the time comes to translate these into GitHub <a href="reference.html#issue-github">Issues</a>, the departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides a custom field for categorising the Issues by
-MuSCoW.</p>
-<div id="challenge-1-can-you-do-it" class="callout challenge">
+</ul><p>As the purpose of this course is to help you become proficient in
+using GitHub as a tool for Agile project management, when the time comes
+to translate requirements into GitHub <a href="reference.html#issue-github">Issues</a>, the template project you
+have been provided includes a custom field for categorising <a href="reference.html#issue-github">Issues</a> using the MoSCoW
+prioritisation method.</p>
+<div id="challenge-1-can-you-do-it" class="callout discussion">
 <div class="callout-square">
-<i class="callout-icon" data-feather="zap"></i>
+<i class="callout-icon" data-feather="message-circle"></i>
 </div>
-<span class="callout-header">Challenge</span>
+<span class="callout-header">Discussion</span>
 <div id="challenge-1-can-you-do-it" class="callout-inner">
 <h3 class="callout-title">Challenge 1: Can you do it?</h3>
 <div class="callout-content">
-<ol style="list-style-type: decimal"><li>
-<p><strong>Identify Requirements:</strong></p>
-<ul><li><p>In your teams, take on the <strong>P.O.</strong> role.</p></li>
-<li>
-<p>Draw up a list of requirements, separating them into:</p>
-<ul><li><a href="reference.html#functional-requirements">Functional
-Requirements</a></li>
-<li><a href="reference.html#non-functional-requirements">Non-Functional
-Requirements</a></li>
-</ul></li>
-<li><p>Use the <a href="rse_request_doc.html#rse-request-document-for-micro-project">RSE
-Request Document</a> as a guide.</p></li>
-<li><p>You can do this on a whiteboard or sheet of paper.</p></li>
-</ul></li>
-<li>
+<ul><li>Your facilitator will act in the <strong>P.O.</strong> role.</li>
+<li>They will have drawn up a list of requirements. You need to :</li>
+</ul><ol style="list-style-type: decimal"><li>
 <p><strong>Assign Priorities:</strong></p>
 <ul><li>Assign MuSCoW categories to each requirement based on your
-interpretation of stakeholder needs.</li>
-<li>Present the MuSCoW priorities to the Facilitator acting as
-stakeholder.</li>
+interpretation of stakeholder needs. You can do this on a whiteboard or
+sheet of paper.</li>
+<li>Present the MuSCoW priorities to the Facilitator representing
+stakeholders acting as P.O.</li>
+<li>Use the <a href="rse_request_doc.html#rse-request-document-for-micro-project">Request
+Document</a> as a guide.</li>
 </ul></li>
 <li>
 <p><strong>Further Instructions:</strong></p>
@@ -459,30 +460,6 @@ stakeholder.</li>
 are involved.</li>
 </ul></li>
 </ol></div>
-</div>
-</div>
-<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
-<div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
-  <h4 class="accordion-header" id="headingSolution1">
-  Output
-  </h4>
-</button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
-<div class="accordion-body">
-<p>A document or whiteboard with identified high-level requirements:</p>
-<div class="codewrapper">
-<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
-</h3>
-<pre class="output" tabindex="0"><code> E.g. functional requirement:
- 'Each recipe should be stored in the correct cuisine folder, with the file named using underscores instead of spaces.'
- [Should Have]
-
- E.g. [Non-Functional Requirement](../learners/reference.md#non-functional-requirements):
- 'All recipes should follow a consistent format with sections for Ingredients, Method, and Serving Suggestions.' [Must Have]</code></pre>
-</div>
-</div>
-</div>
 </div>
 </div>
 </section><section><h2 class="section-heading" id="breaking-requirements-down-into-user-stories-and-tasks">Breaking Requirements Down into User Stories and Tasks<a class="anchor" aria-label="anchor" href="#breaking-requirements-down-into-user-stories-and-tasks"></a></h2>
@@ -496,37 +473,41 @@ Requirements</a> are expressed as <a href="reference.html#user-story">User Stori
 from the perspective of an end-user.</p>
 <div class="section level4">
 <h4 id="a-user-story-template-and-some-examples">A User Story Template and Some Examples<a class="anchor" aria-label="anchor" href="#a-user-story-template-and-some-examples"></a></h4>
-<p>What defines a user story is how it is expressed. It uses a sentence
-template:</p>
-<p><em>“As a [persona], I [want to], [so that].”</em></p>
+<p>What defines a User Story is the way it is expressed. As a recap from
+the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a> under the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html#22113-identify-epics-steps-from-user-activities">Identify
+Epics (Steps) from User Activities section</a>, User Stories should use
+a consistent structure:</p>
+<pre><code>As a &lt;user role&gt;,
+I want &lt;activity&gt;
+so that &lt;business value&gt;</code></pre>
 <ul><li>As a postgrad, I want to collaborate with fellow students on the
 system to run analyses on the data.</li>
 <li>As a researcher, I want to calibrate our model by uploading existing
 data sets as text files. </li>
 <li>As a manager, I want to be able to view my colleagues progress
 graphically, so I can better report our success and failures.</li>
-</ul><p>Where possible, <a href="reference.html#functional-requirements">Functional
-Requirements</a> must be written as user stories and recorded in the <a href="reference.html#issue-github">Issue</a> tracker of the relevant
-repository. These should be marked as a user story using the label
-provided in the <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">department
-repo template</a>. As well as user stories, all tasks (things that need
-to be done that cannot be expressed as a user story) must be recorded on
-<a href="reference.html#product-backlog-backlog">Backlog</a> on the
-GitHub <a href="reference.html#issue-github">Issue</a> tracker
-associated with the project. Issues must have clear titles and enough
-detail in their descriptions to make it clear what the <a href="reference.html#definition-of-done">Definition of Done</a> looks
+</ul><p>Where possible, requirements must be written as user stories and
+recorded in the <a href="reference.html#issue-github">Issue</a> tracker
+of the relevant repository. These should be marked as a user story using
+the label provided in the <a href="https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository" class="external-link">repo
+template</a> provided to you by your course facilitator. As well as user
+stories, all tasks (things that need to be done that cannot be expressed
+as a user story) must be recorded on <a href="reference.html#product-backlog-backlog">Backlog</a> on the GitHub
+<a href="reference.html#issue-github">Issue</a> tracker associated with
+the project. Issues must have clear titles and enough detail in their
+descriptions to make it clear what the <a href="reference.html#definition-of-done">Definition of Done</a> looks
 like.</p>
-<p><a href="reference.html#non-functional-requirements">Non-Functional
-Requirements</a> can be simply stated without any particular syntax.</p>
 </div>
 </section><section><h2 class="section-heading" id="epics">Epics<a class="anchor" aria-label="anchor" href="#epics"></a></h2>
-<hr class="half-width"><p>Epics are large bodies of work that take multiple sprints to complete
-(e.g. the application needs to have a low memory footprint, or it needs
-to run fast). They could be considered “meta-issues” but should not be
-represented as <a href="reference.html#issue-github">Issues</a> at all
-as they can span multiple repositories. (See the <a href="handbook.html#issue-hierarchies">Issue Hierarchies</a> section of
-the handbook for more details on Managing Epics.) The departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
+<hr class="half-width"><p>As we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a> under the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html#22113-identify-epics-steps-from-user-activities">Identify
+Epics (Steps) from User Activities section</a>, Epics are large bodies
+of work that take multiple sprints to complete. They could be considered
+“meta-issues” but should not be represented as <a href="reference.html#issue-github">Issues</a> at all as they can span
+multiple sprints. The <a href="https://github.com/orgs/UoMResearchIT/projects/270" class="external-link">GitHub project
+template</a> created by course authors that you will be using during
+this course provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
 </section><section><h2 class="section-heading" id="adding-stories-tasks-and-epics-to-our-github-project">Adding Stories, Tasks and Epics to our GitHub Project<a class="anchor" aria-label="anchor" href="#adding-stories-tasks-and-epics-to-our-github-project"></a></h2>
 <hr class="half-width"><p>The new <a href="reference.html#github-project">GitHub Project</a>
 that you created during the <a href="github_setup.html">Set-Up</a> does
@@ -569,22 +550,22 @@ multiple repositories.</p>
 Stories</a> that have been generated from the request document. These
 are written in the User Story style and map directly onto one of the
 stakeholder needs in the request document. They may all be considered to
-be part of an <a href="reference.html#epic">Epic</a> called “Displaying
-Data on the UI”.</p>
+be part of an <a href="reference.html#epic">Epic</a> called “Project
+Setup &amp; Content Standards”.</p>
 <table class="table"><colgroup><col width="18%"><col width="81%"></colgroup><thead><tr><th>Req. # (from request doc)</th>
 <th>Task Detail</th>
 </tr></thead><tbody><tr><td>1</td>
-<td>As a user, I would like to see a list of all recipes in a table
-along with their cuisine category and contributer’s name</td>
+<td>As a contributor, I want a standard Markdown recipe template, so
+that all recipes are consistent and easy to edit and publish</td>
 </tr><tr><td>1</td>
-<td>As a user, I would like to see a list of ingreadiants, methods and
-serving suggestions</td>
+<td>As a project editor, I want a defined folder and filename structure,
+so that recipes are easy to organise and locate by cuisine.</td>
 </tr><tr><td>1</td>
-<td>As a contributor, I would like to include preperation and cooking
-times so that readers can plan their meals</td>
+<td>As a community contributor, I want clear submission guidelines, so
+that I know how to format and submit my recipe correctly.</td>
 </tr></tbody></table><p>It is important to write clear titles and descriptions for all <a href="reference.html#issue-github">Issues</a> being added. If you need
 to add an Issue quickly, you can begin with just a title, but other
-details should be added as early as possible. For example a good
+details should be added as early as possible. For example, a good
 description that makes it clear what the Issue is about and what its <a href="reference.html#definition-of-done">Definition of Done</a> is.</p>
 <div id="challenge-2" class="callout discussion">
 <div class="callout-square">
@@ -594,19 +575,33 @@ description that makes it clear what the Issue is about and what its <a href="re
 <div id="challenge-2" class="callout-inner">
 <h3 class="callout-title">Challenge 2:</h3>
 <div class="callout-content">
-<ol style="list-style-type: decimal"><li><p>Acting as P.O. again, re-interpret your requirements from the
-previous challenge as user stories and add to your <a href="reference.html#github-project">GitHub Project</a> for the
-Collaborative Multicultural Recipe Book project.</p></li>
+<ol style="list-style-type: decimal"><li><p>The facilitator, acting as <strong>P.O.</strong>, has interpreted
+the requirements from the previous challenge as user stories and put
+them into the repository that has been provided for you. You need to add
+them to your <a href="reference.html#github-project">GitHub Project</a>
+for the Collaborative Multicultural Recipe Book project.</p></li>
 <li>
 <p><strong>Add Stories and Tasks to GitHub Project:</strong></p>
 <ul><li><p>Open your <a href="reference.html#github-project">GitHub
 Project</a> for the <strong>Collaborative Multicultural Recipe
 Book</strong>.</p></li>
-<li><p>Use the <strong>“ + Add Item”</strong> button to add your new
+<li><p>Use the <strong>“ + Add Item”</strong> button to add
 <strong>Stories</strong> and <strong>Tasks</strong> to the <a href="reference.html#product-backlog-backlog">Product
 Backlog</a>.</p></li>
 <li>
-<p>Include:</p>
+<p>As in this instance, the <strong>P.O.</strong> has already
+created some issues, you can add these directly to your project</p>
+<ul><li>After clicking on the <strong>+</strong>, select <strong>Add item
+from repository</strong>
+</li>
+<li>This will open a window giving you the pre-populated user stories
+which you can now add</li>
+<li>You are free to edit any of these issues if your conversation with
+the <strong>P.O.</strong> leads to a change in requirements</li>
+</ul></li>
+<li>
+<p>These <strong>Stories</strong> and <strong>Tasks</strong>
+include:</p>
 <ul><li>Clear <strong>titles</strong>
 </li>
 <li>
@@ -646,13 +641,14 @@ are involved.</li>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>It may be necessary to create an <a href="handbook.html#issue-only-repositories">Issue-Only Repository</a>
-and aggregate <a href="reference.html#issue-github">Issues</a> onto a
-single project backlog from multiple repositories to ensure the full
-scope of the project is visible. The <a href="reference.html#github-project">GitHub Project</a> must be created
-at the organisation level from the department template (see <a href="index.html#setup">Setup</a>) and linked to all relevant repositories.
-Auto-add workflows for each member repository can be configured by
-duplicating the default workflow provided in the project template.</p>
+<p>The steps in this course may feel different to you from the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a>, but remember that the purpose of this course is
+not to repeat the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a>. You have already learned core Agile principles
+there. Since this is a one-day course, our focus is instead on how we
+can use GitHub as a tool for Agile project management, allowing more
+time to practice GitHub features while still applying Agile concepts at
+a higher level.</p>
 </div>
 </div>
 </div>
@@ -708,7 +704,7 @@ people can use the software”</p>
 could add labels like: “Italian Cuisine”, “Recipe Formatting”, or
 “Translation”, using the above instructions.</li>
 <li>Have a go at editing the “Epic” field and replacing the placeholder
-values with one or two Epics relating to your project.</li>
+values by naming the Epics appropriately for your project.</li>
 <li>Mark each new Issue with the relevant options in the “Label” and
 “Priority” fields. (Feel free to ask the Stakeholders (represented by
 the course Facilitators) their thoughts about the level of priority for
@@ -732,7 +728,7 @@ items that will be worked on during this sprint.</p>
 <span class="callout-header">Key Points</span>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>The RSE Request document forms the basis for gathering <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>
+<ul><li>The Request document forms the basis for gathering
 requirements.</li>
 <li>We can use the MuSCoW strategy to help Stakeholders to prioritise
 the list of requirements.</li>
@@ -813,8 +809,8 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/agile-training-workshop/requirements.html",
   "identifier": "https://UoMResearchIT.github.io/agile-training-workshop/requirements.html",
   "dateCreated": "2026-04-26",
-  "dateModified": "2026-05-15",
-  "datePublished": "2026-05-23"
+  "dateModified": "2026-05-24",
+  "datePublished": "2026-05-24"
 }
 
   </script><script>
