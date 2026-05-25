@@ -76,7 +76,9 @@ This workshop is not about producing a flawless, perfect final product. This is 
 
 ## Mid-Sprint Updates to Requirements
 
-It's not common for project goals to change in the middle of a sprint since sprints are kept short, but it can happen. For example, if a stakeholder suddenly gives you an urgent new requirement, the team should pause the current sprint, update their task lists together, and then resume their work. 
+It's not common for requirements to need updating mid-sprint as sprint duration should be adapted to match the rate of change of [Stakeholder](../learners/reference.md#stakeholder) needs, but it can happen. For example if there was an urgent update to tackle a security breach or risk. If this does occur, the current active sprint should be stopped and the [Scrum Team](../learners/reference.md#scrum-team) need to follow the [Backlog Refinement](../learners/reference.md#backlog-refinement) process, before starting a new sprint. 
+
+(If an urgent change in requirements is announced, see [Backlog Refinement Episode: Mid-Sprint Changes](../episodes/backlog_refinement.md#handling-mid-sprint-requirement-changes))
 
 :::::::::::::::::::::::::::::::::::::
 
