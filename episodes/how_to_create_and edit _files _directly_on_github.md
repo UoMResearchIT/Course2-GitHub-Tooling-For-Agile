@@ -25,7 +25,7 @@ Follow these steps when you need to create a brand new project file for the firs
 1. Now that you are inside the correct folder, click the **Add file** button near the top right.
 2. Select **Create new file** from the dropdown menu.
 
-> **📸 [PASTE SCREENSHOT HERE]:** create_file_github.png
+![Create File](./fig/create_file_github.png){alt=''}
 
 ### Step 4: Name Your File and Paste the Template
 
@@ -36,7 +36,7 @@ Follow these steps when you need to create a brand new project file for the firs
 2. Click into the big blank text box below the file name.
 3. Right-click and select **Paste** (or use `Ctrl+V` / `Cmd+V`) to drop your template layout inside.
 
-> **📸 [PASTE SCREENSHOT HERE]:** namemdfile_commit.png
+![Name File](./fig/namemdfile_commit.png){alt=''}
 
 ### Step 5: Save (Commit) Your File
 1. Click the green **Commit changes...** button at the top right of the screen.
@@ -54,7 +54,7 @@ Follow these steps in later sprints when your file already exists and you just n
 1. Click on the folder where your file lives, then click on the file you want to change (e.g., `project-update.md`) to open it.
 2. Look at the top right corner of the file panel and click the **Pencil Icon (Edit this file)**.
 
-> **📸 [PASTE SCREENSHOT HERE]:** edit_file_on_github.png
+![Edit File](./fig/edit_file_on_github.png){alt='Edit File'}
 
 
 ### Step 2: Make Your Changes and Save
@@ -62,7 +62,7 @@ Follow these steps in later sprints when your file already exists and you just n
 2. When you are done editing, click the green **Commit changes...** button at the top right.
 3. Click **Commit changes** one more time in the pop-up box to save. 
 
-> **📸 [PASTE SCREENSHOT HERE]:** Click the green "Commit changes..." button and capture the final confirmation popup button that appears.
+![Commit File](./fig/commit_message.png){alt=''}
 
 ---
 
