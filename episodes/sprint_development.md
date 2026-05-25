@@ -17,7 +17,7 @@ This page is your team's everyday step-by-step guide. Whether your team is just 
 As you can imagine, the team will be really busy during development time! Your main job right now is to keep an eye on the project board. Make sure your team members are moving their cards correctly, leaving clear update notes, and not taking on too much work at the same time.
 :::::::::::::::::::::::::::::::::::::
 
-## Step 1: Selecting and Tracking Your Tasks
+## Selecting and Tracking Your Tasks
 
 Before making changes to any project files, you must claim your work on the project board so nobody else accidentally works on the same thing.
 
@@ -64,9 +64,11 @@ This workshop is not about producing a flawless, perfect final product. This is 
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Leave a progress comment
-- Open your active task card on the project board and type a quick update comment or design note. 
-- **Scrum Masters** — check your board! You should see cards moving and team update comments popping up on your screen in real-time.
+## Challenge 3: Keep your Issue updated using the comments.
+- As you are working on your Task, use the comments field within the Issue to update on progress, record any assumptions and/or make any other notes relevant to the Task.
+- **Scrum Masters** – keeping scanning over the Kanban board and monitor progress updates when reported by developers so you have a holistic view of how the project is progressing and what is blocking progress. If your development team are following the process, you shouldn’t have to hassle them for updates!
+  
+(We know you don’t have long, but have a go at adding at least one comment!)
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -78,7 +80,7 @@ It's not common for project goals to change in the middle of a sprint since spri
 
 :::::::::::::::::::::::::::::::::::::
 
-## Step 3: Peer Reviews & Completing a Task
+## Peer Reviews & Completing a Task
 
 In a professional Scrum team, a developer should never move their own work directly to "Done." To make sure everything looks good, a teammate must review your work first. 
 
