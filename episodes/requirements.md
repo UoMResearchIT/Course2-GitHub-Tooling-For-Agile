@@ -73,7 +73,10 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 :::::::::::::::::::::::::::::::::::::
 
-##  3.3. Breaking Requirements Down into User Stories and Tasks
+##  3.3. Epics
+As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under the [Identify Epics (Steps) from User Activities section](../external/Agile-Fundamentals-Training/episodes/requirements.md#22113-identify-epics-steps-from-user-activities), Epics are large bodies of work that take multiple sprints to complete. They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple sprints. The [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/270) created by course authors that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
+
+##  3.4. Breaking Requirements Down into User Stories and Tasks
 ![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
 
 Figure source: [https://www.atlassian.com/agile/project-management/epics-stories-themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
@@ -95,7 +98,7 @@ so that <business value>
 
 Where possible, requirements must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [repo template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) provided to you by your course facilitator. As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear.
 
-##  3.4. Definition of Done
+##  3.5. Definition of Done
 
 Since you have already completed the ‘**Team Definition of Done**’ exercise in the [Agile Fundamentals course](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#330definition-of-done-dod) and are aware of what the team’s "_Definition of Done_" is, we won’t repeat that excercise here. 
 
@@ -110,10 +113,7 @@ Clearly communicate to participants what the Definition of Done is for this cour
 **NOTE:** For the purposes of this course, your **Definition of Done** is that **each task must be peer reviewed before its status is changed to Done on the GitHub project board.**
 
 :::::::::::::::::::::::::
- 
- 
-##  3.5. Epics
-As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under the [Identify Epics (Steps) from User Activities section](../external/Agile-Fundamentals-Training/episodes/requirements.md#22113-identify-epics-steps-from-user-activities), Epics are large bodies of work that take multiple sprints to complete. They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple sprints. The [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/270) created by course authors that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
+
 
 ##  3.6. Adding Stories, Tasks and Epics to our GitHub Project
 The new [GitHub Project](../learners/reference.md#github-project) that you created during the [Set-Up](../episodes/github_setup.md) does not yet contain any [Issues](../learners/reference.md#issue-github). The next step is to add the high-level [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) that the [Product Owner](../learners/reference.md#product-owner) has created, to the [Product Backlog](../learners/reference.md#product-backlog-backlog). In practice, they are added as [Issues](../learners/reference.md#issue-github) to the new [GitHub Project](../learners/reference.md#github-project). These can also be assigned to larger [Epics](../learners/reference.md#epic) if required using the custom field.
