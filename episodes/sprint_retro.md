@@ -56,6 +56,8 @@ To encourage open and honest feedback, a degree of **anonymity** is recommended.
 ### Sprint Velocity and Insights
 During [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) or stand-up / check-in meetings, the [Scrum Master](../learners/reference.md#scrum-master) may wish to discuss various quantitative Scrum metrics. [GitHub Projects](../learners/reference.md#github-project) provides an "insights" page accessed via the project which can be used to create custom charts to quantify burn-up and sprint velocity. This can be useful to provide an indication to the [Development Team](../learners/reference.md#development-team) how much work they are able to complete in a given sprint and whether their estimation process is valid.
 
+![Insights](./fig/insights.png){alt='Insights'}
+
 ::::::::::::::::::::::::::::::::::::::::::::: instructor
 
 If the person acting as Scrum Master is not proficient in GitHub and does not know where sprint velocity metrics are located, please show them.
@@ -63,6 +65,18 @@ If the person acting as Scrum Master is not proficient in GitHub and does not kn
 You can visit the ‘Insights’ section in the repo as shown below:
 
 ![Insights](./fig/insights.png){alt='Insights'}
+
+**How This Information is Helpful (The "Why")**
+
+To make this practical for participants, explain how a Scrum Master, Product Owner, or Developer would use this data:
+
+- **Sprint Retrospectives:** The team can look at this dashboard during a retrospective. For example, if the team feels a sprint was "bloated," they might look here and realize they took on 11 active issues but only closed 9.
+
+- **Identifying Bottlenecks:** Look at the "Open Pull Requests" metric. If this number is high while "Merged" is low, it means code is getting stuck in code review. The team needs to stop taking on new work and help review open PRs.
+
+- **Tracking Team Velocity:** By filtering the period to match a Sprint, the team can see if their commit frequency and PR merges are consistent, or if everyone is rushing to merge code on the very last day of the sprint.
+
+- **Workload Distribution:** The "Top Committers" chart helps ensure work is balanced. If one person has 100 commits and everyone else has 2, the project has a high "bus factor" (siloed knowledge), and tasks need to be shared more evenly.
 
 :::::::::::::::::::::::::::::::::::::::::::::
 
@@ -72,9 +86,10 @@ On smaller projects, these meetings can be relatively short and placed just prio
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Conduct a Sprint Retrospective
 - As a team, get together and devise a list of what went well and what didn't go well.
-- Scrum Masters: make sure everyone is involved and gets a say and use metrics where appropriate.
+- **Scrum Masters:** make sure everyone is involved and gets a say and use metrics where appropriate.
 - Convert this into a list of actions to be done in the next sprint.
 - If you want to, possibly add improvement processes as [Issues](../learners/reference.md#issue-github) to the Backlog.
+- **Facilitator:** Show the team the “Insights” page and explain how it is helpful to them at least once during the course (or at least in one sprint).
 ::::::::::::::::::::::::::::::::::::
 
 
