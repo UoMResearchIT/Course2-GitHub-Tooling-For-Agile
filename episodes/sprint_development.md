@@ -73,7 +73,7 @@ Branches should be named in lower case with hyphens used as spaces between words
 
 **💡 Tip for Beginers**
 
-If you are a beginner to GitHub and are not familiar with Git, that is okay. You can work directly on GitHub by switching to your created branch and making changes there. Since your work mainly involves uploading and editing Markdown files by writing recipes, this approach is sufficient and has already been demonstrated in the previous chapter on uploading files directly through GitHub. See image below how you can switch to your branch:
+If you are a beginner to GitHub and are not familiar with Git, that is okay. You can work directly on GitHub by switching to your created branch and making changes there. Since your work mainly involves uploading and editing Markdown files by writing recipes, this approach is sufficient and has already been demonstrated in the [GitHub Setup Chapter](../episodes/github_setup.md) under the section ([How to upload files directly on GitHub without using Git? (beginners)](../episodes/github_setup.md#how-to-upload-files-directly-on-github-without-using-git-beginners)). See image below how you can switch to your branch:
 
 ![Switching to your personally created branch](./fig/switch_branch.png){alt='Switching to your personally created branch'}
 
