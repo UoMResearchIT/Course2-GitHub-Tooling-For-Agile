@@ -54,7 +54,7 @@ Follow these steps in later sprints when your file already exists and you just n
 1. Click on the folder where your file lives, then click on the file you want to change (e.g., `project-update.md`) to open it.
 2. Look at the top right corner of the file panel and click the **Pencil Icon (Edit this file)**.
 
-> **📸 [PASTE SCREENSHOT HERE]:** Open an existing file in GitHub and take a close-up snippet of the toolbar on the right side showing the small pencil icon.
+> **📸 [PASTE SCREENSHOT HERE]:** edit_file_on_github.png
 
 
 ### Step 2: Make Your Changes and Save
