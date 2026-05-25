@@ -80,8 +80,12 @@ To make this practical for participants, explain how a Scrum Master, Product Own
 
 :::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::::: callout
+
 ### Smaller Projects
-On smaller projects, these meetings can be relatively short and placed just prior to the [Sprint Planning](../learners/reference.md#sprint-planning) meetings. These are often done via "project check-ins" with individuals too.
+In research environments and smaller projects, these meetings can be relatively short and can be scheduled just prior to the [Sprint Planning](../learners/reference.md#sprint-planning) meetings. They can also be conducted as individual project check-ins depending on your teams ways of working.
+
+:::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Conduct a Sprint Retrospective
