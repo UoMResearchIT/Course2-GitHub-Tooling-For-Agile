@@ -77,7 +77,7 @@ This helps maintain traceability and provides a clear history of project progres
 ## Reminder from the Agile Fundamentals Course:
 Only work that has met the [“Definition of Done”](../learners/reference.md#definition-of-done) can be included in the Sprint Review.
 
-**For this course, a task is only considered “Done” after it has been peer reviewed before its status is changed to Done on the GitHub Project Board.**
+**“For this course, your team has assigned a pre-defined Definition of Done (DoD) by facilitator: a task is only considered ‘Done’ once it has been peer reviewed before being marked as Done on the GitHub Project Board.”**
 
 :::::::::::::::::::::::::::::::::::::
 
