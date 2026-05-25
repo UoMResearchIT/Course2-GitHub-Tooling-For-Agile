@@ -47,7 +47,7 @@ In the Agile Fundamentals course under [Release Plan section](../external/Agile-
 ### Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub
 
 #### Creating a Labelled Release
-If your team has completed enough work to demonstrate progress to Stakeholders during the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can prepare a product release using GitHub Releases. A release acts as a snapshot of the work completed during the sprint and helps teams keep track of important project milestones.
+If your team has completed enough work to demonstrate progress to Stakeholders during the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can prepare a product release using [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases). A release acts as a snapshot of the work completed during the sprint and helps teams keep track of important project milestones.
 
 Depending on the type of project, a release may include completed documents, Markdown (`.md`) files, images, research notes or other finished work.
 
@@ -90,7 +90,7 @@ Only work that has met the [“Definition of Done”](../learners/reference.md#d
   - If a task is blocked by another task, add a comment in the Issue comment section such as: `Blocked by #IssueNumber`.
 - Create release on GitHub
   - Plan in you team if there is enough work that you can create a release if not enough work is ready for a release, prepare any other work that is demonstrable to Stakeholders. For example, planning decisions, documentation structure, diagrams, formatting improvements and/or decisions taken during the sprint.
-  - **Scrum Master** share the screen with all participants and create a GitHub Release following the instructions above.  
+  - **Scrum Master** Share your screen with all participants and create a GitHub Release following the instructions above. You can also refer to the GitHub documentation [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) for a step-by-step guide with screenshots on how to create a release in GitHub.
   - Add release notes summarising the work completed during the sprint.
 - Plan the Demo Sequence
   - Decide the order in which stories will be presented.
