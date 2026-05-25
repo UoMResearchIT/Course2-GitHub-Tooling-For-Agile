@@ -1,1 +1,75 @@
+---
+title: "Sprint Retrospective"
+teaching: 2
+exercises: 8
+---
 
+
+:::::::::::::::::::::::::::::::::::::: questions 
+
+- How do we conduct Sprint Retrospective meetings?
+- What does this meeting achieve for the team and the Scrum process?
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: objectives
+
+- Demonstrate how positive and negative retrospective feedback can be used to improve the Scrum process.
+- Learn how to review previous action items and create actionable plans for continuous improvement.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+
+## Introduction
+In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
+
+## "Sprint Retrospective" Meeting
+[Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings (described in [the handbook](../learners/handbook.md#sprint-retrospective) under the "_Sprint Retrospective_" section) are the last meeting of each sprint cycle. They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the most recent sprint by considering:
+
+- What went well?
+
+- What didn't go well?
+
+- What could be improved?
+
+- What changes can we make? (Actions)
+
+
+To encourage open and honest feedback, a degree of **anonymity** is recommended. If physical post-it notes have not been provided by the organisers, you may use [Microsoft Whiteboard](https://www.microsoft.com/en-gb/microsoft-365/microsoft-whiteboard/digital-whiteboard-app) for this purpose.
+
+### Instructions for the Scrum Master:
+1. Log in to [Microsoft Whiteboard](https://whiteboard.cloud.microsoft/) using your **university account**
+2. Create a new whiteboard by selecting the **"Quick Retrospective"** template
+3. Share the whiteboard link with the team
+4. Enable anonymity:
+ - Click on **Settings** in the top-right corner, then select **Authors**
+ - Toggle off **"Show note authors"** to enable anonymity
+
+> **Note:** It should be an assessment of the process and NOT of individuals. The output should be agreed recommendations to improve ways of working and could even result in related Tasks being added to the next Sprint.
+
+![The Sprint Retrospective meeting](./fig/sprint_retro_meeting.png){alt='Sprint Retrospective Meeting visualisation from slides'}
+
+
+### Sprint Velocity and Insights
+During [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) or stand-up / check-in meetings, the [Scrum Master](../learners/reference.md#scrum-master) may wish to discuss various quantitative Scrum metrics. [GitHub Projects](../learners/reference.md#github-project) provides an "insights" page accessed via the project which can be used to create custom charts to quantify burn-up and sprint velocity. This can be useful to provide an indication to the [Development Team](../learners/reference.md#development-team) how much work they are able to complete in a given sprint and whether their estimation process is valid.
+
+### Smaller Projects
+On smaller projects, these meetings can be relatively short and placed just prior to the [Sprint Planning](../learners/reference.md#sprint-planning) meetings. These are often done via "project check-ins" with individuals too.
+
+::::::::::::::::::::::::::::::::::::: challenge 
+## Challenge 1: Conduct a Sprint Retrospective
+- As a team, get together and devise a list of what went well and what didn't go well.
+- Scrum Masters: make sure everyone is involved and gets a say and use metrics where appropriate.
+- Convert this into a list of actions to be done in the next sprint.
+- If you want to, possibly add improvement processes as [Issues](../learners/reference.md#issue-github) to the Backlog.
+::::::::::::::::::::::::::::::::::::
+
+
+::::::::::::::::::::::::::::::::::::: keypoints 
+
+- [Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings are a safe space for [Developers](../learners/reference.md#developer) to provide feedback on ways of working and improve the process.
+- Reviewing past action items ensures continuity, accountability, and progress before planning the next sprint.
+- Effective retrospectives rely on facilitation, collaboration, prioritisation, and psychological safety to encourage honest reflection.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
