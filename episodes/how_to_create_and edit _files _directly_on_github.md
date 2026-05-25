@@ -1,6 +1,6 @@
 # 📖 Quick Guide: Working Directly in GitHub
 
-This guide will show you how to create and update your project files entirely inside your web browser. **No downloading, unzipping, or installation required!**
+This guide will show you how to create and update your project files entirely inside your web browser. **No Repo cloning or downloading required!**
 
 ---
 
