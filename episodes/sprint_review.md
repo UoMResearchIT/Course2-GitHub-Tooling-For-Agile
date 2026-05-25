@@ -107,11 +107,12 @@ You must practice creating a release using the GitHub Releases feature at least 
 ::::::::::::::::::::::::::::::::::::::
 
 
-:::::::::::::::::::::::::::::::::::: instrutor
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
 ### Important: GitHub Release
 Make sure participants must practice creating a release using the GitHub Releases feature at least once during the course, even if in Challenge 1 they feel their work is not sufficient to create a release. In such cases, they should still create a release to demonstrate and practise the process using whatever completed work they have available.
 
-::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: 
 
 ### Demonstration of Completed Work & Feedback Collection
 
