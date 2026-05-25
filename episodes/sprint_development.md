@@ -54,9 +54,9 @@ Each [Issue](../learners/reference.md#issue-github) in the project has a comment
 ::::::::::::::::::::::::::::::::::::: callout
 
 ## Relax: We know you don't have very long...
-This exercise is not about producing perfect code and we don't expect to see a flawless application at the end of the sprint (or even the whole workshop). 
+This exercise is not about producing perfect product and we don't expect to see a flawless product at the end of the sprint (or even the whole workshop). 
 
-Remember, this is about learning our departmental Scrum process rather than the final product:
+Remember, this is about learning how to use GitHub as a tool for Agile project management rather than the final product:
 
 - Any bugs will provide great examples of Issues that can be added to the [Product Backlog](../learners/reference.md#product-backlog) later!
 - Any breakdown in organisation will provide great examples of things to be raised in the [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) later.
@@ -66,7 +66,17 @@ Remember, this is about learning our departmental Scrum process rather than the 
 
 ## Working with Branches and Issues
 
-It is now time to pick a GitHub [Issue](../learners/reference.md#issue-github) and create a branch to link the two together. Note that any branch you create should follow the naming convention specified in the *"Naming Conventions"* section of the [handbook](../learners/handbook.md). The development of features or bug fixes should be done on branches that stem from the "development" branch. You can automatically meet the naming convention and associate the brnach with the Issue by selecting an Issue and choosing the "Create a Branch" hyperlink in the "Development" section of the right-hand side bar. This will create a remote branch which you can pull onto your local machine by checking it out.
+It is now time to pick a GitHub [Issue](../learners/reference.md#issue-github) and create a branch to link the two together. The repository template you are using during this course includes some pre-defined conventions that are enforced by GitHub workflows, and you will need to follow them in order to proceed successfully.
+Branches should be named in lower case with hyphens used as spaces between words and a link to a relevant Issue if applicable e.g. _6-my-feature_ would link to Issue 6. Issues can be created from the branch directly by choosing the option from the sidebar on the Issue page on GitHub. The development of features or bug fixes should be done on branches that stem from the "development" branch. You can automatically meet the naming convention and associate the brnach with the Issue by selecting an Issue and choosing the "Create a Branch" hyperlink in the "Development" section of the right-hand side bar (see image below). This will create a remote branch which you can pull onto your local machine by checking it out.
+
+![Create a branch from within an issue.](./fig/create_branch.png){alt='Create a branch from within an issue.'}
+
+**💡 Tip for Beginers**
+
+If you are a beginner to GitHub and are not familiar with Git, that is okay. You can work directly on GitHub by switching to your created branch and making changes there. Since your work mainly involves uploading and editing Markdown files by writing recipes, this approach is sufficient and has already been demonstrated in the previous chapter on uploading files directly through GitHub. See image below how you can switch to your branch:
+
+![Switching to your personally created branch](./fig/switch_branch.png){alt='Switching to your personally created branch'}
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
