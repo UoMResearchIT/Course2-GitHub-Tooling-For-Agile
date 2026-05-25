@@ -72,7 +72,7 @@ This workshop is not about producing a flawless, perfect final product. This is 
 
 ## Challenge 2: Work on your active task
 * Go to your repository on GitHub and open the file you need to work on for this sprint. 
-* Use the template text to create it if it's new, or click the **Pencil Icon** to add content if it already exists.
+* Use the template text to create it if it's new (see how to create .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template)), or click the **Pencil Icon** to add content if it already exists (see how to edit .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).
 * Save your work by clicking the green **Commit changes...** button. This acts as a permanent "Save Point" so the team can see your progress.
 
 ::::::::::::::::::::::::::::::::::::
