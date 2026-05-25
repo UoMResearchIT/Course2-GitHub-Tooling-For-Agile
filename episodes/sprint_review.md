@@ -99,6 +99,19 @@ Only work that has met the [“Definition of Done”](../learners/reference.md#d
 
 ::::::::::::::::::::::::::::::::::::
 
+:::::::::::::::::::::::::::::::::::: callout
+### Important: GitHub Release
+
+You must practice creating a release using the GitHub Releases feature at least once during this course, even if in Challenge 1 you feel your work is not sufficient to create a release. In such cases, you should still create a release to demonstrate and practise the process using whatever completed work you have available.
+
+::::::::::::::::::::::::::::::::::::::
+
+
+:::::::::::::::::::::::::::::::::::: instrutor
+### Important: GitHub Release
+Make sure participants must practice creating a release using the GitHub Releases feature at least once during the course, even if in Challenge 1 they feel their work is not sufficient to create a release. In such cases, they should still create a release to demonstrate and practise the process using whatever completed work they have available.
+
+::::::::::::::::::::::::::::::::::::
 
 ### Demonstration of Completed Work & Feedback Collection
 
