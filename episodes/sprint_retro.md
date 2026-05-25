@@ -31,8 +31,6 @@ In this episode, you will learn how to prepare for and conduct a [Sprint Retrosp
 
 - What didn't go well?
 
-- What could be improved?
-
 - What changes can we make? (Actions)
 
 
