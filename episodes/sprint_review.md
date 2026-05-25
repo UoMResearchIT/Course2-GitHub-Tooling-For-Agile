@@ -41,64 +41,87 @@ At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-mas
 
 ### Recap: Rlease Planning
 
-In the Agile Fundamentals course under [Release Plan section](../external/Agile-Fundamentals-Training/episodes/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, we will not repeat the same release-planning process. Instead, we will focus on learning how to use GitHub features to create and manage releases.
-
+In the Agile Fundamentals course under [Release Plan section](../external/Agile-Fundamentals-Training/episodes/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, you will learn how GitHub can be used to organise, track, and present completed work through GitHub Releases.
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ### Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub
 
 #### Creating a Labelled Release
-If you have a code-base that contains sufficient functionality to perform a demonstration for Stakeholders, at the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can produce a software release. There is a process for creating a software release using Git and GitHub as [detailed in the handbook](./handbook.md#release-management-and-tagging) under the "_Release Management and Tagging_" section and summarised below.
+If your team has completed enough work to demonstrate progress to Stakeholders during the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can prepare a product release using GitHub Releases. A release acts as a snapshot of the work completed during the sprint and helps teams keep track of important project milestones.
 
-#### Version and Build Numbering
-Version and build numbering conventions may be dictated by the software being developed. However, if no existing convention exists, it is recommended to use a 3-digit (major.minor.fix) [version number](https://semver.org/) (for labelling releases of the software) and a single integer build number (representing builds of the software, released or otherwise). Pre-production releases should use a major digit of 0. Build numbers must always increase from one build to the next. The first production release of a piece of software should always be 1.0.0. Release candidates may be suffixed appropriately, e.g. v1.0.0-rc. 
+Depending on the type of project, a release may include completed documents, Markdown (`.md`) files, images, research notes or other finished work.
 
-#### Release Management and Tagging 
-When producing a release, the "draft release" feature of GitHub should be used to ensure releases are correctly recorded. Once the PR merging the "develop" branch into the "main" branch is merged, the merge commit can be tagged appropriately e.g. Demo_v0.2.0_build9, UAT_v1.0.2_build20, Prod_v1.0.2_build24 via the release drafting process with the release referencing the new tag, and release notes automatically generated.
+#### Naming Releases
+When creating a release, choose a meaningful release title that clearly identifies the work completed during the sprint. For example:
+
+- `Sprint 1 Edition`
+- `First Draft Edition`
+- `Community Recipes Edition`
+- `Research Notes Edition`
+
+#### Release Management
+When producing a release, the "Draft release" feature of GitHub should be used to ensure releases are correctly recorded. Teams should include release notes summarising the work completed during the sprint. Release notes may include:
+
+- completed tasks or Issues
+- improvements made
+- feedback addressed
+- remaining work planned for future sprints
+
+This helps maintain traceability and provides a clear history of project progress over time.
 
 
 ::::::::::::::::::::::::::::::::::::: callout
 
 ## Reminder from the Agile Fundamentals Course:
-Only work that has met the [“Definition of Done”](../learners/reference.md#definition-of-done) can be included in the sprint review.
+Only work that has met the [“Definition of Done”](../learners/reference.md#definition-of-done) can be included in the Sprint Review.
+
+**For this course, a task is only considered “Done” after it has been peer reviewed before its status is changed to Done on the GitHub Project Board.**
 
 :::::::::::::::::::::::::::::::::::::
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Prepare for the Sprint Review
-
-- Decide which stories/tasks meet the [“Definition of Done”](../learners/reference.md#definition-of-done).
-- As a team, decide upon whether the code-base provides sufficient functionality to produce a demonstration for Stakeholders.
-- If you are producing a demo, create a software release following the instructions above.
- The outcome of this should be an identifiable release, with auto-generated release notes and an associated tag appropriately formatted. See [this example](https://github.com/UoMResearchIT/DisasterPlan/releases/tag/Prod_v1.0.0.3).
-- If not, prepare any other work that is demonstrable to Stakeholders. For example, C4 diagrams, other design work and/or and decisions taken with the process followed that helped you decide.
+- Review the Sprint Backlog and choose stories to showcase in the meeting
+  - Look at all stories or features completed during the sprint.
+  - Identify which ones meet the [“Definition of Done”](../learners/reference.md#definition-of-done) and are ready for review.
+  - If a task is blocked by another task, add a comment in the Issue comment section such as: `Blocked by #IssueNumber`.
+- Create release on GitHub
+  - Plan in you team if there is enough work that you can create a release if not enough work is ready for a release, prepare any other work that is demonstrable to Stakeholders. For example, planning decisions, documentation structure, diagrams, formatting improvements and/or decisions taken during the sprint.
+  - **Scrum Master** share the screen with all participants and create a GitHub Release following the instructions above.  
+  - Add release notes summarising the work completed during the sprint.
+- Plan the Demo Sequence
+  - Decide the order in which stories will be presented.
+  - Assign team members to demonstrate each story.
+- **Scrum Master:** Make sure all development team memebrs are enegaed during this process.
 
 ::::::::::::::::::::::::::::::::::::
 
 
-### Conducting the "Sprint Review" Meeting
+### Demonstration of Completed Work & Feedback Collection
 
-The key question at this meeting is whether the latest Product [Increment](../learners/reference.md#increment) meets the current requirements? It also gives the P.O. a chance to capture any feedback so they can use it to enhance the [Product Backlog](../learners/reference.md#product-backlog-backlog) and keep the requirements up-to-date. (We will do more work on [Backlog Refinement](../learners/reference.md#backlog-refinement) in the next episode.)
+The key question at this meeting is whether the latest Product [Increment](../learners/reference.md#increment) meets the current requirements. It also gives the P.O. a chance to capture feedback so it can be used to improve the [Product Backlog](../learners/reference.md#product-backlog-backlog) and keep requirements up-to-date. (We will do more work on [Backlog Refinement](../learners/reference.md#backlog-refinement) in the next episode.)
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Conduct a "Sprint Review" meeting
+## Challenge 2: Conduct a "Sprint Review" Meeting
 
-- Demonstrate the Product [Increment](../learners/reference.md#increment) to the Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
-- Remember from the [Sprint Review Challenge in the Agile Fundamentals Course](../external/Agile-Fundamentals-Training/episodes/sprint_review.md#feedback-collection): If an application is being demonstrated, add any bugs found as items in the [Product Backlog](../learners/reference.md#product-backlog-backlog). 
-- In early sprints, a 'demo' might be more of a presentation of decisions made or designs, rather than working applications.
+- Demonstrate the Product [Increment](../learners/reference.md#increment) to the P.O. and Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
+- Add any suggested improvements, missing work or issues identified during the review to the [Product Backlog](../learners/reference.md#product-backlog-backlog).
+- In early sprints, a demonstration might focus more on planning decisions, document structure or organisation of work rather than a fully completed product.
 
 ::::::::::::::::::::::::::::::::::::
 
+
 ::::::::::::::::::::::::::::::::::::: callout
-Relax: Don't forget, your team only had limited time to do the Sprint work. You are learning about the process rather than how to write an amazing application for pet show event planners.
-::::::::::::::::::::::::::::::::::::: 
+Relax: Don't forget, your team only had limited time to complete the Sprint work. The aim of this course is to learn how Agile practices and GitHub tools support collaboration and project organisation not how to write good Recipie Book.
+:::::::::::::::::::::::::::::::::::::
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- [Sprint Review Meetings](../learners/reference.md#sprint-review) give the [Scrum Team](../learners/reference.md#scrum-team) the chance to demonstrate the latest [Product Increment](../learners/reference.md#increment).
-- They are useful for checking the product is meeting the current requirements and to assist with refining the Backlog.
+- [Sprint Review Meetings](../learners/reference.md#sprint-review) give the team the chance to demonstrate the latest [Product Increment](../learners/reference.md#increment).
+- GitHub Releases can be used to organise and present completed work.
+- Sprint Reviews are useful for checking whether the product is meeting the current requirements and to assist with refining the Backlog.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
