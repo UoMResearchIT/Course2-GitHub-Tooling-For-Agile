@@ -37,6 +37,14 @@ At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-mas
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
 
 
+::::::::::::::::::::::::::::::::::::: callout
+
+### Recap: Rlease Planning
+
+In the Agile Fundamentals course under [Release Plan section](../external/Agile-Fundamentals-Training/episodes/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, we will not repeat the same release-planning process. Instead, we will focus on learning how to use GitHub features to create and manage releases.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 ### Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub
 
 #### Creating a Labelled Release
