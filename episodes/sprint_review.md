@@ -52,9 +52,11 @@ If your team has completed enough work to demonstrate progress to Stakeholders d
 Depending on the type of project, a release may include completed documents, Markdown (`.md`) files, images, research notes or other finished work.
 
 #### Naming Releases
-When creating a release, choose a meaningful release title that clearly identifies the work completed during the sprint. For example:
+When creating a release, choose a meaningful title that clearly identifies the work completed during the sprint. For software-related products, version numbers are often used. However, for documentation-based products, such as this course, you should use editions instead.
 
-- `Sprint 1 Edition`
+For example:
+
+- `Sprint 1 Recipe Book Edition`
 - `First Draft Edition`
 - `Community Recipes Edition`
 - `Research Notes Edition`
