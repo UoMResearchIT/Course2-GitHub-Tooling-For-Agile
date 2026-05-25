@@ -22,10 +22,14 @@ exercises: 8
 
 
 ## Introduction
-In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
 
-## "Sprint Retrospective" Meeting
-[Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings (described in [the handbook](../learners/handbook.md#sprint-retrospective) under the "_Sprint Retrospective_" section) are the last meeting of each sprint cycle. They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the most recent sprint by considering:
+A recap from the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course, where you learned in the [Sprint Retrospective](../external/Agile-Fundamentals-Training/episodes/sprint_retro.md) chapter that:
+
+- Sprint retrospectives are regular meetings that take place at the end of every sprint.
+
+- Their purpose is to help the team reflect, learn, and continuously improve.
+
+- They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the most recent sprint by considering:
 
 - What went well?
 
