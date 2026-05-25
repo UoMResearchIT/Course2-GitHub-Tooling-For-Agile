@@ -29,7 +29,7 @@ A recap from the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.gith
 
 - Their purpose is to help the team reflect, learn, and continuously improve.
 
-- They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the most recent sprint by considering:
+They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the most recent sprint by considering:
 
 - What went well?
 
@@ -55,6 +55,16 @@ To encourage open and honest feedback, a degree of **anonymity** is recommended.
 
 ### Sprint Velocity and Insights
 During [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) or stand-up / check-in meetings, the [Scrum Master](../learners/reference.md#scrum-master) may wish to discuss various quantitative Scrum metrics. [GitHub Projects](../learners/reference.md#github-project) provides an "insights" page accessed via the project which can be used to create custom charts to quantify burn-up and sprint velocity. This can be useful to provide an indication to the [Development Team](../learners/reference.md#development-team) how much work they are able to complete in a given sprint and whether their estimation process is valid.
+
+::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+If the person acting as Scrum Master is not proficient in GitHub and does not know where sprint velocity metrics are located, please show them.
+
+You can visit the ‘Insights’ section in the repo as shown below:
+
+![Insights](./fig/insights.png){alt='Insights'}
+
+:::::::::::::::::::::::::::::::::::::::::::::
 
 ### Smaller Projects
 On smaller projects, these meetings can be relatively short and placed just prior to the [Sprint Planning](../learners/reference.md#sprint-planning) meetings. These are often done via "project check-ins" with individuals too.
