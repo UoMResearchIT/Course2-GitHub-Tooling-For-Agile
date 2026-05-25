@@ -108,7 +108,7 @@
     <a id="search-button" class="btn btn-primary" href="../instructor/aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
 </nav><aside class="col-md-12 lesson-progress"><div class="progress incubator">
-    <div class="progress-bar incubator" role="progressbar" style="width: 47%" aria-valuenow="47" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">47%</div>
+    <div class="progress-bar incubator" role="progressbar" style="width: 43%" aria-valuenow="43" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">43%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -236,9 +236,9 @@
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
         <ul><li><a href="#introduction">Introduction</a></li>
-<li><a href="#selecting-issues">Selecting Issues</a></li>
-<li><a href="#issue-status-updates">Issue Status Updates</a></li>
-<li><a href="#working-with-branches-and-issues">Working with Branches and Issues</a></li>
+<li><a href="#selecting-and-tracking-your-tasks">Selecting and Tracking Your Tasks</a></li>
+<li><a href="#keeping-your-team-updated">Keeping Your Team Updated</a></li>
+<li><a href="#peer-reviews-completing-a-task">Peer Reviews &amp; Completing a Task</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
 
@@ -321,13 +321,13 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Sprint Development Work</h1>
-        <p>Last updated on 2026-05-15 |
+        <p>Last updated on 2026-05-25 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/sprint_development.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
 
 
-        <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 20 minutes</p>
+        <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 30 minutes</p>
 
         <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
@@ -335,32 +335,6 @@
 
         
 
-<div class="overview card">
-<h2 class="card-header">Overview</h2>
-<div class="row g-0">
-<div class="col-md-4">
-<div class="card-body">
-<div class="inner">
-<h3 class="card-title">Questions</h3>
-<ul><li>What procedures to we need to follow during the sprint development
-work?</li>
-<li>How do we create new branches?</li>
-<li>How do we commit changes to our GitHub repo and request/perform code
-reviews?</li>
-</ul></div>
-</div>
-</div>
-<div class="col-md-8">
-<div class="card-body">
-<div class="inner bordered">
-<h3 class="card-title">Objectives</h3>
-<ul><li>Learn about the Git and GitHub conventions followed by the RSE
-dept.</li>
-</ul></div>
-</div>
-</div>
-</div>
-</div>
 <section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a></h2>
 <hr class="half-width"><p>During the Sprint Development time, you will be doing the work
 required to complete the <a href="reference.html#sprint-backlog">Sprint
@@ -387,14 +361,13 @@ process.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="selecting-issues">Selecting Issues<a class="anchor" aria-label="anchor" href="#selecting-issues"></a></h2>
-<hr class="half-width"><p>During the Sprint, those working in Development roles (this could
-also include the <a href="reference.html#scrum-master">Scrum Master</a>
-and/or <a href="reference.html#product-owner">Product Owner</a> in this
-course) select <a href="reference.html#issue-github">Issues</a> from the
-<a href="reference.html#sprint-backlog">Sprint Backlog</a> that they
-will work on. As soon as an Issue is selected to be worked on, the <a href="reference.html#developer">Developer</a> must assign the <a href="reference.html#task">Task</a> to themselves in the <a href="reference.html#github-project">GitHub Project</a> and also mark
-its Status as “In Progress”.</p>
+</section><section><h2 class="section-heading" id="selecting-and-tracking-your-tasks">Selecting and Tracking Your Tasks<a class="anchor" aria-label="anchor" href="#selecting-and-tracking-your-tasks"></a></h2>
+<hr class="half-width"><p>Before making changes to any project files, you must claim your work
+on the project board so nobody else accidentally works on the same
+thing.</p>
+<p>As soon as you pick an Issue (a task) to work on, you must assign
+your name to it on your team’s <a href="reference.html#github-project">GitHub Project</a> and mark its
+status as <strong>“In Progress”</strong>.</p>
 <div id="how-many-tasks-can-i-put-into-in-progress" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -404,17 +377,18 @@ its Status as “In Progress”.</p>
 <h3 class="callout-title">How many tasks can I put into “In
 Progress”?</h3>
 <div class="callout-content">
-<p>In the world of <a href="reference.html#scrum">Scrum</a>, limiting
-the number of tasks owned by one member of the technical team that are
-in the “In Progress” column is called a WIP (Work in Progress) Limit. It
-is usual for this to be set at two per <a href="reference.html#developer">Developer</a> and will help to keep your
-workload manageable. If a <a href="reference.html#task">Task</a> is
-blocked because the owner is waiting on something, then it’s Status
-should be updated to “Blocked”, as it is not being worked on actively.
-This then frees up a Developer to work on another <a href="reference.html#issue-github">Issue</a> instead. It is also useful
-to comment on the Issue stating why it is blocked and link any other
-Issues to it by typing the number of Issue preceded by the
-<code>#</code> symbol.</p>
+<p>In Agile/Kanban, limiting the number of tasks you are working on at
+the exact same time is called a <strong>WIP (Work in Progress)
+Limit</strong>. To keep your workload manageable, try to have a maximum
+of <strong>one active GitHub Issue</strong> in your “In Progress” column
+at once.</p>
+<p>If you get stuck because you are waiting on some other task/Issue to
+complete, update the GitHub Issue’s status to <strong>“Blocked”</strong>
+so you can pick up a different task. Always leave a quick comment on the
+<a href="reference.html#issue-github">GitHub Issues</a> explaining
+<em>why</em> it is blocked. For example, If Issue #12 depends on Issue
+#5, then in Issue #12 you add a comment: <strong>“Blocked by
+#5”</strong></p>
 </div>
 </div>
 </div>
@@ -426,49 +400,26 @@ Issues to it by typing the number of Issue preceded by the
 <div id="challenge-1-select-a-task-to-work-on" class="callout-inner">
 <h3 class="callout-title">Challenge 1: Select a task to work on</h3>
 <div class="callout-content">
-<ul><li>Each RSE working in the <a href="reference.html#developer">Developer</a> role, select a <a href="reference.html#task">Task</a> from the <a href="reference.html#sprint-backlog">Sprint Backlog</a>, assign it to
-yourself and mark its status as “In Progress”.</li>
-<li>Only one developer ought to be assigned to each <a href="reference.html#issue-github">Issue</a> so ownership of the Issue
-is clear. To explore how to handle scenarios involving multiple
-contributors, see the <a href="handbook.html#handling-mid-sprint-requirement-changes">Handling
-Multiple Owners of Issues</a> section of the handbook.</li>
+<ul><li>Each participant working in the Developer role, select a Task/GitHub
+issue from the Sprint Backlog, assign it to yourself and mark its status
+as “In Progress”.</li>
 <li>As you update the status, check the “Current Sprint” view in your
 team’s <a href="reference.html#github-project">GitHub Project</a>. What
-happens to the location of the Issue on the <a href="reference.html#kanban">Kanban</a> board, as its status is updated?
-You can also update an Issue’s status by dragging it between columns on
-the Kanban board.</li>
+happens to the location of the Issue on the Kanban board, as its status
+is updated? You can also update an Issue’s status by dragging it between
+columns on the Kanban board.</li>
+<li>Only one person should be assigned to a GitHub Issue so ownership is
+completely clear. If a GitHub Issue feels too big for one person, break
+it down into smaller, individual <a href="reference.html#issue-github">GitHub Issues</a>.</li>
 </ul></div>
 </div>
 </div>
-<div id="api-reminder" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div id="api-reminder" class="callout-inner">
-<h3 class="callout-title">API Reminder</h3>
-<div class="callout-content">
-<p>URL for obtaining a list of all available API functions:<br>
-- <a href="http://10.99.53.60/api/ui" class="external-link uri">http://10.99.53.60/api/ui</a></p>
-<p>Example calls to the API:<br>
-- <a href="http://10.99.53.60/api/customers" class="external-link uri">http://10.99.53.60/api/customers</a><br>
-- <a href="http://10.99.53.60/api/venues" class="external-link uri">http://10.99.53.60/api/venues</a></p>
-</div>
-</div>
-</div>
-</section><section><h2 class="section-heading" id="issue-status-updates">Issue Status Updates<a class="anchor" aria-label="anchor" href="#issue-status-updates"></a></h2>
-<hr class="half-width"><p>Each <a href="reference.html#issue-github">Issue</a> in the project
-has a comments field, where any progress updates, assumptions and any
-other notes relevant to the <a href="reference.html#task">Task</a> can
-be recorded. The first comment is the Issue Description and can contain
-Task lists and other meta data. Comments can also be used to link to
-other Issues in the Project (or related repos), for example if they are
-blocking progress. To link to other Issues, type a <code>#</code> symbol
-and select from the drop-down list. They can be used to mention/tag
-other GitHub users in your team (they will receive a notification) and
-to notify them of anything important or to ask a question. They can add
-another comment to reply. To tag people, use the <code>@</code> symbol
-and select the user from the drop-down list.</p>
+</section><section><h2 class="section-heading" id="keeping-your-team-updated">Keeping Your Team Updated<a class="anchor" aria-label="anchor" href="#keeping-your-team-updated"></a></h2>
+<hr class="half-width"><p>Every <a href="reference.html#issue-github">GitHub Issues</a> has a
+comments box where you can type notes or assumptions. You can also
+mention or tag teammates to ask questions by using the <code>@</code>
+symbol followed by their username (like <code>@JohnDoe</code>). They
+will receive a notification so they can jump in and reply.</p>
 <div id="relax-we-know-you-dont-have-very-long" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -477,50 +428,34 @@ and select the user from the drop-down list.</p>
 <div id="relax-we-know-you-dont-have-very-long" class="callout-inner">
 <h3 class="callout-title">Relax: We know you don’t have very long…</h3>
 <div class="callout-content">
-<p>This exercise is not about producing perfect code and we don’t expect
-to see a flawless application at the end of the sprint (or even the
-whole workshop).</p>
-<p>Remember, this is about learning our departmental Scrum process
-rather than the final product:</p>
-<ul><li>Any bugs will provide great examples of Issues that can be added to
-the <a href="reference.html#product-backlog">Product Backlog</a>
-later!</li>
-<li>Any breakdown in organisation will provide great examples of things
-to be raised in the <a href="reference.html#sprint-retrospective-meeting">Sprint
-Retrospective</a> later.</li>
-<li>Continuous improvement is a key part of <a href="reference.html#scrum">Scrum</a> and you’re only just starting
-out!</li>
+<p>This workshop is not about producing a flawless, perfect final
+product. This is about learning how to use GitHub as a simple tool to
+track a project and communicate as a team:</p>
+<ul><li>Any mistakes or typos provide great examples of things you can add
+to the backlog to fix later.</li>
+<li>Any breakdown in team organization provides a perfect talking point
+for your next <strong>Sprint Retrospective</strong> meeting.</li>
+<li>Continuous improvement is the main goal!</li>
 </ul></div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="working-with-branches-and-issues">Working with Branches and Issues<a class="anchor" aria-label="anchor" href="#working-with-branches-and-issues"></a></h2>
-<hr class="half-width"><p>It is now time to pick a GitHub <a href="reference.html#issue-github">Issue</a> and create a branch to link
-the two together. Note that any branch you create should follow the
-naming convention specified in the <em>“Naming Conventions”</em> section
-of the <a href="handbook.html">handbook</a>. The development of features
-or bug fixes should be done on branches that stem from the “development”
-branch. You can automatically meet the naming convention and associate
-the brnach with the Issue by selecting an Issue and choosing the “Create
-a Branch” hyperlink in the “Development” section of the right-hand side
-bar. This will create a remote branch which you can pull onto your local
-machine by checking it out.</p>
-<div id="challenge-2-create-a-new-branch-from-your-teams-code-repo." class="callout discussion">
+<div id="challenge-2-work-on-your-active-task" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-2-create-a-new-branch-from-your-teams-code-repo." class="callout-inner">
-<h3 class="callout-title">Challenge 2: Create a new branch from your
-teams Code Repo.</h3>
+<div id="challenge-2-work-on-your-active-task" class="callout-inner">
+<h3 class="callout-title">Challenge 2: Work on your active task</h3>
 <div class="callout-content">
-<ul><li>If you are working on a development Task, create a new feature
-branch from the “development” branch via GitHub by choosing “Create a
-Branch” from the side bar on the Issue page (or create it locally
-following the naming convention).</li>
-<li>Pull the new remote branch to your local repo (if you created it via
-GitHub on the remote first).</li>
-<li>Begin the development work and don’t forget to commit regularly to
-your new feature branch.</li>
+<ul><li>Go to your repository on GitHub and open the file you need to work
+on for this sprint.</li>
+<li>Use the template text to create it if it’s new (see how to create
+.md files directly on the GitHub in <a href="how_to_create_and%20edit%20_files%20_directly_on_github.html#part-1-how-to-create-a-new-file-using-the-template">Guide</a>),
+or click the <strong>Pencil Icon</strong> to add content if it already
+exists (see how to edit .md files directly on the GitHub in <a href="how_to_create_and%20edit%20_files%20_directly_on_github.html#part-2-how-to-edit-and-update-an-existing-file">Guide</a>).</li>
+<li>Save your work by clicking the green <strong>Commit changes</strong>
+button. This acts as a permanent “Save Point” so the team can see your
+progress.</li>
 </ul></div>
 </div>
 </div>
@@ -534,14 +469,14 @@ your new feature branch.</li>
 comments.</h3>
 <div class="callout-content">
 <ul><li>As you are working on your Task, use the comments field within the
-<a href="reference.html#issue-github">Issue</a> to update on progress,
-record any assumptions and/or make any other notes relevant to the
-Task.</li>
-<li>Scrum Masters – keeping scanning over the <a href="reference.html#kanban">Kanban</a> board and monitor progress
-updates when reported by developers so you have a holistic view of how
-the project is progressing and what is blocking progress. If your
-development team are following the process, you shouldn’t have to hassle
-them for updates!</li>
+Issue to update on progress, record any assumptions and/or make any
+other notes relevant to the Task.</li>
+<li>
+<strong>Scrum Masters</strong> – keeping scanning over the Kanban
+board and monitor progress updates when reported by developers so you
+have a holistic view of how the project is progressing and what is
+blocking progress. If your development team are following the process,
+you shouldn’t have to hassle them for updates!</li>
 </ul><p>(We know you don’t have long, but have a go at adding at least one
 comment!)</p>
 </div>
@@ -567,130 +502,59 @@ Refinement Episode: Mid-Sprint Changes</a>)</p>
 </div>
 </div>
 </div>
-<div class="section level3">
-<h3 id="completing-an-issue">Completing an Issue<a class="anchor" aria-label="anchor" href="#completing-an-issue"></a></h3>
-<p>Once a <a href="reference.html#developer">Developer</a> has finished
-work on an <a href="reference.html#issue-github">Issue</a>, if it
-involves a code change, a pull request (PR) must be raised and linked to
-it. A review of the PR must be performed by another member of your team,
-before its status can be updated to “Done”. All Issue types, when
-completed, should be updated to “Awaiting Review” for this period and a
-reviewer must be assigned to check the work.</p>
-<div class="section level4">
-<h4 id="pull-requests-prs-and-reviews">Pull Requests (PRs) and Reviews<a class="anchor" aria-label="anchor" href="#pull-requests-prs-and-reviews"></a></h4>
-<p>For software development <a href="reference.html#issue-github">Issues</a>, a PR on GitHub must be
-raised. This is a request to merge the feature back into the development
-branch. Any conflicts must be resolved first by pulling the remote
-development branch into the feature branch locally. Branch protection
-rules are set up in the code repository templates, to protect named
-branches <code>main</code>, <code>master</code>, <code>dev</code> and
-<code>development</code> from merges without prior review and approval
-and the resolution of all outstanding conversations on the PR.</p>
-</div>
-<div class="section level4">
-<h4 id="who-is-responsible-for-merging-the-prs">Who is responsible for merging the PRs?<a class="anchor" aria-label="anchor" href="#who-is-responsible-for-merging-the-prs"></a></h4>
-<p>The <a href="reference.html#developer">Developer</a> who raised the
-PR is responsible for merging that branch into the development branch
-once conflicts have been resolved on the feature branch and the
-appropriate approvals have been received. They should assign ownership
-of the PR to themselves on its creation. It should also be added to the
-appropriate sprint on the project.</p>
-</div>
-<div class="section level4">
-<h4 id="who-is-responsible-for-reviewing-prs">Who is responsible for reviewing PRs?<a class="anchor" aria-label="anchor" href="#who-is-responsible-for-reviewing-prs"></a></h4>
-<p>Any member of the <a href="reference.html#development-team">Development Team</a> can review a
-PR request, except for the <a href="reference.html#developer">Developer</a> who raised it. Reviews
-should be requested by the raiser of the PR when it is created. If
-changes are requested, the Developer should click the “Reqeuest
-Re-Review” button next to the reviewer’s name in the right-hand side bar
-after making changes to notify the reviewer that they are required to
-check the PR again.</p>
-<div id="challenge-4-raise-a-review-request" class="callout discussion">
+</section><section><h2 class="section-heading" id="peer-reviews-completing-a-task">Peer Reviews &amp; Completing a Task<a class="anchor" aria-label="anchor" href="#peer-reviews-completing-a-task"></a></h2>
+<hr class="half-width"><p>Since your Team’s <a href="requirements.html#definition-of-done"><em>Definition of
+Done</em></a> requires a peer review before any task can be marked as
+complete, you cannot simply move your own GitHub Issue directly into
+“Done.”</p>
+<p>This review checkpoint ensures that your work meets the team’s
+quality standards, catches simple mistakes early, and keeps everyone
+aligned before you show your progress to stakeholders.</p>
+<div id="challenge-4-request-a-review" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-4-raise-a-review-request" class="callout-inner">
-<h3 class="callout-title">Challenge 4: Raise a Review Request</h3>
+<div id="challenge-4-request-a-review" class="callout-inner">
+<h3 class="callout-title">Challenge 4: Request a review</h3>
 <div class="callout-content">
 <ul><li>If you have finished working on an Issue, update its status to
-“Awaiting Review”.</li>
-<li>If you are working on a coding type Issue, create a PR, assign
-yourself as owner, and assign another member of your team as the
-reviewer.</li>
-<li>As a team, try to share the PR reviewing between as many members as
-possible.</li>
+<strong>“Awaiting Review”</strong> on the GitHub project.</li>
+<li>Open the GitHub Issue’s comment section and tag your teammate by
+typing the <code>@</code> symbol followed by their GitHub username to
+explicitly ask them to review your work.</li>
 </ul></div>
 </div>
 </div>
-<div id="i-didnt-follow-the-naming-convention-and-now-the-checks-are-failing" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div id="i-didnt-follow-the-naming-convention-and-now-the-checks-are-failing" class="callout-inner">
-<h3 class="callout-title">I didn’t follow the naming convention and now
-the checks are failing!</h3>
-<div class="callout-content">
-<p>If you made the mistake of creating a repo that violates the naming
-convention, thankfully this is an easy fix. If you head to the
-repository settings, you can simply change the name of the repo to
-something that matches the convention. GitHub will maintain permanent
-redirects to any URLs referencing the old name so nothing will
-break.</p>
-<p>If you created and pushed a branch which doesn’t follow the branch
-naming convention, then maybe try to create the branch from the GitHub
-issue page (as instructed in Challenge 2 above) using the link in the
-sidebar next time, as this will name the branch as per the convention
-and link it to the issue automatically. The way to fix this is to branch
-from your current feature branch with a new branch that follows the
-naming convention. You will then need to push this and raise a new PR
-from that branch. Close the old PR and delete the old branch both
-locally and from the remote. It is as if it never happened! Let’s hope
-no-one checked that wonky branch out in the meantime!</p>
-</div>
-</div>
-</div>
-<div id="challenge-5-perform-a-review" class="callout discussion">
+<div id="challenge-5-review-a-teammates-work" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-5-perform-a-review" class="callout-inner">
-<h3 class="callout-title">Challenge 5: Perform a Review</h3>
+<div id="challenge-5-review-a-teammates-work" class="callout-inner">
+<h3 class="callout-title">Challenge 5: Review a teammate’s work</h3>
 <div class="callout-content">
-<ul><li>If you have been assigned to review a PR, check the work carried out
-according to the <a href="handbook.html#pull-request-reviews">handbook
-process</a> and choose to Approve, Request Changes or Comment on the
-PR.</li>
-<li>For non-coding tasks with no PR, the work can be reviewed and
-commented on in the comments section of the <a href="reference.html#issue-github">Issue</a>.</li>
-<li>If you are reviewing a PR request, use the GitHub PR page to add
-comments, suggest improvements and approve the PR if appropriate.</li>
+<ul><li>Look at the GitHub Issue with <strong>Awaiting Review</strong>
+status on your board. If a teammate has tagged you, open their Markdown
+file, look at it in the <strong>Preview</strong> tab, and leave an
+encouraging comment or an <strong>“Approved!”</strong> message on their
+GitHub Issue.</li>
 </ul></div>
 </div>
 </div>
-<div id="challenge-6-post-review" class="callout discussion">
+<div id="challenge-6-finish-the-cycle" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-6-post-review" class="callout-inner">
-<h3 class="callout-title">Challenge 6: Post Review</h3>
+<div id="challenge-6-finish-the-cycle" class="callout-inner">
+<h3 class="callout-title">Challenge 6: Finish the cycle</h3>
 <div class="callout-content">
-<ul><li>If your Reviewer has approved your work, you can finally mark the
-project Issue’s status as “Done”.</li>
-<li>If it is a coding type <a href="reference.html#task">Task</a>, in
-the GitHub code repos PR page, merge the PR in to the “development”
-branch and delete the feature branch. You can automatically configure
-your repository to delete “head branches” when a PR is merged to save a
-button click!</li>
-<li>If changes have been requested on a PR, move the <a href="reference.html#issue-github">Issue</a> back to “In Progress”.</li>
-<li>Go back to you branch and work through the changes. Don’t forget to
-reply to conversations on the PR page on GitHub and mark conversations
-as “resolved” when you have addressed the issue.</li>
-<li>Remember to re-request a review from your reviewer in GitHub to
-ensure they are notified you have completed changes.</li>
+<ul><li>If your reviewer approved your work, chnage your GitHub Issue’s
+status to <strong>Done</strong> on the GitHub project.</li>
+<li>If they requested changes, move it back to <strong>In
+Progress</strong>, fix the file using the “File Edit/Pencil Icon”, and
+ask them to look at it one more time.</li>
 </ul></div>
 </div>
 </div>
@@ -701,21 +565,12 @@ ensure they are notified you have completed changes.</li>
 <span class="callout-header">Key Points</span>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>We follow a set of conventions for the setting up of GitHub Code
-Repos and Projects.</li>
-<li>Templates exist for Code Repos and <a href="reference.html#github-project">GitHub Projects</a> that have much
-of the set-up already done, such as branch protection rules.</li>
-<li>We follow the “GitFlow” paradigm for creating feature branches and
-merging back to the <code>development</code> and <code>main</code>
-branches.</li>
-<li>We also follow conventions for the naming of feature branches and
-release versions.</li>
-<li>Each completed <a href="reference.html#task">Task</a> must be
-reviewed and accepted by another team member, before it can have its
-status updated to “Done”</li>
-<li>GitHub provides lots of tools to allow status updates and reviews of
-<a href="reference.html#issue-github">Issues</a> and PRs to be
-well-documented and transparent – so use them continuously!</li>
+<ul><li>The GitHub Project board is our visual control center. If a task
+isn’t updated on the board, the team won’t know it happened!</li>
+<li>“Committing” is just the GitHub word for “Saving.” Every save
+creates a clear history of your progress.</li>
+<li>Peer reviews keep quality high and help us catch simple mistakes
+early before we show our work to stakeholders.</li>
 </ul></div>
 </div>
 </div>
@@ -723,8 +578,6 @@ well-documented and transparent – so use them continuously!</li>
 Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  -->
-</div>
-</div>
 </section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link" href="../instructor/sprint_planning.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>
@@ -785,8 +638,8 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/sprint_development.html",
   "identifier": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/sprint_development.html",
   "dateCreated": "2026-04-26",
-  "dateModified": "2026-05-15",
-  "datePublished": "2026-05-24"
+  "dateModified": "2026-05-25",
+  "datePublished": "2026-05-25"
 }
 
   </script><script>
