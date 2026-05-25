@@ -1,11 +1,17 @@
 ---
-title: "RSE Request Document for Micro-Project"
+title: "Request Document for Micro-Project"
 ---
 
-## RSE Request Document for Micro-Project
-The following sections follow the typical structure of the "RSE Request Document" used as part of the departmental Project Demand and Monitoring Process. This document is described further in the [Agile Methods for RSEs Handbook](../learners/handbook.md#requirements-capture-and-development). It is used to record initial discussions with the customer and outlines the broad scope and gist of the project. Where possible, it also suggests fundamental requirements to help define the potential solution enough such that project effort and duration may be estimated. This information is then used for funding applications and/or scheduling and resourcing. 
+## Request Document for Micro-Project
+The following sections follow the typical structure of the "RSE Request Document" at University of Manchester used as part of the departmental Project Demand and Monitoring Process. It is used to record initial discussions with the customer and outlines the broad scope and gist of the project. Where possible, it also suggests fundamental requirements to help define the potential solution enough such that project effort and duration may be estimated. This information is then used for funding applications and/or scheduling and resourcing. 
 
-For this training course, the RSE Request Document below represents the scope of the development work to allow population of the backlog.
+:::::::::::::::::::::::::::::::::::::::::::::::: callout
+
+_In your teams, you may also receive an initial request from your academic customers in a similar form, depending on your organisation’s existing workflow, which will form the basis for the work you do for them._
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+For this training course, the Request Document below represents the scope of the development work to allow population of the backlog.
 
 ### Project Background 
 
