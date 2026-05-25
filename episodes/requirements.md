@@ -22,7 +22,7 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-## Introduction
+## 3.1. Introduction
 
 As covered in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in the [Product Discovery chapter](../external/Agile-Fundamentals-Training/episodes/requirements.md), 
 
@@ -40,7 +40,7 @@ These items (known as [Issues](../learners/reference.md#issue-github) in GitHub 
 
 As part of [Sprint Planning](../learners/sprint_planning.md), the [Development Team](../learners/reference.md#development-team) will use the [Issues](../learners/reference.md#issue-github) developed by the [Product Owner](../learners/reference.md#product-owner) to generate more granular tasks for them to complete during a Sprint.
 
-## Requirements Prioritisation using MoSCoW
+##  3.2. Requirements Prioritisation using MoSCoW
 
 As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation frameworks [[you can see list here](https://www.atlassian.com/agile/product-management/prioritization-framework)], but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](../external/Agile-Fundamentals-Training/episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) for more details or for recap.
 
@@ -73,7 +73,7 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 :::::::::::::::::::::::::::::::::::::
 
-## Breaking Requirements Down into User Stories and Tasks
+##  3.3. Breaking Requirements Down into User Stories and Tasks
 ![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
 
 Figure source: [https://www.atlassian.com/agile/project-management/epics-stories-themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
@@ -95,7 +95,7 @@ so that <business value>
 
 Where possible, requirements must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [repo template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) provided to you by your course facilitator. As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear.
 
-## Definition of Done
+##  3.4. Definition of Done
 
 Since you have already completed the ‘**Team Definition of Done**’ exercise in the [Agile Fundamentals course](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#330definition-of-done-dod) and are aware of what the team’s "_Definition of Done_" is, we won’t repeat that excercise here. 
 
@@ -112,10 +112,10 @@ Clearly communicate to participants what the Definition of Done is for this cour
 :::::::::::::::::::::::::
  
  
-## Epics
+##  3.5. Epics
 As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under the [Identify Epics (Steps) from User Activities section](../external/Agile-Fundamentals-Training/episodes/requirements.md#22113-identify-epics-steps-from-user-activities), Epics are large bodies of work that take multiple sprints to complete. They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple sprints. The [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/270) created by course authors that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
 
-## Adding Stories, Tasks and Epics to our GitHub Project
+##  3.6. Adding Stories, Tasks and Epics to our GitHub Project
 The new [GitHub Project](../learners/reference.md#github-project) that you created during the [Set-Up](../episodes/github_setup.md) does not yet contain any [Issues](../learners/reference.md#issue-github). The next step is to add the high-level [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) that the [Product Owner](../learners/reference.md#product-owner) has created, to the [Product Backlog](../learners/reference.md#product-backlog-backlog). In practice, they are added as [Issues](../learners/reference.md#issue-github) to the new [GitHub Project](../learners/reference.md#github-project). These can also be assigned to larger [Epics](../learners/reference.md#epic) if required using the custom field.
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -184,7 +184,7 @@ The steps in this course may feel different to you from the [Agile Fundamentals 
 
 ::::::::::::::::::::::::::::::::::::: 
 
-## Further Prioritisation and Categorisation of Issues
+##  3.7. Further Prioritisation and Categorisation of Issues on GitHub Project
 It is up to the [Scrum Team](../learners/reference.md#scrum-team) how items in the [Product Backlog](../learners/reference.md#product-backlog-backlog) are prioritised and what system is used, and the [Product Owner](../learners/reference.md#product-owner) has the final say. Each [Issue](../learners/reference.md#issue-github) could be assigned a "priority", which shows its level of urgency and which can be a number, or text categories. The template project already has a "Priority" field with "High", "Medium" and "Low" values included. To further categorise Issues, descriptors could also be added as new labels, to the "Labels" field. 
 
 - __To add further labels to the labels field__: 
@@ -216,7 +216,7 @@ Our [Product Backlog](../learners/reference.md#product-backlog-backlog) is now u
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- The Request document forms the basis for gathering requirements.
+- In this course Request document forms the basis for gathering requirements.
 - We can use the MuSCoW strategy to help Stakeholders to prioritise the list of requirements.
 - Requirements are broken down into [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are added to the [GitHub Project](../learners/reference.md#github-project) as [Issues](../learners/reference.md#issue-github).
 - The new Issues added to the [Product Backlog](../learners/reference.md#product-backlog-backlog) must to be prioritised, led by the [Product Owner](../learners/reference.md#product-owner).
