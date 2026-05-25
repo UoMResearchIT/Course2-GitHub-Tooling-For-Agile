@@ -22,17 +22,13 @@ exercises: 10
 
 
 ## Introduction
-In this episode, you will prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review). This is a recap from the Agile Fundamentals Course, where you learned that a typical sprint review includes:
+In this episode, you will prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review). This is a recap from the [Agile Fundamentals Course](https://fluffy-carnival-z2my5yg.pages.github.io/), where you learned that a typical sprint review includes:
 
-i. Demonstration of completed work
-
-ii. Feedback collection
-
-iii. Alignment with the product vision
-
-iv. Celebration of achievements
-
-v. Identification of improvements
+1. Demonstration of completed work
+2. Feedback collection
+3. Alignment with the product vision
+4. Celebration of achievements
+5. Identification of improvements
 
 
 ## Sprint Review Meeting
