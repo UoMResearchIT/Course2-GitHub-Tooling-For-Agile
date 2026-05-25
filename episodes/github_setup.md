@@ -4,7 +4,7 @@ teaching: 10
 exercises: 0
 ---
 
-## Outline
+## 2.1. Outline
 
 - For this activity to be more about the development process and not the product, the participants (hopefully) do not have to worry about learning a new or unfamiliar language or framework throughout the course as this would detract from achieving the learning outcomes.
 - Hence, we will use [a template repository](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) that will help us understand the agile process.
@@ -16,7 +16,7 @@ If any screenshots are difficult to read in dark mode, you can switch the course
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-## Template Repo
+## 2.2. Template Repo
 
 There is a repository template that has been specifically created for this course, based on the RSE Department at the University of Manchester’s official repository template. It has been prepared by the course authors and includes some pre-populated epics and user stories that you will use throughout the course.
 
@@ -36,7 +36,7 @@ When naming the repository, please use capitalised words separated by dashes. Fo
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-## Template GitHub Project
+## 2.3. Template GitHub Project
 
 New projects should be created from the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) provided by the course authors. Please ensure the project name follows this format: "__[EXTERNAL] Agile Training `<year>` Group A__" (make sure that __`<year>`__ is replaced with the current year).
 

@@ -71,7 +71,6 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- handbook.md
 - reference.md
 - rse_request_doc.md
 
