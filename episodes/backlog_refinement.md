@@ -21,9 +21,13 @@ exercises: 0
 
 
 ## Introduction
-To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and owns and defines end-user requirements. These are divided into [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) and added as [Issues](../learners/reference.md#issue-github) in the [Product Backlog](../learners/reference.md#product-backlog). They are then broken down by the [Development Team](../learners/reference.md#development-team) into a set of prioritised [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are entered as new [Issues](../learners/reference.md#issue-github) in the [GitHub Project](../learners/reference.md#github-project). 
+To recap from [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in [Backlog Refinement Chapter](..external/Agile-Fundamentals-Training/episodes/backlog_refinement.md) you learnt. 
 
-Agile ways of working encourage a mindset where changes in requirements are the norm, and where the solution development process embraces that change. With [Scrum](../learners/reference.md#scrum), this is achieved by updating the requirements continuously throughout the duration of the project, and each Sprint can then deliver the next [Increment](../learners/reference.md#increment) of the required output.
+The main goals of backlog refinement are to help you:
+
+- Keep the product backlog prioritised so the most important items are at the top.
+- Break large stories into smaller, more manageable pieces.
+- Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for Sprint Planning.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
