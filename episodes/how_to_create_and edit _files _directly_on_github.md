@@ -11,7 +11,7 @@ Follow these steps when you need to create a brand new project file for the firs
 ### Step 1: Copy the Template Text
 
 1. Open your team repository on GitHub.
-2. Click on the **`template.md`** file to open it.
+2. Click on the **`template`** file to open it.
 3. Highlight all the text inside the template, right-click, and select **Copy** (or use `Ctrl+C` / `Cmd+C`).
 4. Click your repository's name at the top left to go back to your main folder.
 
