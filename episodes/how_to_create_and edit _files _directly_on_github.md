@@ -25,7 +25,7 @@ Follow these steps when you need to create a brand new project file for the firs
 1. Now that you are inside the correct folder, click the **Add file** button near the top right.
 2. Select **Create new file** from the dropdown menu.
 
-> **📸 [PASTE SCREENSHOT HERE]:** Go into a folder in your GitHub repo, click the "Add file" button to open the dropdown menu, and snap a screenshot showing the 
+> **📸 [PASTE SCREENSHOT HERE]:** create_file_github.png
 
 ### Step 4: Name Your File and Paste the Template
 
@@ -36,7 +36,7 @@ Follow these steps when you need to create a brand new project file for the firs
 2. Click into the big blank text box below the file name.
 3. Right-click and select **Paste** (or use `Ctrl+V` / `Cmd+V`) to drop your template layout inside.
 
-> **📸 [PASTE SCREENSHOT HERE]:** Take a screenshot of the top of the editing screen showing your folder path, a sample file name with `.md` at the end, and the pasted 
+> **📸 [PASTE SCREENSHOT HERE]:** namemdfile_commit.png
 
 ### Step 5: Save (Commit) Your File
 1. Click the green **Commit changes...** button at the top right of the screen.
