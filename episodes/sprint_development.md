@@ -7,7 +7,7 @@ exercises: 10
 
 
 
-## Introduction
+## 5.1. Introduction
 During the Sprint Development time, you will be doing the work required to complete the [Sprint Backlog](../learners/reference.md#sprint-backlog) Issues that you selected for the current Sprint, to fulfil the [Sprint Goal](../learners/reference.md#sprint-goal). Most of this current episode will guide you through the required processes. The remaining sections (after the challenges) are provided as reference materials.
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -16,7 +16,7 @@ As you can imagine, the [Scrum Team](../learners/reference.md#scrum-team) will b
 :::::::::::::::::::::::::::::::::::::
 
 
-## Selecting and Tracking Your Tasks
+## 5.2. Selecting and Tracking Your Tasks
 
 Before making changes to any project files, you must claim your work on the project board so nobody else accidentally works on the same thing.
 
@@ -41,7 +41,7 @@ If you get stuck because you are waiting on some other task/Issue to complete, u
 ::::::::::::::::::::::::::::::::::::
 
 
-## Keeping Your Team Updated
+## 5.3. Keeping Your Team Updated
 Every [GitHub Issues](../learners/reference.md#issue-github) has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -83,7 +83,7 @@ It's not common for requirements to need updating mid-sprint as sprint duration 
 
 :::::::::::::::::::::::::::::::::::::
 
-## Peer Reviews & Completing a Task
+## 5.4. Peer Reviews & Completing a Task
 
 Since your Team's [_Definition of Done_](../episodes/requirements.md#definition-of-done) requires a peer review before any task can be marked as complete, you cannot simply move your own GitHub Issue directly into "Done." 
 
