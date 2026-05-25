@@ -93,7 +93,23 @@ so that <business value>
 - As a researcher, I want to calibrate our model by uploading existing data sets as text files. 
 - As a manager, I want to be able to view my colleagues progress graphically, so I can better report our success and failures.
 
-Where possible, requirements must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [repo template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) provided to you by your course facilitator. As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear what the [Definition of Done](../learners/reference.md#definition-of-done) looks like.
+Where possible, requirements must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [repo template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) provided to you by your course facilitator. As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear.
+
+## Definition of Done
+
+Since you have already completed the ‘**Team Definition of Done**’ exercise in the [Agile Fundamentals course](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#330definition-of-done-dod) and are aware of what the team’s "_Definition of Done_" is, we won’t repeat that excercise here. 
+
+**NOTE:** For the purposes of this course, your **Definition of Done** is that **each task must be peer reviewed before its status is changed to Done on the GitHub project board.**
+
+
+::::::::::::::::::::::::: instructor
+### IMPORTANT: Definition of Done 
+
+Clearly communicate to participants what the Definition of Done is for this course, and keep reminding them throughout. Since the course is short, we will not repeat what they learned in the Agile Fundamentals course, and instead will provide a pre-defined Definition of Done.
+
+**NOTE:** For the purposes of this course, your **Definition of Done** is that **each task must be peer reviewed before its status is changed to Done on the GitHub project board.**
+
+:::::::::::::::::::::::::
  
  
 ## Epics
