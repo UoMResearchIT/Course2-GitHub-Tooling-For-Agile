@@ -82,38 +82,26 @@ It's not common for project goals to change in the middle of a sprint since spri
 
 ## Peer Reviews & Completing a Task
 
-In a professional Scrum team, a developer should never move their own work directly to "Done." To make sure everything looks good, a teammate must review your work first. 
+Since your Team's _Definition of Done_ requires a peer review before any task can be marked as complete, you cannot simply move your own cards directly into "Done." 
 
-Follow this quick feedback loop for every single task card:
+This review checkpoint ensures that your work meets the team's quality standards, catches simple mistakes early, and keeps everyone aligned before you show your progress to stakeholders.
 
-<Sequence>
-  <Step subtitle="Your Action" title="Ask for a Review">
-    When you finish editing your files for the current sprint, drag your task card into the **Awaiting Review** column and assign a teammate to check it.
-  </Step>
-  <Step subtitle="Teammate's Action" title="Check the File">
-    Your reviewer opens the file on GitHub and clicks the **Preview** tab to read it nicely formatted on the screen.
-  </Step>
-  <Step subtitle="Teammate's Action" title="Give Feedback">
-    If something is missing, your reviewer leaves a helpful note in your card's comments and drags it back to **In Progress**. If it looks great, they type **"Approved!"**
-  </Step>
-  <Step subtitle="Team Action" title="Move to Done">
-    Once a teammate approves your work, the card can finally be moved into the **Done** column. It is now officially ready for the Sprint Review demo!
-  </Step>
-</Sequence>
+Follow this quick feedback loop for every single task card to officially meet your _Definition of Done_:
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 4: Request a review
-- If you are done updating your file for this sprint, move your task card to **Awaiting Review** and assign a teammate as the reviewer.
+- If you have finished working on an Issue, update its status to **“Awaiting Review”**.
+- Open the card's comment section and tag your teammate by typing the `@` symbol followed by their GitHub username to explicitly ask them to review your work.
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 5: Review a teammate's work
-- Look at the **Awaiting Review** column on your board. If a teammate has assigned you, open their Markdown file, look at it in the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their card.
+- Look at the **Awaiting Review** status on your board. If a teammate has tagged you, open their Markdown file, look at it in the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their card.
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 6: Finish the cycle
-- If your reviewer approved your work, drag your card to **Done**!
+- If your reviewer approved your work, chnage your card's status to **Done**!
 - If they requested changes, move it back to **In Progress**, fix the file using the Pencil Icon, and ask them to look at it one more time.
 ::::::::::::::::::::::::::::::::::::
 
@@ -122,6 +110,5 @@ Follow this quick feedback loop for every single task card:
 - The GitHub Project board is our visual control center. If a task isn't updated on the board, the team won't know it happened!
 - "Committing" is just the GitHub word for "Saving." Every save creates a clear history of your progress.
 - Peer reviews keep quality high and help us catch simple mistakes early before we show our work to stakeholders.
-- By using this exact same workflow loop in Sprint 1, 2, and 3, the process becomes easy and natural while our project files grow.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
