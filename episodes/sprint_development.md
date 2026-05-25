@@ -8,9 +8,7 @@ exercises: 10
 
 
 ## Introduction
-During Sprint Development time, you and your team will work on the specific tasks you selected during your planning session to fulfill your Sprint Goal. 
-
-This page is your team's everyday step-by-step guide. Whether your team is just creating blank files in Sprint 1, or adding deep details and polishing the text in Sprints 2 and 3, you will follow these exact same steps every single time.
+During the Sprint Development time, you will be doing the work required to complete the [Sprint Backlog](../learners/reference.md#sprint-backlog) Issues that you selected for the current Sprint, to fulfil the [Sprint Goal](../learners/reference.md#sprint-goal). Most of this current episode will guide you through the required processes. The remaining sections (after the challenges) are provided as reference materials.
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## Scrum Masters
@@ -21,13 +19,13 @@ As you can imagine, the team will be really busy during development time! Your m
 
 Before making changes to any project files, you must claim your work on the project board so nobody else accidentally works on the same thing.
 
-As soon as you pick an **Issue** (a task) to work on, you must assign your name to it on your team's **GitHub Project board** and mark its status as **"In Progress"**. 
+As soon as you pick an Issue (a task) to work on, you must assign your name to it on your team's [GitHub Project](../learners/reference.md#github-project) and mark its status as **"In Progress"**. 
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many tasks can I put into "In Progress"?
-In Agile/Kanban, limiting the number of tasks you are working on at the exact same time is called a **WIP (Work in Progress) Limit**. To keep your workload manageable, try to have a maximum of **one active GitHub Issues** in your "In Progress" column at once. 
+In Agile/Kanban, limiting the number of tasks you are working on at the exact same time is called a **WIP (Work in Progress) Limit**. To keep your workload manageable, try to have a maximum of **one active GitHub Issue** in your "In Progress" column at once. 
 
-If you get stuck because you are waiting on some other task/Issue to complete, update the GitHub Issue's status to **"Blocked"** so you can pick up a different task. Always leave a quick comment on the GitHub Issue explaining *why* it is blocked. For example, If Issue #12 depends on Issue #5, then in Issue #12 you add a comment:
+If you get stuck because you are waiting on some other task/Issue to complete, update the GitHub Issue's status to **"Blocked"** so you can pick up a different task. Always leave a quick comment on the [GitHub Issues](../learners/reference.md#issue-github) explaining *why* it is blocked. For example, If Issue #12 depends on Issue #5, then in Issue #12 you add a comment:
 **“Blocked by #5”**
 
 ::::::::::::::::::::::::::::::::::::: 
@@ -36,14 +34,14 @@ If you get stuck because you are waiting on some other task/Issue to complete, u
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Select a task to work on
 - Each participant working in the Developer role, select a Task/GitHub issue from the Sprint Backlog, assign it to yourself and mark its status as “In Progress”.
-- As you update the status, check the “Current Sprint” view in your team’s GitHub Project. What happens to the location of the Issue on the Kanban board, as its status is updated? You can also update an Issue’s status by dragging it between columns on the Kanban board.
-- Only one person should be assigned to a GitHub Issue so ownership is completely clear. If a GitHub Issue feels too big for one person, break it down into smaller, individual GitHub Issues.
+- As you update the status, check the “Current Sprint” view in your team’s [GitHub Project](../learners/reference.md#github-project). What happens to the location of the Issue on the Kanban board, as its status is updated? You can also update an Issue’s status by dragging it between columns on the Kanban board.
+- Only one person should be assigned to a GitHub Issue so ownership is completely clear. If a GitHub Issue feels too big for one person, break it down into smaller, individual [GitHub Issues](../learners/reference.md#issue-github).
 
 ::::::::::::::::::::::::::::::::::::
 
 
 ## Keeping Your Team Updated
-Every GitHub Issue has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
+Every [GitHub Issues](../learners/reference.md#issue-github) has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -61,7 +59,7 @@ This workshop is not about producing a flawless, perfect final product. This is 
 ## Challenge 2: Work on your active task
 * Go to your repository on GitHub and open the file you need to work on for this sprint. 
 * Use the template text to create it if it's new (see how to create .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template)), or click the **Pencil Icon** to add content if it already exists (see how to edit .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).
-* Save your work by clicking the green **Commit changes...** button. This acts as a permanent "Save Point" so the team can see your progress.
+* Save your work by clicking the green **Commit changes** button. This acts as a permanent "Save Point" so the team can see your progress.
 
 ::::::::::::::::::::::::::::::::::::
 
