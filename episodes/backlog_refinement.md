@@ -20,7 +20,7 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-## Introduction
+## 7.1. Introduction
 To recap from [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in [Backlog Refinement Chapter](..external/Agile-Fundamentals-Training/episodes/backlog_refinement.md) you learnt. 
 
 The main goals of backlog refinement are to help you:
@@ -44,9 +44,15 @@ what Epics are and how to incorporate them in your project, see the [Requirement
 
 :::::::::::::::::::::::::::::::::::::
 
-## Handling Mid-Sprint Requirement Changes 
+:::::::::::::::::::::::::::::::::::::::: instructor
 
-As mentioned in the [Handling Mid-Sprint Requirement Changes](../learners/handbook.md#handling-mid-sprint-requirement-changes) section of the handbook, changes to the [Sprint Backlog](../learners/reference.md#sprint-backlog), if it modifies the [Sprint Goal](../learners/reference.md#sprint-goal), are not permitted during a Sprint. However, in a research environment, where it is common for urgent and unforeseen tasks to arise at short notice, [Product Owners](../learners/reference.md#product-owner) may raise urgent new Issues. The [Development Team](../learners/reference.md#development-team), as owners of the [Sprint Backlog](../learners/reference.md#sprint-backlog), may choose to add new [Issues](../learners/reference.md#issue-github) to the sprint if they cannot wait for the next sprint. However, the [Development Team](../learners/reference.md#development-team) must ensure these [Issues](../learners/reference.md#issue-github) have an effort estimate and the total volume of work within the sprint remains constant. This essentially means that for every X story points added, X is removed by removing an [Issue](../learners/reference.md#issue-github) from the sprint backlog. 
+Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Changes’, and the related content during Sprint 2. You have allocated an additional 10 minutes for this in Sprint 2, as shown in the agenda.
+
+::::::::::::::::::::::::::::::::::::::::
+
+## 7.2. Handling Mid-Sprint Requirement Changes 
+
+Changes to the [Sprint Backlog](../learners/reference.md#sprint-backlog), if it modifies the [Sprint Goal](../learners/reference.md#sprint-goal), are not permitted during a Sprint. However, in a research environment, where it is common for urgent and unforeseen tasks to arise at short notice, [Product Owners](../learners/reference.md#product-owner) may raise urgent new Issues. The [Development Team](../learners/reference.md#development-team), as owners of the [Sprint Backlog](../learners/reference.md#sprint-backlog), may choose to add new [Issues](../learners/reference.md#issue-github) to the sprint if they cannot wait for the next sprint. However, the [Development Team](../learners/reference.md#development-team) must ensure these [Issues](../learners/reference.md#issue-github) have an effort estimate and the total volume of work within the sprint remains constant. This essentially means that for every X story points added, X is removed by removing an [Issue](../learners/reference.md#issue-github) from the sprint backlog. 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 2: Have any mid-sprint changes to requirements been announced?
