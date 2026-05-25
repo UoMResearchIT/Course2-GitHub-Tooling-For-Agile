@@ -65,7 +65,7 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
    * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs. You can do this on a whiteboard or sheet of paper.
    * Present the MuSCoW priorities to the Facilitator representing stakeholders acting as P.O.
-   * Use the [Request Document](../learners/rse_request_doc.md#rse-request-document-for-micro-project) as a guide.
+   * Use the [Request Document](../learners/rse_request_doc.md#request-document-for-micro-project) as a guide. 
 
 2. **Further Instructions:**
 
@@ -128,7 +128,7 @@ An [Issue](../learners/reference.md#issue-github) in GitHub Projects is a generi
 
 To add a new Issue, go to your [GitHub Project](../learners/reference.md#github-project), find the [Product Backlog](../learners/reference.md#product-backlog-backlog) view and then click on the '+' symbol next to "Add Item" text and click on "Create a New Issue". If adding an Issue directly in the project view like this you will see that it is created as a "draft" or note to begin with. You must convert these drafts into Issues as soon as possible. In the side panel displayed when the Issue is clicked you can select "Convert to Issue" to assign the Issue to a repository and enabled all the options. 
 
-### Examples of User Stories for the Micro Project
+### Examples of User Stories for the [Micro Project](../learners/rse_request_doc.md)
 Below is an example of some [User Stories](../learners/reference.md#user-story) that have been generated from the request document. These are written in the User Story style and map directly onto one of the stakeholder needs in the request document. They may all be considered to be part of an [Epic](../learners/reference.md#epic) called "Project Setup & Content Standards".
 
 | Req. # (from request doc) | Task Detail         |
