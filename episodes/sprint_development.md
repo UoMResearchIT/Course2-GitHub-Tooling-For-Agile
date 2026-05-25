@@ -93,7 +93,7 @@ If you are a beginner to GitHub and are not familiar with Git, that is okay. You
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 3: Keep your Issue updated using the comments.
 - As you are working on your Task, use the comments field within the [Issue](../learners/reference.md#issue-github) to update on progress, record any assumptions and/or make any other notes relevant to the Task.
-- Scrum Masters -- keeping scanning over the [Kanban](../learners/reference.md#kanban) board and monitor progress updates when reported by developers so you have a holistic view of how the project is progressing and what is blocking progress. If your development team are following the process, you shouldn't have to hassle them for updates!
+- **Scrum Masters** -- keeping scanning over the [Kanban](../learners/reference.md#kanban) board and monitor progress updates when reported by developers so you have a holistic view of how the project is progressing and what is blocking progress. If your development team are following the process, you shouldn't have to hassle them for updates!
 
 (We know you don't have long, but have a go at adding at least one comment!)
 ::::::::::::::::::::::::::::::::::::
