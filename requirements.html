@@ -92,7 +92,7 @@
           <button class="nav-link dropdown-toggle" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
             More <i data-feather="chevron-down"></i>
           </button>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"><li><a class="dropdown-item" href="handbook.html">Agile Methods for RSEs Handbook</a></li><li><a class="dropdown-item" href="reference.html">Learner Reference</a></li><li><a class="dropdown-item" href="rse_request_doc.html">RSE Request Document for Micro-Project</a></li>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"><li><a class="dropdown-item" href="reference.html">Learner Reference</a></li><li><a class="dropdown-item" href="rse_request_doc.html">Request Document for Micro-Project</a></li>
           </ul></li>
       </ul></div>
     <!--
@@ -217,13 +217,14 @@
 
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
-        <ul><li><a href="#introduction">Introduction</a></li>
-<li><a href="#requirements-prioritisation-using-moscow">Requirements Prioritisation using MoSCoW</a></li>
-<li><a href="#breaking-requirements-down-into-user-stories-and-tasks">Breaking Requirements Down into User Stories and Tasks</a></li>
-<li><a href="#definition-of-done">Definition of Done</a></li>
-<li><a href="#epics">Epics</a></li>
-<li><a href="#adding-stories-tasks-and-epics-to-our-github-project">Adding Stories, Tasks and Epics to our GitHub Project</a></li>
-<li><a href="#further-prioritisation-and-categorisation-of-issues">Further Prioritisation and Categorisation of Issues</a></li>
+        <ul><li><a href="#introduction">3.1. Introduction</a></li>
+<li><a href="#requirements-prioritisation-using-moscow">3.2. Requirements Prioritisation using MoSCoW</a></li>
+<li><a href="#epics">3.3. Epics</a></li>
+<li><a href="#breaking-requirements-down-into-user-stories-and-tasks">3.4. Breaking Requirements Down into User Stories and Tasks</a></li>
+<li><a href="#definition-of-done">3.5. Definition of Done</a></li>
+<li><a href="#adding-stories-tasks-and-epics-to-our-github-project">3.6. Adding Stories, Tasks and Epics to our GitHub Project</a></li>
+<li><a href="#further-prioritisation-and-categorisation-of-issues-on-github-project">3.7. Further Prioritisation and Categorisation of Issues on GitHub
+Project</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
 
@@ -288,7 +289,7 @@
                       <li>
                         <a href="profiles.html">Learner Profiles</a>
                       </li>
-                      <li><a href="handbook.html">Agile Methods for RSEs Handbook</a></li><li><a href="reference.html">Learner Reference</a></li><li><a href="rse_request_doc.html">RSE Request Document for Micro-Project</a></li>
+                      <li><a href="reference.html">Learner Reference</a></li><li><a href="rse_request_doc.html">Request Document for Micro-Project</a></li>
                     </ul></div>
                 </div>
               </div>
@@ -365,7 +366,7 @@ represent larger bodies of work.</li>
 </div>
 </div>
 </div>
-<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a></h2>
+<section><h2 class="section-heading" id="introduction">3.1. Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a></h2>
 <hr class="half-width"><p>As covered in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
 Fundamentals course</a> in the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html">Product
 Discovery chapter</a>,</p>
@@ -410,7 +411,7 @@ fields for assigning <a href="reference.html#issue-github">Issues</a> to
 <p>As part of <a href="sprint_planning.html">Sprint Planning</a>, the <a href="reference.html#development-team">Development Team</a> will use the
 <a href="reference.html#issue-github">Issues</a> developed by the <a href="reference.html#product-owner">Product Owner</a> to generate more
 granular tasks for them to complete during a Sprint.</p>
-</section><section><h2 class="section-heading" id="requirements-prioritisation-using-moscow">Requirements Prioritisation using MoSCoW<a class="anchor" aria-label="anchor" href="#requirements-prioritisation-using-moscow"></a></h2>
+</section><section><h2 class="section-heading" id="requirements-prioritisation-using-moscow">3.2. Requirements Prioritisation using MoSCoW<a class="anchor" aria-label="anchor" href="#requirements-prioritisation-using-moscow"></a></h2>
 <hr class="half-width"><p>As we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
 Fundamentals course</a>, requirements need to be prioritised by the <a href="reference.html#product-owner">Product Owner</a> (P.O.) to prepare
 the product backlog for the sprint planning meeting. There are many
@@ -451,7 +452,7 @@ interpretation of stakeholder needs. You can do this on a whiteboard or
 sheet of paper.</li>
 <li>Present the MuSCoW priorities to the Facilitator representing
 stakeholders acting as P.O.</li>
-<li>Use the <a href="rse_request_doc.html#rse-request-document-for-micro-project">Request
+<li>Use the <a href="rse_request_doc.html#request-document-for-micro-project">Request
 Document</a> as a guide.</li>
 </ul></li>
 <li>
@@ -463,7 +464,16 @@ are involved.</li>
 </ol></div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="breaking-requirements-down-into-user-stories-and-tasks">Breaking Requirements Down into User Stories and Tasks<a class="anchor" aria-label="anchor" href="#breaking-requirements-down-into-user-stories-and-tasks"></a></h2>
+</section><section><h2 class="section-heading" id="epics">3.3. Epics<a class="anchor" aria-label="anchor" href="#epics"></a></h2>
+<hr class="half-width"><p>As we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
+Fundamentals course</a> under the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html#22113-identify-epics-steps-from-user-activities">Identify
+Epics (Steps) from User Activities section</a>, Epics are large bodies
+of work that take multiple sprints to complete. They could be considered
+“meta-issues” but should not be represented as <a href="reference.html#issue-github">Issues</a> at all as they can span
+multiple sprints. The <a href="https://github.com/orgs/UoMResearchIT/projects/270" class="external-link">GitHub project
+template</a> created by course authors that you will be using during
+this course provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
+</section><section><h2 class="section-heading" id="breaking-requirements-down-into-user-stories-and-tasks">3.4. Breaking Requirements Down into User Stories and Tasks<a class="anchor" aria-label="anchor" href="#breaking-requirements-down-into-user-stories-and-tasks"></a></h2>
 <hr class="half-width"><figure><img src="./fig/epics_stories_tasks.png" alt="Epics, stories and Tasks hierarchy." class="figure mx-auto d-block"><div class="figcaption">Epics, Stories and Tasks</div>
 </figure><p>Figure source: <a href="https://www.atlassian.com/agile/project-management/epics-stories-themes" class="external-link">https://www.atlassian.com/agile/project-management/epics-stories-themes</a></p>
 <p>Next we can begin to consider how these high-level requirements can
@@ -499,7 +509,7 @@ as a user story) must be recorded on <a href="reference.html#product-backlog-bac
 the project. Issues must have clear titles and enough detail in their
 descriptions to make it clear.</p>
 </div>
-</section><section><h2 class="section-heading" id="definition-of-done">Definition of Done<a class="anchor" aria-label="anchor" href="#definition-of-done"></a></h2>
+</section><section><h2 class="section-heading" id="definition-of-done">3.5. Definition of Done<a class="anchor" aria-label="anchor" href="#definition-of-done"></a></h2>
 <hr class="half-width"><p>Since you have already completed the ‘<strong>Team Definition of
 Done</strong>’ exercise in the <a href="external/Agile-Fundamentals-Training/episodes/sprint_planning.html#330definition-of-done-dod">Agile
 Fundamentals course</a> and are aware of what the team’s “<em>Definition
@@ -509,16 +519,7 @@ of Done</em>” is, we won’t repeat that excercise here.</p>
 peer reviewed before its status is changed to Done on the GitHub project
 board.</strong></p>
 
-</section><section><h2 class="section-heading" id="epics">Epics<a class="anchor" aria-label="anchor" href="#epics"></a></h2>
-<hr class="half-width"><p>As we learned in the <a href="https://fluffy-carnival-z2my5yg.pages.github.io/" class="external-link">Agile
-Fundamentals course</a> under the <a href="external/Agile-Fundamentals-Training/episodes/requirements.html#22113-identify-epics-steps-from-user-activities">Identify
-Epics (Steps) from User Activities section</a>, Epics are large bodies
-of work that take multiple sprints to complete. They could be considered
-“meta-issues” but should not be represented as <a href="reference.html#issue-github">Issues</a> at all as they can span
-multiple sprints. The <a href="https://github.com/orgs/UoMResearchIT/projects/270" class="external-link">GitHub project
-template</a> created by course authors that you will be using during
-this course provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
-</section><section><h2 class="section-heading" id="adding-stories-tasks-and-epics-to-our-github-project">Adding Stories, Tasks and Epics to our GitHub Project<a class="anchor" aria-label="anchor" href="#adding-stories-tasks-and-epics-to-our-github-project"></a></h2>
+</section><section><h2 class="section-heading" id="adding-stories-tasks-and-epics-to-our-github-project">3.6. Adding Stories, Tasks and Epics to our GitHub Project<a class="anchor" aria-label="anchor" href="#adding-stories-tasks-and-epics-to-our-github-project"></a></h2>
 <hr class="half-width"><p>The new <a href="reference.html#github-project">GitHub Project</a>
 that you created during the <a href="github_setup.html">Set-Up</a> does
 not yet contain any <a href="reference.html#issue-github">Issues</a>.
@@ -551,7 +552,8 @@ the side panel displayed when the Issue is clicked you can select
 “Convert to Issue” to assign the Issue to a repository and enabled all
 the options.</p>
 <div class="section level3">
-<h3 id="examples-of-user-stories-for-the-micro-project">Examples of User Stories for the Micro Project<a class="anchor" aria-label="anchor" href="#examples-of-user-stories-for-the-micro-project"></a></h3>
+<h3 id="examples-of-user-stories-for-the-micro-project">Examples of User Stories for the <a href="rse_request_doc.html">Micro Project</a>
+<a class="anchor" aria-label="anchor" href="#examples-of-user-stories-for-the-micro-project"></a></h3>
 <p>Below is an example of some <a href="reference.html#user-story">User
 Stories</a> that have been generated from the request document. These
 are written in the User Story style and map directly onto one of the
@@ -659,7 +661,8 @@ a higher level.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="further-prioritisation-and-categorisation-of-issues">Further Prioritisation and Categorisation of Issues<a class="anchor" aria-label="anchor" href="#further-prioritisation-and-categorisation-of-issues"></a></h2>
+</section><section><h2 class="section-heading" id="further-prioritisation-and-categorisation-of-issues-on-github-project">3.7. Further Prioritisation and Categorisation of Issues on GitHub
+Project<a class="anchor" aria-label="anchor" href="#further-prioritisation-and-categorisation-of-issues-on-github-project"></a></h2>
 <hr class="half-width"><p>It is up to the <a href="reference.html#scrum-team">Scrum Team</a>
 how items in the <a href="reference.html#product-backlog-backlog">Product Backlog</a> are
 prioritised and what system is used, and the <a href="reference.html#product-owner">Product Owner</a> has the final say.
@@ -734,7 +737,7 @@ items that will be worked on during this sprint.</p>
 <span class="callout-header">Key Points</span>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>The Request document forms the basis for gathering
+<ul><li>In this course Request document forms the basis for gathering
 requirements.</li>
 <li>We can use the MuSCoW strategy to help Stakeholders to prioritise
 the list of requirements.</li>
