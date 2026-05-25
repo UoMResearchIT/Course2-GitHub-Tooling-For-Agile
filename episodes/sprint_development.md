@@ -12,8 +12,9 @@ During the Sprint Development time, you will be doing the work required to compl
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## Scrum Masters
-As you can imagine, the team will be really busy during development time! Your main job right now is to keep an eye on the project board. Make sure your team members are moving their GitHub Issues correctly, leaving clear update notes, and not taking on too much work at the same time.
+As you can imagine, the [Scrum Team](../learners/reference.md#scrum-team) will be really busy in the limited time for development work. Perhaps you can be in charge of reading the notes and checking that all of the challenges below are attempted. You can also contribute to development work if necessary but your main job is to ensure the Development Team are using the tools correctly and following the Scrum process.
 :::::::::::::::::::::::::::::::::::::
+
 
 ## Selecting and Tracking Your Tasks
 
