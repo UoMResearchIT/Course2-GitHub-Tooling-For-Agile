@@ -6,7 +6,7 @@ exercises: 0
 
 ## 1.1. Outline
 
-You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short micro-project together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
+You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short [micro-project](../learners/rse_request_doc.md) together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
 
 Roles will be guided as follows:
 
