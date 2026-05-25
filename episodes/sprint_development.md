@@ -14,7 +14,7 @@ This page is your team's everyday step-by-step guide. Whether your team is just 
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## Scrum Masters
-As you can imagine, the team will be really busy during development time! Your main job right now is to keep an eye on the project board. Make sure your team members are moving their cards correctly, leaving clear update notes, and not taking on too much work at the same time.
+As you can imagine, the team will be really busy during development time! Your main job right now is to keep an eye on the project board. Make sure your team members are moving their GitHub Issues correctly, leaving clear update notes, and not taking on too much work at the same time.
 :::::::::::::::::::::::::::::::::::::
 
 ## Selecting and Tracking Your Tasks
@@ -25,23 +25,25 @@ As soon as you pick an **Issue** (a task) to work on, you must assign your name 
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many tasks can I put into "In Progress"?
-In Agile and Scrum, limiting the number of tasks you are working on at the exact same time is called a **WIP (Work in Progress) Limit**. To keep your workload manageable, try to have a maximum of **two active cards** in your "In Progress" column at once. 
+In Agile/Kanban, limiting the number of tasks you are working on at the exact same time is called a **WIP (Work in Progress) Limit**. To keep your workload manageable, try to have a maximum of **one active GitHub Issues** in your "In Progress" column at once. 
 
-If you get stuck because you are waiting on a teammate, update the card's status to **"Blocked"** so you can pick up a different task. Always leave a quick comment on the card explaining *why* it is blocked, and tag your teammate by typing the `@` symbol followed by their username.
+If you get stuck because you are waiting on some other task/Issue to complete, update the GitHub Issue's status to **"Blocked"** so you can pick up a different task. Always leave a quick comment on the GitHub Issue explaining *why* it is blocked. For example, If Issue #12 depends on Issue #5, then in Issue #12 you add a comment:
+**“Blocked by #5”**
+
 ::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Pick your first task
-- Look at your team's GitHub Kanban board.
-- Select a task card that hasn't been claimed yet, assign it to yourself, and drag it over to **In Progress**.
-- Only one person should be assigned to a card so ownership is completely clear. If a task feels too big for one person, break it down into smaller, individual cards.
+## Challenge 1: Select a task to work on
+- Each participant working in the Developer role, select a Task/GitHub issue from the Sprint Backlog, assign it to yourself and mark its status as “In Progress”.
+- As you update the status, check the “Current Sprint” view in your team’s GitHub Project. What happens to the location of the Issue on the Kanban board, as its status is updated? You can also update an Issue’s status by dragging it between columns on the Kanban board.
+- Only one person should be assigned to a GitHub Issue so ownership is completely clear. If a GitHub Issue feels too big for one person, break it down into smaller, individual GitHub Issues.
 
 ::::::::::::::::::::::::::::::::::::
 
 
 ## Keeping Your Team Updated
-Every task card has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
+Every GitHub Issue has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -82,27 +84,26 @@ It's not common for project goals to change in the middle of a sprint since spri
 
 ## Peer Reviews & Completing a Task
 
-Since your Team's _Definition of Done_ requires a peer review before any task can be marked as complete, you cannot simply move your own cards directly into "Done." 
+Since your Team's [_Definition of Done_](../episodes/requirements.md#definition-of-done) requires a peer review before any task can be marked as complete, you cannot simply move your own GitHub Issue directly into "Done." 
 
 This review checkpoint ensures that your work meets the team's quality standards, catches simple mistakes early, and keeps everyone aligned before you show your progress to stakeholders.
 
-Follow this quick feedback loop for every single task card to officially meet your _Definition of Done_:
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 4: Request a review
-- If you have finished working on an Issue, update its status to **“Awaiting Review”**.
-- Open the card's comment section and tag your teammate by typing the `@` symbol followed by their GitHub username to explicitly ask them to review your work.
+- If you have finished working on an Issue, update its status to **“Awaiting Review”** on the GitHub project.
+- Open the GitHub Issue's comment section and tag your teammate by typing the `@` symbol followed by their GitHub username to explicitly ask them to review your work.
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 5: Review a teammate's work
-- Look at the **Awaiting Review** status on your board. If a teammate has tagged you, open their Markdown file, look at it in the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their card.
+- Look at the GitHub Issue with **Awaiting Review** status on your board. If a teammate has tagged you, open their Markdown file, look at it in the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their GitHub Issue.
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 6: Finish the cycle
-- If your reviewer approved your work, chnage your card's status to **Done**!
-- If they requested changes, move it back to **In Progress**, fix the file using the Pencil Icon, and ask them to look at it one more time.
+- If your reviewer approved your work, chnage your GitHub Issue's status to **Done** on the GitHub project.
+- If they requested changes, move it back to **In Progress**, fix the file using the "File Edit/Pencil Icon", and ask them to look at it one more time.
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints
