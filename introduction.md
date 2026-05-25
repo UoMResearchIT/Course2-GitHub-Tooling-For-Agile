@@ -4,9 +4,9 @@ teaching: 5
 exercises: 0
 ---
 
-## Outline
+## 1.1. Outline
 
-You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short micro-project together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
+You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short [micro-project](../learners/rse_request_doc.md) together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
 
 Roles will be guided as follows:
 
@@ -21,7 +21,7 @@ In this course we include participants acting as a [Facilitator](../profiles/pro
 
 
 
-## Agenda
+##  1.2. Agenda
 
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
@@ -48,14 +48,14 @@ In this course we include participants acting as a [Facilitator](../profiles/pro
 | 16:00-16:20   | Sprint 4: [Planning](../episodes/sprint_planning.md) |
 | 16:05-16:30   | Day Recap & Close |
 
-## Scrum Development Cycle Overview
+## 1.3. Scrum Development Cycle Overview
 
 As we explained in the _Agile Fundamentals_ Course, [Scrum](../learners/reference.md#scrum) encourages the mindset where change is the norm and enables teams to embrace and respond to change effectively in their work.
 The Scrum methodology fulfils this philosophy by using Sprint Cycles. Each [Iteration](../learners/reference.md#iteration) (sprint) lasts 2-4 weeks, and gives the [Stakeholders](../learners/reference.md#stakeholder) and [Product Owner](../learners/reference.md#product-owner) a chance to update priorities for the following sprint.
 
 ![Scrum Development Cycle](./fig/scrum_development.png){alt='Scrum Development, from slides'}
 
-## Scrum Roles
+## 1.4. Scrum Roles
 
 The following slide from Agile Fundamentals – Introductions Part 1 highlights the key [Scrum Roles](../learners/reference.md#scrum-roles), but in practice we often adapt Scrum roles to reflect how research projects actually operate.
 

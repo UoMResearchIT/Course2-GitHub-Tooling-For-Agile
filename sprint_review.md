@@ -21,7 +21,7 @@ exercises: 10
 
 
 
-## Introduction
+## 6.1. Introduction
 In this episode, you will prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review). This is a recap from the [Agile Fundamentals Course](https://fluffy-carnival-z2my5yg.pages.github.io/), where you learned that a typical sprint review includes:
 
 1. Demonstration of completed work
@@ -31,7 +31,7 @@ In this episode, you will prepare for and conduct a [Sprint Review Meeting](../l
 5. Identification of improvements
 
 
-## Sprint Review Meeting
+## 6.2. Sprint Review Meeting
 At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) will attend a [Sprint Review Meeting](../learners/reference.md#sprint-review-meeting) with the [Product Owner](../learners/reference.md#product-owner) (P.O.). The P.O. may wish to also bring [Stakeholders](../learners/reference.md#stakeholder) with them (e.g. members of their research team). This meeting is an opportunity for the [Development Team](../learners/reference.md#development-team) to demonstrate work, discuss developer output and deliverables and gather feedback from the Product Owner and Stakeholders. If a demonstration is presented, a release of the product should be prepared. Alternatively, the development branch can be demonstrated instead, and a tag must be added to the commit used to conduct the demonstration so there is traceability. It is essential to track what versions of the product have been shown to the Product Owners. For this training course, you may wish to demo your product to a course [Facilitator](../profiles/profiles.html#facilitator)!
 
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
@@ -44,7 +44,7 @@ At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-mas
 In the Agile Fundamentals course under [Release Plan section](../external/Agile-Fundamentals-Training/episodes/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, you will learn how GitHub can be used to organise, track, and present completed work through GitHub Releases.
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-### Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub
+### 6.2.1. Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub
 
 #### Creating a Labelled Release
 If your team has completed enough work to demonstrate progress to Stakeholders during the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can prepare a product release using [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases). A release acts as a snapshot of the work completed during the sprint and helps teams keep track of important project milestones.
@@ -107,13 +107,14 @@ You must practice creating a release using the GitHub Releases feature at least 
 ::::::::::::::::::::::::::::::::::::::
 
 
-:::::::::::::::::::::::::::::::::::: instrutor
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
 ### Important: GitHub Release
 Make sure participants must practice creating a release using the GitHub Releases feature at least once during the course, even if in Challenge 1 they feel their work is not sufficient to create a release. In such cases, they should still create a release to demonstrate and practise the process using whatever completed work they have available.
 
-::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: 
 
-### Demonstration of Completed Work & Feedback Collection
+### 6.2.2. Demonstration of Completed Work & Feedback Collection
 
 The key question at this meeting is whether the latest Product [Increment](../learners/reference.md#increment) meets the current requirements. It also gives the P.O. a chance to capture feedback so it can be used to improve the [Product Backlog](../learners/reference.md#product-backlog-backlog) and keep requirements up-to-date. (We will do more work on [Backlog Refinement](../learners/reference.md#backlog-refinement) in the next episode.)
 
