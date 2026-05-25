@@ -5,20 +5,6 @@ exercises: 10
 ---
 
 
-:::::::::::::::::::::::::::::::::::::: questions 
-
-- What steps do we follow while doing our project work in a sprint?
-- How do we update our tasks so the rest of the team can see our progress?
-- How do we review each other's work easily without using complicated coding commands?
-
-::::::::::::::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: objectives
-
-- Learn how to manage your project work and updates completely inside the GitHub website.
-- Understand how your project files grow step-by-step across multiple sprints using the exact same simple workflow.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## Introduction
