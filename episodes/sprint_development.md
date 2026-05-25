@@ -80,10 +80,13 @@ If you are a beginner to GitHub and are not familiar with Git, that is okay. You
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Create a new branch from your teams Code Repo.
-- If you are working on a development Task, create a new feature branch from the "development" branch via GitHub by choosing "Create a Branch" from the side bar on the Issue page (or create it locally following the naming convention).
-- Pull the new remote branch to your local repo (if you created it via GitHub on the remote first).
-- Begin the development work and don't forget to commit regularly to your new feature branch.
+## Challenge 2: Create a new branch from your teams Repo.
+* If you are working on a task, create a new feature branch from within the issue you have been assigned. In GitHub, use the **“Create a branch”** option on the issue page (see fig above) to create the branch from the **development** branch.
+- **For people familiar with Git and GtiHub:** Pull the new remote branch to your local repo (if you created it via GitHub on the remote first). Begin the development work and don't forget to commit regularly to your new feature branch
+* **For Beginners:** You switch branches directly on GitHub and then upload your Markdown files to your branch. You can also edit them directly on GitHub without needing to work locally after you upload them for the first time. Begin the development work and don’t forget to commit regularly to your feature branch by making changes directly on GitHub (for example, by editing the file directly on GitHub—see image below for how to edit files directly on GitHub).
+
+![How to edit file directly on the GitHub once uploaded (Select File)](./fig/select_file_want_to_edit.png){alt='Switching to your personally created branch (Select File)'}
+![How to edit file directly on the GitHub once uploaded (Edit File)](./fig/edit_file_on_github.png){alt='Switching to your personally created branch (Edit File)'}
 
 ::::::::::::::::::::::::::::::::::::
 
