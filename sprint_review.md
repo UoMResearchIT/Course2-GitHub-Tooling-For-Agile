@@ -96,13 +96,13 @@ Please monitor timing closely, as there are multiple other topics to cover. Keep
   - Identify which ones meet the [“Definition of Done”](../learners/reference.md#definition-of-done) and are ready for review.
   - If a task is blocked by another task, add a comment in the Issue comment section such as: `Blocked by #IssueNumber`.
 - Create release on GitHub
-  - Plan in you team if there is enough work that you can create a release if not enough work is ready for a release, prepare any other work that is demonstrable to Stakeholders. For example, planning decisions, documentation structure, diagrams, formatting improvements and/or decisions taken during the sprint.
+  - Decide in your team if there is enough work that you can create a release. If not enough work is ready for a release, prepare any other work that is demonstrable to Stakeholders. For example, planning decisions, documentation structure, diagrams, formatting improvements and/or decisions taken during the sprint.
   - **Scrum Master** Share your screen with all participants and create a GitHub Release following the instructions above. You can also refer to the GitHub documentation [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) for a step-by-step guide with screenshots on how to create a release in GitHub.
   - Add release notes summarising the work completed during the sprint.
 - Plan the Demo Sequence
   - Decide the order in which stories will be presented.
   - Assign team members to demonstrate each story.
-- **Scrum Master:** Make sure all development team memebrs are enegaed during this process.
+- **Scrum Master:** Make sure all development team memebers are engaged during this process.
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -132,6 +132,7 @@ The key question at this meeting is whether the latest Product [Increment](../le
 - Demonstrate the Product [Increment](../learners/reference.md#increment) to the P.O. and Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
 - Add any suggested improvements, missing work or issues identified during the review to the [Product Backlog](../learners/reference.md#product-backlog-backlog).
 - In early sprints, a demonstration might focus more on planning decisions, document structure or organisation of work rather than a fully completed product.
+- Celebrate the Development Team’s achievement by recognising and appreciating team members.
 
 ::::::::::::::::::::::::::::::::::::
 
