@@ -16,7 +16,7 @@ If any screenshots are difficult to read in dark mode, you can switch the course
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-## 2.1 Screen Sharing Setup for Scrum Master Activities (Facilitator Guidance)
+## 2.1. Screen Sharing Setup for Scrum Master Activities (Facilitator Guidance)
 
 In some exercises, the Scrum Master is also required to share their screen. To manage this efficiently for in-person teams, we recommend that the facilitator sets up a Microsoft Teams call with their group so all participants can join.
 
