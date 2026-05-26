@@ -1,6 +1,6 @@
 ---
 title: "Sprint Review"
-teaching: 5
+teaching: 2
 exercises: 10
 ---
 
@@ -81,9 +81,16 @@ Only work that has met the [“Definition of Done”](../learners/reference.md#d
 
 :::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: instructor
+
+Allow teams to create a Release once only during the workshop, either in Sprint 2 or Sprint 3, when they have sufficient completed work. The goal is to ensure they experience the Release feature at least once.
+
+Please monitor timing closely, as there are multiple other topics to cover. Keep this activity timeboxed and move teams on when appropriate.
+
+:::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Prepare for the Sprint Review
+## Challenge 1: Prepare for the Sprint Review (5 minutes)
 - Review the Sprint Backlog and choose stories to showcase in the meeting
   - Look at all stories or features completed during the sprint.
   - Identify which ones meet the [“Definition of Done”](../learners/reference.md#definition-of-done) and are ready for review.
@@ -120,7 +127,7 @@ The key question at this meeting is whether the latest Product [Increment](../le
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Conduct a "Sprint Review" Meeting
+## Challenge 2: Conduct a "Sprint Review" Meeting (5 minutes)
 
 - Demonstrate the Product [Increment](../learners/reference.md#increment) to the P.O. and Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
 - Add any suggested improvements, missing work or issues identified during the review to the [Product Backlog](../learners/reference.md#product-backlog-backlog).

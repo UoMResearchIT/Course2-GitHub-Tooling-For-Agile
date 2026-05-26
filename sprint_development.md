@@ -33,7 +33,7 @@ If you get stuck because you are waiting on some other task/Issue to complete, u
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Select a task to work on
+## Challenge 1: Select a task to work on 
 - Each participant working in the Developer role, select a Task/GitHub issue from the Sprint Backlog, assign it to yourself and mark its status as “In Progress”.
 - As you update the status, check the “Current Sprint” view in your team’s [GitHub Project](../learners/reference.md#github-project). What happens to the location of the Issue on the Kanban board, as its status is updated? You can also update an Issue’s status by dragging it between columns on the Kanban board.
 - Only one person should be assigned to a GitHub Issue so ownership is completely clear. If a GitHub Issue feels too big for one person, break it down into smaller, individual [GitHub Issues](../learners/reference.md#issue-github).
@@ -55,23 +55,25 @@ This workshop is not about producing a flawless, perfect final product. This is 
 
 ::::::::::::::::::::::::::::::::::::: 
 
-::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Work on your active task
-* Go to your repository on GitHub and open the file you need to work on for this sprint. 
-* Use the template text to create it if it's new (see how to create .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template)), or click the **Pencil Icon** to add content if it already exists (see how to edit .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).
-* Save your work by clicking the green **Commit changes** button. This acts as a permanent "Save Point" so the team can see your progress.
+::::::::::::::::::::::::::::::::::::: challenge
+## Challenge 2: Work on your active task and keep it updated
 
-::::::::::::::::::::::::::::::::::::
+- Go to your repository on GitHub and open the file you need to work on for this sprint.  
+- If the file does not yet exist, use the template text to create it (see [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template): creating .md files directly in GitHub). If you have already created it, use the **Pencil (Edit) icon** to update/edit it (see how to edit .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).  
+- Save your work using the green **Commit changes** button. This acts as a permanent “save point” so the team can track progress.
 
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Keep your Issue updated using the comments.
-- As you are working on your Task, use the comments field within the Issue to update on progress, record any assumptions and/or make any other notes relevant to the Task.
-- **Scrum Masters** – keeping scanning over the Kanban board and monitor progress updates when reported by developers so you have a holistic view of how the project is progressing and what is blocking progress. If your development team are following the process, you shouldn’t have to hassle them for updates!
-  
-(We know you don’t have long, but have a go at adding at least one comment!)
+- While working on your task, use the **Issue comments** to:
+  - Share progress updates  
+  - Record assumptions  
+  - Add any relevant notes or blockers  
 
-::::::::::::::::::::::::::::::::::::
+- **Scrum Masters:** Continuously monitor the Kanban board to understand progress and identify blockers. If the team is updating regularly, you should not need to chase updates.
+
+(At minimum, each participant should add at least one comment during the task.)
+
+:::::::::::::::::::::::::::::::::::::
+
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -91,21 +93,20 @@ This review checkpoint ensures that your work meets the team's quality standards
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 4: Request a review
+## Challenge 3: Request a review 
 - If you have finished working on an Issue, update its status to **“Awaiting Review”** on the GitHub project.
 - Open the GitHub Issue's comment section and tag your teammate by typing the `@` symbol followed by their GitHub username to explicitly ask them to review your work.
 ::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 5: Review a teammate's work
-- Look at the GitHub Issue with **Awaiting Review** status on your board. If a teammate has tagged you, open their Markdown file, look at it in the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their GitHub Issue.
-::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::: challenge
+## Challenge 4: Review, feedback, and complete the cycle 
 
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 6: Finish the cycle
-- If your reviewer approved your work, chnage your GitHub Issue's status to **Done** on the GitHub project.
-- If they requested changes, move it back to **In Progress**, fix the file using the "File Edit/Pencil Icon", and ask them to look at it one more time.
-::::::::::::::::::::::::::::::::::::
+- Look at the GitHub Issue with **"Awaiting Review"** status on your board. If a teammate has tagged you in the Issue comment section, open their Markdown file, switch to the **Preview** tab, and leave an encouraging comment or an **"Approved!"** message on their GitHub Issue.
+
+- If your work has been approved, update the GitHub Issue status to **Done** in the GitHub Project.
+
+- If changes are requested, move the Issue back to **In Progress**, update the Markdown file using the **edit (pencil) icon**, and ask your reviewer to check it again once updated.
+:::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
