@@ -1,7 +1,7 @@
 ---
 title: "Setting Up Your GitHub Repo and Project"
-teaching: 10
-exercises: 0
+teaching: 5
+exercises: 40
 ---
 
 ## 2.1. Outline
@@ -18,9 +18,9 @@ If any screenshots are difficult to read in dark mode, you can switch the course
 
 ## 2.2. Template Repo
 
-There is a repository template that has been specifically created for this course, based on the RSE Department at the University of Manchester’s official repository template. It has been prepared by the course authors and includes some pre-populated epics and user stories that you will use throughout the course.
+There is a repository template that has been specifically created for this course. It has been prepared by the course authors and includes some pre-populated epics and user stories that you will use throughout the course.
 
-_This template will be shared with each group during the course by their facilitator._
+**_This template will be shared with each group during the course by their facilitator._**
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
@@ -46,7 +46,7 @@ In the challenge below, you will use the repository and project templates to get
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 1
+## Challenge 1 (15 minutes)
 
 __Scrum Masters__:
 
@@ -82,7 +82,7 @@ local repositories set up.
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 2
+## Challenge 2 (20 minutes)
 
 __Scrum Masters__:
 
