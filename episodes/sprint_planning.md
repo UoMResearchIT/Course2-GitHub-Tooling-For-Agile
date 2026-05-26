@@ -1,7 +1,7 @@
 ---
 title: "Sprint Planning"
-teaching: 20
-exercises: 0
+teaching: 5
+exercises: 30
 ---
 
 
@@ -20,6 +20,12 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+
+::::::::::::::::::::::::::::::::::::: instructor
+### IMPORTANT NOTE: Timing of the lesson
+
+The time allocated to the challenges reflects the estimated duration for participants completing them for the first time. In Sprints 2 and 3, participants are expected to become more familiar with the process and GitHub tools, so completion times should decrease accordingly. For guidance on how much time to spend on each Sprint chapter, please refer to the outline and agenda chapter.
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## 4.1. Introduction
@@ -49,7 +55,7 @@ It's easy to edit the dates of a sprint by clicking directly on the start and en
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Create a Sprint in your GitHub Project.
+## Challenge 1: Create a Sprint in your GitHub Project (5 minutes)
 
 **Scrum Master:** In your [GitHub Project](../learners/reference.md#github-project), create a new Sprint/[Iteration](../learners/reference.md#iteration).
 
@@ -71,7 +77,7 @@ Normally the sprint start and end dates would be 4 weeks apart starting on the d
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items
+## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items (8 minutes)
 
 - As a team, work with your P.O. to define a clear Sprint Goal.
 - Review the product backlog and identify the candidate backlog items that will contribute to achieving the Sprint Goal.
@@ -81,9 +87,20 @@ Normally the sprint start and end dates would be 4 weeks apart starting on the d
 
 ::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: callout
+### REMINDER:
+
+Since you have already learned Planning Poker in Agile Fundamentals Course, the focus of this exercise is not on producing perfect estimates. Instead, concentrate on using the activity to practice GitHub features and collaboration within your team.
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: instructor
+### IMPORTANT NOTE
+
+Remember that since they have already learned Planning Poker, we will not spend much time on developing accurate estimates. Instead, focus on the activity itself and the use of GitHub features, as the purpose of this exercise is to practice GitHub functionality rather than estimation techniques.
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Estimate Stories with relative Story Points
+## Challenge 3: Estimate Stories with relative Story Points (10 minutes)
 - Look for a field in your project backlog called "Effort Estimate". (It should already exist in the Project, but might not be visible on the default view.) 
 You can have this field as a number, or modify it to use a "Single select" option to pre-define which values users can enter.
 - Obtain a packet of Planning Poker cards for your team, and divide them out between each [Development Team](../learners/reference.md#development-team) member.
@@ -94,13 +111,12 @@ You can have this field as a number, or modify it to use a "Single select" optio
 ::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 4: Validate Sprint Goal and Commit for the Next Sprint
+## Challenge 4: Validate Sprint Goal and Commit for the Next Sprint (7 minutes)
 
 - As a team, review the [Sprint Goal](../learners/reference.md#sprint-goal) and the identified backlog items against the Sprint Goal in light of your effort estimates.
 - If the sprint seems overloaded, discuss and negotiate with the P.O. to:
     - Remove or defer some backlog items
     - Adjust the Sprint Goal if necessary
-- Remember, For software-related projects, the first sprint should include the creation of a design and a C4 diagram as part of the product design. For non-software projects, this step can be skipped.
 - [Development Team](../learners/reference.md#development-team): decide together which [Issues](../learners/reference.md#issue-github) will be put into the next Sprint after finalising the Sprint Goal. It's better to overload the Sprint slightly, in case some Issues get blocked or they are completed quicker than expected. Any unfinished items can be moved into the following sprint at the next [Sprint Planning](../learners/reference.md#sprint-planning) session if they remain relevant.
 - Update the "Sprint" field for each Issue, in your [GitHub Project](../learners/reference.md#github-project) and set it to the new upcoming Sprint number (that your team added previously in Challenge 1).
 
