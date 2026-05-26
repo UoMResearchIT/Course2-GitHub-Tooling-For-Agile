@@ -132,6 +132,7 @@ The key question at this meeting is whether the latest Product [Increment](../le
 - Demonstrate the Product [Increment](../learners/reference.md#increment) to the P.O. and Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
 - Add any suggested improvements, missing work or issues identified during the review to the [Product Backlog](../learners/reference.md#product-backlog-backlog).
 - In early sprints, a demonstration might focus more on planning decisions, document structure or organisation of work rather than a fully completed product.
+- Celebrate the Development Team’s achievement by recognising and appreciating team members.
 
 ::::::::::::::::::::::::::::::::::::
 
