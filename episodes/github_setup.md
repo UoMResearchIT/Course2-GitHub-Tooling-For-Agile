@@ -1,7 +1,7 @@
 ---
 title: "Setting Up Your GitHub Repo and Project"
-teaching: 5
-exercises: 40
+teaching: 10
+exercises: 35
 ---
 
 ## 2.1. Outline
