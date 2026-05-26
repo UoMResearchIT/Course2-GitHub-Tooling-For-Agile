@@ -1,7 +1,7 @@
 ---
 title: "Sprint Retrospective"
-teaching: 2
-exercises: 8
+teaching: 4
+exercises: 6
 ---
 
 
@@ -88,7 +88,7 @@ In research environments and smaller projects, these meetings can be relatively 
 :::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Conduct a Sprint Retrospective
+## Challenge 1: Conduct a Sprint Retrospective (6 minutes)
 - As a team, get together and devise a list of what went well and what didn't go well.
 - **Scrum Masters:** make sure everyone is involved and gets a say and use metrics where appropriate.
 - Convert this into a list of actions to be done in the next sprint.
