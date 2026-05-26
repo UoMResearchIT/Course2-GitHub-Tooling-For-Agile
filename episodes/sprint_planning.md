@@ -20,6 +20,13 @@ exercises: 30
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: callout
+### IMPORTANT NOTE:
+
+You are already familiar with Agile and Scrum concepts. In this course, the focus is on applying that knowledge using the GitHub Project Board, not revisiting the theory.
+
+Pay attention to how Sprint Goals, estimation, and backlog management are implemented using GitHub features.
+:::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: instructor
 ### IMPORTANT NOTE: Timing of the lesson
