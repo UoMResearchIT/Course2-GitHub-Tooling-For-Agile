@@ -42,7 +42,7 @@ Having a GitHub account ready in advance will help ensure a smooth setup and par
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq 
 
-1. This course uses a template repository created by the course authors, which already contains some of pre-populated epics and user stories. You will need to create a new repository for your group using this template and ensure that all the pre-created epics and user stories are carried over into your new repository. This repository will then be used by your group throughout the course. Make sure to name the repository according to your group name.
+1. This course uses a template repository created by the course authors, which already contains some pre-populated user stories, and a template project which contains some pre-created epics and user stories carried over into your new repository. This repository will then be used by your group throughout the course. Make sure to name the repository according to your group name.
 2. See Facilitator responsibilities in [Learner Profiles](../profiles/profiles.html).
 3. You need to switch the course from “Learner View” to “Instructor View”, you can find the option on the top right corner. In “Instructor View”, you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
 
