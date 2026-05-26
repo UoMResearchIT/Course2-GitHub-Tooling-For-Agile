@@ -102,7 +102,7 @@ Please monitor timing closely, as there are multiple other topics to cover. Keep
 - Plan the Demo Sequence
   - Decide the order in which stories will be presented.
   - Assign team members to demonstrate each story.
-- **Scrum Master:** Make sure all development team memebrs are enegaed during this process.
+- **Scrum Master:** Make sure all development team memebers are engaged during this process.
 
 ::::::::::::::::::::::::::::::::::::
 
