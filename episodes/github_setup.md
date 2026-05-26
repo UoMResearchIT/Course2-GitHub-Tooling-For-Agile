@@ -4,7 +4,7 @@ teaching: 10
 exercises: 35
 ---
 
-## 2.1. Outline
+## Outline
 
 - For this activity to be more about the development process and not the product, the participants (hopefully) do not have to worry about learning a new or unfamiliar language or framework throughout the course as this would detract from achieving the learning outcomes.
 - Hence, we will use [a template repository](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) that will help us understand the agile process.
@@ -15,6 +15,15 @@ exercises: 35
 If any screenshots are difficult to read in dark mode, you can switch the course notes to light mode using the sun/moon icon in the top-right corner (next to "Learner View").
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
+
+## 2.1 Screen Sharing Setup for Scrum Master Activities (Facilitator Guidance)
+
+In some exercises, the Scrum Master is also required to share their screen. To manage this efficiently for in-person teams, we recommend that the facilitator sets up a Microsoft Teams call with their group so all participants can join.
+
+Throughout most of the course, the facilitator will share their screen. When a Scrum Master needs to present, they can share their screen via the Teams call, and the facilitator can display it on the main room screen.
+
+This approach should not create any difficulty for online sessions.
+
 
 ## 2.2. Template Repo
 
