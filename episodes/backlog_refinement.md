@@ -1,7 +1,7 @@
 ---
 title: "Backlog Refinement"
-teaching: 10
-exercises: 0
+teaching: 3
+exercises: 7
 ---
 
 
@@ -31,7 +31,7 @@ The main goals of backlog refinement are to help you:
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Refine your Backlogs
+## Challenge 1: Refine your Backlogs (7 minutes)
 
 - In your teams, look at the [Issues](../learners/reference.md#issue-github) in the [Product Backlog](../learners/reference.md#product-backlog) and see if you need to add any further ones based on what you now understand of the product, technical challenges and any new requirements.
 - Check if the priority levels of each Issue has changed:
@@ -50,12 +50,17 @@ Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Change
 
 ::::::::::::::::::::::::::::::::::::::::
 
+:::::::::::::::::::::::::::::::::::::::: callout 
+**7.2. Handling Mid-Sprint Requirement Changes ** : This section should be covered only once during the course, prior to the Sprint 3 Planning meeting.
+::::::::::::::::::::::::::::::::::::::::
+
+
 ## 7.2. Handling Mid-Sprint Requirement Changes 
 
 Changes to the [Sprint Backlog](../learners/reference.md#sprint-backlog), if it modifies the [Sprint Goal](../learners/reference.md#sprint-goal), are not permitted during a Sprint. However, in a research environment, where it is common for urgent and unforeseen tasks to arise at short notice, [Product Owners](../learners/reference.md#product-owner) may raise urgent new Issues. The [Development Team](../learners/reference.md#development-team), as owners of the [Sprint Backlog](../learners/reference.md#sprint-backlog), may choose to add new [Issues](../learners/reference.md#issue-github) to the sprint if they cannot wait for the next sprint. However, the [Development Team](../learners/reference.md#development-team) must ensure these [Issues](../learners/reference.md#issue-github) have an effort estimate and the total volume of work within the sprint remains constant. This essentially means that for every X story points added, X is removed by removing an [Issue](../learners/reference.md#issue-github) from the sprint backlog. 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Have any mid-sprint changes to requirements been announced?
+## Challenge 2: Have any mid-sprint changes to requirements been announced? (10 minutes)
 
 If the Stakeholders (course organisers) have announced any changes to requirements, then either:
 
