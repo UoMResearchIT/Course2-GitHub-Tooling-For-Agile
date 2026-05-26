@@ -1,7 +1,7 @@
 ---
 title: "Requirements Gathering"
 teaching: 10
-exercises: 0
+exercises: 50
 ---
 
 
@@ -56,7 +56,7 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Can you do it?
+## Challenge 1: Can you do it? (15 minutes)
 
    * Your facilitator will act in the **P.O.** role.
    * They will have drawn up a list of requirements. You need to :
@@ -142,7 +142,7 @@ It is important to write clear titles and descriptions for all [Issues](../learn
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 2: 
+## Challenge 2: (20 minutes)
 
 1. The facilitator, acting as **P.O.**, has interpreted the requirements from the previous challenge as user stories and put them into the repository that has been provided for you.  You need to add them to your [GitHub Project](../learners/reference.md#github-project) for the Collaborative Multicultural Recipe Book project.
 
@@ -204,11 +204,40 @@ An [Epic](../learners/reference.md#epic) field already exists in the template pr
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 3: 
-- Try adding more labels to the "Labels" field to group [Issues](../learners/reference.md#issue-github). For example, your team could add labels like: "Italian Cuisine", "Recipe Formatting", or "Translation", using the above instructions. 
-- Have a go at editing the "Epic" field and replacing the placeholder values by naming the Epics appropriately for your project.
-- Mark each new Issue with the relevant options in the "Label" and "Priority" fields. (Feel free to ask the Stakeholders (represented by the course Facilitators) their thoughts about the level of priority for each Issue.)
-- If any Issues belong to [Epics](../learners/reference.md#epic), have a go at assigning that Epic to the Issue.
+## Challenge 3: (15 minutes)
+
+### 1. Create additional labels
+
+Add new labels to help organise your [Issues](../learners/reference.md#issue-github).
+
+For example:
+
+* Italian Cuisine
+* Recipe Formatting
+* Translation
+
+Use labels to group related work items.
+
+### 2. Update Epics
+
+* Review the existing [Epics](../learners/reference.md#epic) in your project
+* Replace placeholder names with meaningful Epic titles for your project
+* Ensure Epics reflect major areas of work (e.g. cuisine types, recipe themes, or project structure)
+
+### 3. Classify Issues
+
+For each [Issue](../learners/reference.md#issue-github):
+
+* Assign relevant **Labels**
+* Set **Priority**
+* Link to an **[Epics](../learners/reference.md#epic)** (if applicable)
+
+If unsure, check with the **Product Owner (course facilitator)**.
+
+### Scrum Masters
+
+Ensure all team members are actively involved in the activity.
+
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
