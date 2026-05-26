@@ -5,7 +5,7 @@ title: "Setup"
 
 ## Prerequisites for Course Participants
 
-This course builds on the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course. Before attending this course, all participants are expected to complete the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course as a prerequisite.
+This course builds on the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course. Before attending this course, all participants are expected to complete the Agile Fundamentals course as a prerequisite.
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq 
 
