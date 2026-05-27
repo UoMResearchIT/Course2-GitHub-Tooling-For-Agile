@@ -46,7 +46,8 @@ In this course we include participants acting as a [Facilitator](../profiles/pro
 | 15:40-15:50   | Sprint 3: Retrospective |
 | 15:50-16:00   | Backlog Refinement |
 | 16:00-16:20   | Sprint 4: [Planning](../episodes/sprint_planning.md) |
-| 16:05-16:30   | Day Recap & Close |
+| 16:05-16:20   | End to End Demo Facilitator (Branch → PR → Review → Merge) |
+| 16:20-16:30   | Day Recap & Close |
 
 ## 1.3. Scrum Development Cycle Overview
 
