@@ -39,13 +39,12 @@ In this course we include participants acting as a [Facilitator](../profiles/pro
 | 13:00-14:10   | Sprint 2: Review |
 | 14:10-14:20   | Sprint 2: Retrospective |
 | 14:20-14:30  | Coffee & Questions |
-| 14:30-14:50   | Backlog Refinement & Mid Sprint Requirement Chnages|
-| 14:50-15:10   | Sprint 3: [Planning](../episodes/sprint_planning.md) |
-| 15:10-15:30   | Sprint 3: [Development Work](../episodes/sprint_development.md)|
-| 15:30-15:40   | Sprint 3: Review |
-| 15:40-15:50   | Sprint 3: Retrospective |
-| 15:50-16:00   | Backlog Refinement |
-| 16:00-16:20   | Sprint 4: [Planning](../episodes/sprint_planning.md) |
+| 14:30-14:40   | Backlog Refinement |
+| 14:40-15:00   | Sprint 3: [Planning](../episodes/sprint_planning.md) |
+| 15:00-15:35   | Sprint 3: [Development Work](../episodes/sprint_development.md) & Introduce Mid Sprint Requirement Changes|
+| 15:35-15:45   | Sprint 3: Review |
+| 15:45-15:55   | Short break |
+| 15:55-16:05   | Sprint 3: Retrospective |
 | 16:05-16:20   | End to End Demo Facilitator (Branch → PR → Review → Merge) |
 | 16:20-16:30   | Day Recap & Close |
 
