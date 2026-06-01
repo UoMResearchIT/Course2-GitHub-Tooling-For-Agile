@@ -2,6 +2,21 @@
 title: "Setup"
 ---
 
+No prior knowledge of GitHub is required to attend this course. Please see the prerequisites below for further details.
+
+## During this Course you will be:
+
+- Working as an Agile delivery team using GitHub as your project management tool
+- Creating and developing a **multicultural recipe collection** using GitHub Markdown files
+- Applying your existing Scrum knowledge in a practical, tool-based environment
+- Managing and delivering work through a shared GitHub repository
+
+
+## Important context
+
+- This workshop builds on your Agile Fundamentals knowledge.
+- The focus is not learning Agile or Scrum again, but applying it using GitHub.
+
 
 ## Prerequisites for Course Participants
 
