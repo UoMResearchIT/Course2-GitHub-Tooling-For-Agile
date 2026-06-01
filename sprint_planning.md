@@ -68,18 +68,13 @@ It's easy to edit the dates of a sprint by clicking directly on the start and en
 
 Although the workshop takes place in one day, we are using consecutive calendar dates to simulate separate sprints in GitHub. Because GitHub does not allow overlapping iteration dates, we will simulate three sprints across three consecutive calendar days:
 
-When creating each sprint:
-
-- Set Sprint 'Duration' to 'days'
-- Set the 'Duration' to '1' day
-
 Create the iterations as follows:
 
-- **Sprint 1 (Morning):** Start date: Today ; End date: Today
-- **Sprint 2 (Midday):** Start date: Tomorrow ; End date: Tomorrow
-- **Sprint 3 (Afternoon):** Start date: The day after tomorrow ; End date: The day after tomorrow
+- **Sprint 1 (Morning):** Start date: Yesterday ; End date: Yesterday
+- **Sprint 2 (Midday):** Start date: Today; End date: Today
+- **Sprint 3 (Afternoon):** Start date: Tomorrow ; End date: Tomorrow
 
-Normally the sprint start and end dates would be 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
+Normally the sprint start and end dates would be 2 or 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
 
 ::::::::::::::::::::::::::::::::::::
 
