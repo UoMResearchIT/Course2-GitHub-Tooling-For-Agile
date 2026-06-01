@@ -38,15 +38,11 @@ They are often chaired by the [Scrum Master](../learners/reference.md#scrum-mast
 - What changes can we make? (Actions)
 
 
-To encourage open and honest feedback, a degree of **anonymity** is recommended. If physical post-it notes have not been provided by the organisers, you may use [Microsoft Whiteboard](https://www.microsoft.com/en-gb/microsoft-365/microsoft-whiteboard/digital-whiteboard-app) for this purpose.
+To encourage open and honest feedback, a degree of **anonymity** can be introduced. If physical post-it notes have not been provided by the organisers, you can use [IdeaBoardz](https://ideaboardz.com/) for this purpose.
 
 ### Instructions for the Scrum Master:
-1. Log in to [Microsoft Whiteboard](https://whiteboard.cloud.microsoft/) using your **university account**
-2. Create a new whiteboard by selecting the **"Quick Retrospective"** template
-3. Share the whiteboard link with the team
-4. Enable anonymity:
- - Click on **Settings** in the top-right corner, then select **Authors**
- - Toggle off **"Show note authors"** to enable anonymity
+Please go to [IdeaBoardz](https://ideaboardz.com/), click on “Create My Own IdeaBoard,” select “Retrospective,” and share the generated link with your team.
+
 
 > **Note:** It should be an assessment of the process and NOT of individuals. The output should be agreed recommendations to improve ways of working and could even result in related Tasks being added to the next Sprint.
 
