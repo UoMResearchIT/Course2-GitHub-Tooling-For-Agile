@@ -70,11 +70,11 @@ Although the workshop takes place in one day, we are using consecutive calendar 
 
 Create the iterations as follows:
 
-- **Sprint 1 (Morning):** Start date: Today ; End date: Today
-- **Sprint 2 (Midday):** Start date: Tomorrow ; End date: Tomorrow
-- **Sprint 3 (Afternoon):** Start date: The day after tomorrow ; End date: The day after tomorrow
+- **Sprint 1 (Morning):** Start date: Yesterday ; End date: Yesterday
+- **Sprint 2 (Midday):** Start date: Today; End date: Today
+- **Sprint 3 (Afternoon):** Start date: Tomorrow ; End date: Tomorrow
 
-Normally the sprint start and end dates would be 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
+Normally the sprint start and end dates would be 2 or 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
 
 ::::::::::::::::::::::::::::::::::::
 
