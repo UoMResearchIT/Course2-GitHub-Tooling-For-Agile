@@ -46,12 +46,12 @@ what Epics are and how to incorporate them in your project, see the [Requirement
 
 :::::::::::::::::::::::::::::::::::::::: instructor
 
-Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Changes’, and the related content during Sprint 2. You have allocated an additional 10 minutes for this in Sprint 2, as shown in the agenda.
+Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Changes’, and the related content during Sprint 3. You have allocated an additional 10 minutes for this in Sprint 3, as shown in the agenda.
 
 ::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::: callout 
-**7.2. Handling Mid-Sprint Requirement Changes ** : This section should be covered only once during the course, prior to the Sprint 3 Planning meeting.
+**7.2. Handling Mid-Sprint Requirement Changes ** : This section should be covered only once during the course, in Sprint 3 Backlog Refinement.
 ::::::::::::::::::::::::::::::::::::::::
 
 
