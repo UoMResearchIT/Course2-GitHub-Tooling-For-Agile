@@ -4,6 +4,12 @@ teaching: 5
 exercises: 0
 ---
 
+::::::::::::::::::::::::::::::::::::::::::: instructor
+
+Please read the section (Important) below to set the stage before starting work to avoid confusion about why they are not using branches and PR etc
+
+:::::::::::::::::::::::::::::::::::::::::::
+
 ## Important
 
 ### This workshop focuses on GitHub as an Agile Project Management tool
