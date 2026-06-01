@@ -4,6 +4,61 @@ teaching: 5
 exercises: 0
 ---
 
+## Important
+
+### This workshop focuses on GitHub as an Agile Project Management tool
+
+NOT as a software engineering platform.
+
+
+### During the workshop you will practice:
+
+* Planning and tracking work using a Scrum-style Kanban board (GitHub Project Board)
+* Creating and managing Product Backlog Items (Issues) on GtiHub
+* Defining Epics and User Stories on GtiHub
+* Organising work using labels, statuses, and workflow columns on GtiHub
+* Collaborating through issue comments and @mentions on GtiHub
+* Applying the Definition of Done (DoD) on GtiHub
+
+
+### How you will use GitHub repositories:
+
+You will use GitHub repositories to store recipe Markdown (.md) files, working directly in the GitHub browser interface.
+
+
+### We will NOT be teaching:
+
+* Repository cloning
+* Branching strategies
+* Pull Requests (PRs)
+* Merge conflict resolution
+* Git command line tools
+
+
+### Why?
+
+The focus is on Agile project management within a one-day course.
+
+* Participants come from different backgrounds
+* We want to minimise technical overhead
+* The focus is Agile delivery and collaboration using GitHub
+  — NOT software engineering workflows
+
+### Peer reviews will still happen:
+
+* Using comments and @mentions inside Issues
+* Tracked visually through the Kanban board
+
+### Additional awareness session:
+
+A short facilitator-led demo of branching and PR workflows will be shown at the end of the course for awareness only.
+
+
+
+------------------------------------------ 
+
+
+
 ## 1.1. Outline
 
 You’ll be working as part of a [Scrum Team](../learners/reference.md#scrum-team) for the duration of the course, completing a short [micro-project](../learners/rse_request_doc.md) together. The way roles are assigned is intentionally flexible so that you can reflect on how Scrum might be introduced and adapted in your own teams.
