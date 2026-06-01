@@ -46,12 +46,12 @@ what Epics are and how to incorporate them in your project, see the [Requirement
 
 :::::::::::::::::::::::::::::::::::::::: instructor
 
-Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Changes’, and the related content during Sprint 3. You have allocated an additional 10 minutes for this in Sprint 3, as shown in the agenda.
+Introduce participants to section 7.2, ‘Handling Mid-Sprint Requirement Changes’, this section should be covered only once during the course. In Sprint 3, you can introduce it during the development phase, just as participants are about to start the work, and then present them with a requirement change scenario. There are extra 10 minutes for this is given in Sprint 3 development chapter (see Agenda).
 
 ::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::: callout 
-**7.2. Handling Mid-Sprint Requirement Changes ** : This section should be covered only once during the course, in Sprint 3 Backlog Refinement.
+**7.2. Handling Mid-Sprint Requirement Changes ** : This section should be covered only once during the course, in Sprint 3 you can introduce it during sprint 3 development phase.
 ::::::::::::::::::::::::::::::::::::::::
 
 
