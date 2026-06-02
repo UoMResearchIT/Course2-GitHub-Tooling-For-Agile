@@ -20,6 +20,22 @@ exercises: 30
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: instructor
+## IMP: Before you proceed!
+
+Please make sure, when acting as the Product Owner, that team members work on different `.md` files during the exercise so assign them work that follow this during sprint planning. Since we won't be using branches or pull requests, having multiple people edit the same file could cause merge conflicts.
+
+For example:
+
+* Person 1 works on `italian-recipe.md`
+* Person 2 works on `indian-recipe.md`
+* Person 3 works on `british-recipe.md`
+
+This way, everyone can work independently without overwriting each other's changes.
+
+:::::::::::::::::::::::::::::::::::::
+
+
 ::::::::::::::::::::::::::::::::::::: callout
 ### IMPORTANT NOTE:
 
