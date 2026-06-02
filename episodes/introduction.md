@@ -6,10 +6,11 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::: instructor
 
-Please read the section (Important) below to set the stage before starting work to avoid confusion about why they are not using branches and PR etc
+Please read the section (callout: Important) below to set the stage before starting work to avoid confusion about why they are not using branches and PR etc
 
 :::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::: callout
 ## Important
 
 ### This workshop focuses on GitHub as an Agile Project Management tool
@@ -59,9 +60,8 @@ The focus is on Agile project management within a one-day course.
 
 A short facilitator-led demo of branching and PR workflows will be shown at the end of the course for awareness only.
 
+:::::::::::::::::::::::::::::::::::::::::::
 
-
------------------------------------------- 
 
 
 
