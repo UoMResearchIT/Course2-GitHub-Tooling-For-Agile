@@ -2,7 +2,9 @@
 title: "Setup"
 ---
 
-No prior knowledge of GitHub is required to attend this course. Please see the prerequisites below for further details.
+::::::::::::::::::::::::::::::::: callout
+No prior knowledge of GitHub is required to attend this course. Please see the pre-requisites below for further details.
+:::::::::::::::::::::::::::::::::
 
 ## During this Course you will be:
 
@@ -14,13 +16,13 @@ No prior knowledge of GitHub is required to attend this course. Please see the p
 
 ## Important context
 
-- This workshop builds on your Agile Fundamentals knowledge.
+- This workshop builds on your [Agile Fundamentals](https://uomresearchit.github.io/Agile-Fundamentals-Training/) course knowledge.
 - The focus is not learning Agile or Scrum again, but applying it using GitHub.
 
 
 ## Prerequisites for Course Participants
 
-This course builds on the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course. Before attending this course, all participants are expected to complete the Agile Fundamentals course as a prerequisite.
+This course builds on the [Agile Fundamentals](https://uomresearchit.github.io/Agile-Fundamentals-Training/) course. Before attending this course, all participants are expected to complete the Agile Fundamentals course as a prerequisite.
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq 
 
