@@ -43,12 +43,7 @@ date: 2026-04-26
 
 * Select Issues from the Sprint backlog
 * Assign Issues and update their status (e.g., In Progress, Blocked)
-* Use comments to track progress, assumptions, and dependencies
-* Create feature branches and link them to Issues
-* Maintain traceability between branches and Issues
-* Raise pull requests (PRs) and assign reviewers
-* Review PRs, approve changes, or request updates
-* Merge approved PRs and close Issues while keeping the backlog updated
+* Use comments to track progress, assumptions, dependencies, and assign reviewers
 
 
 
