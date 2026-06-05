@@ -7,7 +7,7 @@ exercises: 35
 ## Outline
 
 - For this activity to be more about the development process and not the product, the participants (hopefully) do not have to worry about learning a new or unfamiliar language or framework throughout the course as this would detract from achieving the learning outcomes.
-- Hence, we will use [a template repository](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) that will help us understand the agile process.
+- Hence, we will use a repository provided by your facilitator that will help us understand the agile process.
 - There is also a [GitHub Projects template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) that we will use, the link to which is also provided below when you need to set up your project board for this training.
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -61,8 +61,8 @@ __Scrum Masters__:
 
 While completing this challenge, you should __screen share__ and talk your Development Team through each step. Point out where to find key elements in the GitHub interface and explain what you're doing as you go. This will help ensure your team understands the process and can follow it in future.
 
-- Access your template repo in GitHub
-  - Open the repo that has been provided to you by the facilitator.
+- Access your repository in GitHub
+  - Open the repository that has been provided to you by the facilitator.
 
 - Create your GitHub Project
   - Open the [training project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1)
@@ -127,7 +127,7 @@ If you have any problems, remember that you can ask your team mates or the facil
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
-- There is a [repository template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository) which should be used as the basis of all GitHub Repositories during this course.
+- A repository should be provided by your facilitator for you to work on during this course.
 - There is a [project template](https://github.com/orgs/UoMResearchIT/projects/270/views/1) which should be used as the basis of all GitHub Projects.
 - Some additional setup is required to new repos and projects, specifically the importing of rulesets and the addition of workflows respectively.
 - Your newly created project can be linked to your repos via their "Projects" tab.

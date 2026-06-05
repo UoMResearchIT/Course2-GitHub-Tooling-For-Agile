@@ -9,7 +9,7 @@ date: 2026-04-26
 
 ### 1. Setting Up Your GitHub Repository and Project
 
-* Create GitHub repositories from templates
+* GitHub repositories can be created from templates
 * Create GitHub Projects from templates
 * Link repositories to projects
 * Clone repositories and set up local environments

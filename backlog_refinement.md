@@ -21,7 +21,7 @@ exercises: 7
 
 
 ## 7.1. Introduction
-To recap from [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in [Backlog Refinement Chapter](..external/Agile-Fundamentals-Training/episodes/backlog_refinement.md) you learnt. 
+To recap from [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/) in [Backlog Refinement Chapter](https://uomresearchit.github.io/Agile-Fundamentals-Training/backlog_refinement.md) you learnt. 
 
 The main goals of backlog refinement are to help you:
 
