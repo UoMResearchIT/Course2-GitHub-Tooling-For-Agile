@@ -52,7 +52,7 @@ The time allocated to the challenges reflects the estimated duration for partici
 
 
 ## 4.1. Introduction
-A recap from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/): At the beginning of each sprint cycle, the [Development Team](../learners/reference.md#development-team), [Scrum Master](../learners/reference.md#scrum-master)(This could be a Project Manager in your team, depending on how your team operates) and [Product Owner](../learners/reference.md#product-owner) will attend a [Sprint Planning](../learners/reference.md#sprint-planning) meeting, to agree the scope of the upcoming [Sprint](../learners/reference.md#sprint). 
+A recap from the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/): At the beginning of each sprint cycle, the [Development Team](../learners/reference.md#development-team), [Scrum Master](../learners/reference.md#scrum-master)(This could be a Project Manager in your team, depending on how your team operates) and [Product Owner](../learners/reference.md#product-owner) will attend a [Sprint Planning](../learners/reference.md#sprint-planning) meeting, to agree the scope of the upcoming [Sprint](../learners/reference.md#sprint). 
 
 
 - The [Scrum Master](../learners/reference.md#scrum-master) (Project Manager) chairs the meeting, ensures the procedure is followed and gets everyone to agree the sprint's start and end dates.
@@ -64,7 +64,7 @@ A recap from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pag
     - If the Sprint Goal is too large or too small, the Development Team negotiates adjustments with the Product Owner. Once updated, the tasks relevant to the new Sprint Goal are finalised for inclusion in the upcoming sprint.
     - If the Sprint Goal matches the team’s capacity, no update is needed, and the selected tasks are simply added to the upcoming sprint.
 
-In short, the main steps involved in the sprint planning meeting, which you learned in detail in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under [Sprint Planning chapter](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#33-conduct-the-sprint-planning-meeting), are as follows:
+In short, the main steps involved in the sprint planning meeting, which you learned in detail in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/) under [Sprint Planning chapter](https://uomresearchit.github.io/Agile-Fundamentals-Training/sprint_planning.md#33-conduct-the-sprint-planning-meeting), are as follows:
 
 1. Define the Sprint Goal
 2. Identify candidate backlog items
@@ -90,7 +90,7 @@ Create the iterations as follows:
 - **Sprint 2 (Midday):** Start date: Today; End date: Today
 - **Sprint 3 (Afternoon):** Start date: Tomorrow ; End date: Tomorrow
 
-Normally the sprint start and end dates would be 2 or 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
+Normally the sprint start and end dates would be 2 or 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning) - this will be dependent on the project team. 
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -124,7 +124,7 @@ You can have this field as a number, or modify it to use a "Single select" optio
 - In-person: Obtain a packet of Planning Poker cards for your team, and divide them out between each [Development Team](../learners/reference.md#development-team) member.
 - Online: [Scrum Master](../learners/reference.md#scrum-master), use [Scrum Poker Online](https://www.scrumpoker-online.org/en/) to set up an instant room, and share the link with the [Development Team](../learners/reference.md#development-team).
 (Each [Developer](../learners/reference.md#developer) should have a full set of agreed numbers.)
-- Then, for each [Issue](../learners/reference.md#issue-github) identified as a candidate for the Sprint Goal in Challenge 2 (starting with the highest priority ones), collaboratively decide on the required effort in story points using the Planning Poker steps covered in [3.3.3 Estimate Stories with Relative Story Points](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#333estimate-stories-with-relative-story-points) in Course 1 (Agile Fundamentals).
+- Then, for each [Issue](../learners/reference.md#issue-github) identified as a candidate for the Sprint Goal in Challenge 2 (starting with the highest priority ones), collaboratively decide on the required effort in story points using the Planning Poker steps covered in [3.3.3 Estimate Stories with Relative Story Points](https://uomresearchit.github.io/Agile-Fundamentals-Training/sprint_planning.md#333estimate-stories-with-relative-story-points) in Course 1 (Agile Fundamentals).
 - Populate the "Effort Estimate" field with this value.
 - You can stop once you have estimated all identified candidate items related to the Sprint Goal.
 ::::::::::::::::::::::::::::::::::::
@@ -137,6 +137,7 @@ You can have this field as a number, or modify it to use a "Single select" optio
     - Remove or defer some backlog items
     - Adjust the Sprint Goal if necessary
 - [Development Team](../learners/reference.md#development-team): decide together which [Issues](../learners/reference.md#issue-github) will be put into the next Sprint after finalising the Sprint Goal. It's better to overload the Sprint slightly, in case some Issues get blocked or they are completed quicker than expected. Any unfinished items can be moved into the following sprint at the next [Sprint Planning](../learners/reference.md#sprint-planning) session if they remain relevant.
+- As we are not using branches or pull requests on this course, please make sure as much as you can that individual developers are working on different files during the upcoming Sprint.
 - Update the "Sprint" field for each Issue, in your [GitHub Project](../learners/reference.md#github-project) and set it to the new upcoming Sprint number (that your team added previously in Challenge 1).
 
 ::::::::::::::::::::::::::::::::::::
