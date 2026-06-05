@@ -39,7 +39,7 @@ This way, everyone can work independently without overwriting each other's chang
 
 ## 3.1. Introduction
 
-As covered in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) in the [Product Discovery chapter](../external/Agile-Fundamentals-Training/episodes/requirements.md), 
+As covered in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/) in the [Product Discovery chapter](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md), 
 
 > “In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.”
 
@@ -49,7 +49,7 @@ Building on that knowledge from basic Agile, in our research environments where 
 
 For this course, we have created a request document that mimics the less formally structured requirements often seen in research environments where Agile practices are not yet well established. Rather than providing a formal Agile Product Vision, customers may instead supply requirements in a simple document format. During this course, you will use this document to extract and interpret the customer requirements.
 
-Also, as we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of stakeholders and is responsible for defining and owning end-user requirements. The P.O. then breaks these requirements down into a set of high-level, prioritised [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task), which we will see in this chapter how to enter as new items in the [GitHub Project](../learners/reference.md#github-project).
+Also, as we learned in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/), the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of stakeholders and is responsible for defining and owning end-user requirements. The P.O. then breaks these requirements down into a set of high-level, prioritised [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task), which we will see in this chapter how to enter as new items in the [GitHub Project](../learners/reference.md#github-project).
 
 These items (known as [Issues](../learners/reference.md#issue-github) in GitHub terminology) can also be linked to larger bodies of work called [Epics](../learners/reference.md#epic). The [GitHub Project template](https://github.com/orgs/UoMResearchIT/projects/270) that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
 
@@ -57,7 +57,7 @@ As part of [Sprint Planning](../learners/sprint_planning.md), the [Development T
 
 ##  3.2. Requirements Prioritisation using MoSCoW
 
-As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation frameworks [[you can see list here](https://www.atlassian.com/agile/product-management/prioritization-framework)], but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](../external/Agile-Fundamentals-Training/episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) for more details or for recap.
+As we learned in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/), requirements need to be prioritised by the [Product Owner](../learners/reference.md#product-owner) (P.O.) to prepare the product backlog for the sprint planning meeting. There are many prioritisation frameworks [[you can see list here](https://www.atlassian.com/agile/product-management/prioritization-framework)], but the one we learned and used in the Agile Fundamentals course is MoSCoW, which we will also use in this course. Please see the [Prioritise Stories using MoSCoW section in the Agile Fundamentals Course](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md#22115-prioritisation-of-user-stories--release-planning) for more details or for recap.
 
 As a quick recap, MoSCoW stands for:
 
@@ -78,7 +78,7 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 1. **Assign Priorities:**
 
-   * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs. You can do this on a whiteboard or sheet of paper.
+   * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs. You can do this on a whiteboard (physical or digital) or sheet of paper.
    * Present the MuSCoW priorities to the Facilitator representing stakeholders acting as P.O.
    * Use the [Request Document](../learners/rse_request_doc.md#request-document-for-micro-project) as a guide. 
 
@@ -89,7 +89,7 @@ As the purpose of this course is to help you become proficient in using GitHub a
 :::::::::::::::::::::::::::::::::::::
 
 ##  3.3. Epics
-As we learned in the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under the [Identify Epics (Steps) from User Activities section](../external/Agile-Fundamentals-Training/episodes/requirements.md#22113-identify-epics-steps-from-user-activities), Epics are large bodies of work that take multiple sprints to complete. They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple sprints. The [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/270) created by course authors that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
+As we learned in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/) under the [Identify Epics (Steps) from User Activities section](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md#22113-identify-epics-steps-from-user-activities), Epics are large bodies of work that take multiple sprints to complete. They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple sprints. The [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/270) created by course authors that you will be using during this course provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
 
 ##  3.4. Breaking Requirements Down into User Stories and Tasks
 ![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
@@ -99,7 +99,7 @@ Figure source: [https://www.atlassian.com/agile/project-management/epics-stories
 Next we can begin to consider how these high-level requirements can be translated into [Issues](../learners/reference.md#issue-github) residing in our [GitHub Project](../learners/reference.md#github-project). In [Scrum](../learners/reference.md#scrum), [Functional Requirements](../learners/reference.md#functional-requirements) are expressed as [User Stories](../learners/reference.md#user-story), requirements written from the perspective of an end-user.
 
 #### A User Story Template and Some Examples
-What defines a User Story is the way it is expressed. As a recap from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/) under the [Identify Epics (Steps) from User Activities section](../external/Agile-Fundamentals-Training/episodes/requirements.md#22113-identify-epics-steps-from-user-activities), User Stories should use a consistent structure:
+What defines a User Story is the way it is expressed. As a recap from the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/) under the [Identify Epics (Steps) from User Activities section](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md#22113-identify-epics-steps-from-user-activities), User Stories should use a consistent structure:
 
 ```
 As a <user role>,
@@ -115,7 +115,7 @@ Where possible, requirements must be written as user stories and recorded in the
 
 ##  3.5. Definition of Done
 
-Since you have already completed the ‘**Team Definition of Done**’ exercise in the [Agile Fundamentals course](../external/Agile-Fundamentals-Training/episodes/sprint_planning.md#330definition-of-done-dod) and are aware of what the team’s "_Definition of Done_" is, we won’t repeat that excercise here. 
+Since you have already completed the ‘**Team Definition of Done**’ exercise in the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/sprint_planning.md#330definition-of-done-dod) and are aware of what the team’s "_Definition of Done_" is, we won’t repeat that excercise here. 
 
 **NOTE:** For the purposes of this course, your **Definition of Done** is that **each task must be peer reviewed before its status is changed to Done on the GitHub project board.**
 
@@ -150,7 +150,7 @@ Below is an example of some [User Stories](../learners/reference.md#user-story) 
 | ------------- | ----------------------------------------------------------|
 | 1             | As a contributor, I want a standard Markdown recipe template, so that all recipes are consistent and easy to edit and publish |
 | 1             | As a project editor, I want a defined folder and filename structure, so that recipes are easy to organise and locate by cuisine. |
-| 1             | As a community contributor, I want clear submission guidelines, so that I know how to format and submit my recipe correctly. |
+| 1             | As a contributor, I want clear submission guidelines, so that I know how to format and submit my recipe correctly. |
 
 
 It is important to write clear titles and descriptions for all [Issues](../learners/reference.md#issue-github) being added. If you need to add an Issue quickly, you can begin with just a title, but other details should be added as early as possible. For example, a good description that makes it clear what the Issue is about and what its [Definition of Done](../learners/reference.md#definition-of-done) is.
@@ -195,7 +195,7 @@ It is important to write clear titles and descriptions for all [Issues](../learn
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-The steps in this course may feel different to you from the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/), but remember that the purpose of this course is not to repeat the [Agile Fundamentals course](https://fluffy-carnival-z2my5yg.pages.github.io/). You have already learned core Agile principles there. Since this is a one-day course, our focus is instead on how we can use GitHub as a tool for Agile project management, allowing more time to practice GitHub features while still applying Agile concepts at a higher level.
+The steps in this course may feel different to you from the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/), but remember that the purpose of this course is not to repeat the [Agile Fundamentals course](https://uomresearchit.github.io/Agile-Fundamentals-Training/). You have already learned core Agile principles there. Since this is a one-day course, our focus is instead on how we can use GitHub as a tool for Agile project management, allowing more time to practice GitHub features while still applying Agile concepts at a higher level.
 
 ::::::::::::::::::::::::::::::::::::: 
 

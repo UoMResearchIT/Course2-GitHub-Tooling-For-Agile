@@ -42,7 +42,7 @@ If you get stuck because you are waiting on some other task/Issue to complete, u
 
 
 ## 5.3. Keeping Your Team Updated
-Every [GitHub Issues](../learners/reference.md#issue-github) has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
+Every [GitHub Issue](../learners/reference.md#issue-github) has a comments box where you can type notes or assumptions. You can also mention or tag teammates to ask questions by using the `@` symbol followed by their username (like `@JohnDoe`). They will receive a notification so they can jump in and reply.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -60,7 +60,7 @@ This workshop is not about producing a flawless, perfect final product. This is 
 ## Challenge 2: Work on your active task and keep it updated
 
 - Go to your repository on GitHub and open the file you need to work on for this sprint.  
-- If the file does not yet exist, use the template text to create it (see [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template): creating .md files directly in GitHub). If you have already created it, use the **Pencil (Edit) icon** to update/edit it (see how to edit .md files directly on the GitHub in [Guide](../episodes/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).  
+- If the file does not yet exist, use the template text to create it (see[Guide](../learners/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-1-how-to-create-a-new-file-using-the-template): creating .md files directly in GitHub). If you have already created it, use the **Pencil (Edit) icon** to update/edit it (see how to edit .md files directly on the GitHub in [Guide](../learners/how_to_create_and%20edit%20_files%20_directly_on_github.md#part-2-how-to-edit-and-update-an-existing-file)).  
 - Save your work using the green **Commit changes** button. This acts as a permanent “save point” so the team can track progress.
 
 - While working on your task, use the **Issue comments** to:

@@ -22,7 +22,7 @@ exercises: 10
 
 
 ## 6.1. Introduction
-In this episode, you will prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review). This is a recap from the [Agile Fundamentals Course](https://fluffy-carnival-z2my5yg.pages.github.io/), where you learned that a typical sprint review includes:
+In this episode, you will prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review). This is a recap from the [Agile Fundamentals Course](https://uomresearchit.github.io/Agile-Fundamentals-Training/), where you learned that a typical sprint review includes:
 
 1. Demonstration of completed work
 2. Feedback collection
@@ -41,7 +41,7 @@ At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-mas
 
 ### Recap: Rlease Planning
 
-In the Agile Fundamentals course under [Release Plan section](../external/Agile-Fundamentals-Training/episodes/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, you will learn how GitHub can be used to organise, track, and present completed work through GitHub Releases.
+In the Agile Fundamentals course under [Release Plan section](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, you will learn how GitHub can be used to organise, track, and present completed work through GitHub Releases.
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ### 6.2.1. Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review on GitHub

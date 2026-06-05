@@ -23,7 +23,7 @@ exercises: 6
 
 ## Introduction
 
-A recap from the [Agile Fundamentals](https://fluffy-carnival-z2my5yg.pages.github.io/) course, where you learned in the [Sprint Retrospective](../external/Agile-Fundamentals-Training/episodes/sprint_retro.md) chapter that:
+A recap from the [Agile Fundamentals](https://uomresearchit.github.io/Agile-Fundamentals-Training/) course, where you learned in the [Sprint Retrospective](https://uomresearchit.github.io/Agile-Fundamentals-Training/sprint_retro.md) chapter that:
 
 - Sprint retrospectives are regular meetings that take place at the end of every sprint.
 
