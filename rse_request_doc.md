@@ -22,7 +22,6 @@ The recipe book will be compiled from contributions by community members, result
 The collection will be organized by cuisine type (e.g., Italian, Indian, Mexican, Japanese) and will follow a consistent structure and style, ensuring that every recipe is easy to read, follow, and reproduce. Contributors will be asked to provide their recipes in Markdown format to ensure uniformity and ease of editing.
 
 The project will focus exclusively on:
-
 - Content gathering (recipes, introductions, and images)
 - Organization and categorization (correct classification by cuisine)
 - Editing and proofreading for accuracy and clarity
