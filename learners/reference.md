@@ -91,7 +91,7 @@ Information that the [Scrum Team](#scrum-team) and [Stakeholders](#stakeholder) 
 A fancy name for meetings really and are also called scrum events. They are essentially activities undertaken by the scrum team and the stakeholders with a strict cadence and agenda for each one.
 
 ### Scrum Master
-The facilitator of scrum. In the RSE department, the G7 RSE, in their project manager role and owner of the project from the RSE side of the engagement, will carry out the scrum master role.
+The facilitator of scrum. In the RSE department, the G7 RSE, in their project manager role and owner of the project from the RSE side of the engagement, will carry out the scrum master role. Ideally this person will have some experience in using GitHub, but if not then the training facilitator will be able to guide them.
 
 ### Scrum Pillars
 These pillars lay the foundation for the scrum framework and are:    
