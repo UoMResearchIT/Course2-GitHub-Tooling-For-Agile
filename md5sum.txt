@@ -14,7 +14,7 @@
 "episodes/sprint_retro.md" "fbead386d105db45ea35f0ce14cbb28a" "site/built/sprint_retro.md" "2026-06-05"
 "episodes/backlog_refinement.md" "3f11b24fa2d139ddea7934fde653dc7a" "site/built/backlog_refinement.md" "2026-06-05"
 "instructors/instructor-notes.md" "cae72b6712578d74a49fea7513099f8c" "site/built/instructor-notes.md" "2026-05-15"
-"learners/setup.md" "dd907cfc936ca1b1c7b65c8479eab59b" "site/built/setup.md" "2026-06-08"
+"learners/setup.md" "9fc13bc5bec0dd27691983e0c64b43ff" "site/built/setup.md" "2026-06-08"
 "learners/reference.md" "c6623e3f2bc46b3e6996bf3e7f50c254" "site/built/reference.md" "2026-06-08"
 "learners/rse_request_doc.md" "184cf10438e1942ab409f636b0ba885f" "site/built/rse_request_doc.md" "2026-06-08"
 "learners/how_to_create_and edit _files _directly_on_github.md" "c18a1aad87da4e1b81549279f04835eb" "site/built/how_to_create_and edit _files _directly_on_github.md" "2026-06-08"
