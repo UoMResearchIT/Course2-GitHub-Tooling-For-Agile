@@ -125,8 +125,6 @@ Since you have already completed the ‘**Team Definition of Done**’ exercise 
 
 Clearly communicate to participants what the Definition of Done is for this course, and keep reminding them throughout. Since the course is short, we will not repeat what they learned in the Agile Fundamentals course, and instead will provide a pre-defined Definition of Done.
 
-**NOTE:** For the purposes of this course, your **Definition of Done** is that **each task must be peer reviewed before its status is changed to Done on the GitHub project board.**
-
 :::::::::::::::::::::::::
 
 
