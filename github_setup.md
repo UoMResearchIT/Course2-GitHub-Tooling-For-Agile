@@ -35,7 +35,7 @@ There is a repository template that has been specifically created for this cours
 
 **INSTRUCTOR NOTE: Creating a Repository from the Template**
 
-New repositories should be created from this [template](https://github.com/UoMResearchIT/Agile-Methods-Training-Template-Repository).
+New repositories should be created from this [template](https://github.com/UoMResearchIT/GitHub-Tooling-For-Agile-Template-Repository).
 
 Please read the README file in the template repository before creating the repository for your group. It explains how to correctly generate a new repository from the template, including ensuring that all pre-populated issues created by the course authors are copied into your new repository.
 
