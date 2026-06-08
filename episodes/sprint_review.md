@@ -138,7 +138,7 @@ The key question at this meeting is whether the latest Product [Increment](../le
 
 
 ::::::::::::::::::::::::::::::::::::: callout
-Relax: Don't forget, your team only had limited time to complete the Sprint work. The aim of this course is to learn how Agile practices and GitHub tools support collaboration and project organisation not how to write good Recipie Book.
+Relax: Don't forget, your team only had limited time to complete the Sprint work. The aim of this course is to learn how Agile practices and GitHub tools support collaboration and project organisation not how to write good Recipe Book.
 :::::::::::::::::::::::::::::::::::::
 
 

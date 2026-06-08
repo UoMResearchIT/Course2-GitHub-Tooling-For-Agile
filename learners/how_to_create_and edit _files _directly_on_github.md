@@ -17,7 +17,7 @@ Follow these steps when you need to create a brand new project file for the firs
 
 ### Step 2: Go Inside Your Target Folder
 
-1. Look at your file list and **click on the specific folder** where your file belongs (for example: the `recipies` or `documentation` folder).
+1. Look at your file list and **click on the specific folder** where your file belongs (for example: the `recipes` or `documentation` folder).
 2. Make sure you are inside the folder before moving to the next step!
 
 ### Step 3: Create the New File
