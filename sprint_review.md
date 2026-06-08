@@ -39,7 +39,7 @@ At the end of every sprint the [Scrum Master](../learners/reference.md#scrum-mas
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-### Recap: Rlease Planning
+### Recap: Release Planning
 
 In the Agile Fundamentals course under [Release Plan section](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.md#3-plan-release), you learned how to plan a release and worked toward delivering your first release, also known as a Minimum Viable Product (MVP). In this course, you will learn how GitHub can be used to organise, track, and present completed work through GitHub Releases.
 ::::::::::::::::::::::::::::::::::::::::::::::::
