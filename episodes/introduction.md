@@ -21,11 +21,11 @@ NOT as a software engineering platform.
 ### During the workshop you will practice:
 
 * Planning and tracking work using a Scrum-style Kanban board (GitHub Project Board)
-* Creating and managing Product Backlog Items (Issues) on GtiHub
-* Defining Epics and User Stories on GtiHub
-* Organising work using labels, statuses, and workflow columns on GtiHub
-* Collaborating through issue comments and @mentions on GtiHub
-* Applying the Definition of Done (DoD) on GtiHub
+* Creating and managing Product Backlog Items (Issues) on GitHub
+* Defining Epics and User Stories on GitHub
+* Organising work using labels, statuses, and workflow columns on GitHub
+* Collaborating through issue comments and @mentions on GitHub
+* Applying the Definition of Done (DoD) on GitHub
 
 
 ### How you will use GitHub repositories:
