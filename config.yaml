@@ -60,6 +60,7 @@ contact: 'adina.rahim@manchester.ac.uk'
 
 # Order of episodes in your lesson
 episodes:
+- learning_objectives.md
 - introduction.md
 - github_setup.md
 - requirements.md
