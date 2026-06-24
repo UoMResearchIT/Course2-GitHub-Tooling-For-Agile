@@ -12,7 +12,6 @@ date: 2026-04-26
 * GitHub repositories can be created from templates
 * Create GitHub Projects from templates
 * Link repositories to projects
-* Clone repositories and set up local environments
 * Use GitHub Issues and Kanban boards
 * Track Epics, User Stories, and Tasks on the GitHub Project board
 
