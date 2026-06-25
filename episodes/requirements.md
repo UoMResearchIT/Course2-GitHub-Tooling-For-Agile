@@ -71,20 +71,16 @@ As the purpose of this course is to help you become proficient in using GitHub a
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Can you do it? (15 minutes)
+## Challenge 1: Understanding the Product (15 minutes)
 
-   * Your facilitator will act in the **P.O.** role.
-   * They will have drawn up a list of requirements. You need to :
+- Your facilitator will act in the **Product Owner (PO)** role.
+- They will provide you with the [Request Document](../learners/rse_request_doc.md#request-document-for-micro-project), which contains the product details. Your tasks are to:
 
-1. **Assign Priorities:**
+  - Read and understand the project.
+  - Identify and note down the key requirements and any assumptions you make on paper.
+  - Ask the Product Owner clarifying questions if any requirements are unclear.
 
-   * Assign MuSCoW categories to each requirement based on your interpretation of stakeholder needs. You can do this on a whiteboard (physical or digital) or sheet of paper.
-   * Present the MuSCoW priorities to the Facilitator representing stakeholders acting as P.O.
-   * Use the [Request Document](../learners/rse_request_doc.md#request-document-for-micro-project) as a guide. 
-
-2. **Further Instructions:**
-
-   * **Scrum Masters:** Ensure that all members of the team are involved.
+- **Scrum Masters:** Ensure that all team members are actively involved in the discussion and have an opportunity to contribute.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -155,9 +151,9 @@ It is important to write clear titles and descriptions for all [Issues](../learn
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 2: (20 minutes)
+## Challenge 2: Building and Prioritising the Product Backlog on GitHub (20 minutes)
 
-1. The facilitator, acting as **P.O.**, has interpreted the requirements from the previous challenge as user stories and put them into the repository that has been provided for you.  You need to add them to your [GitHub Project](../learners/reference.md#github-project) for the Collaborative Multicultural Recipe Book project.
+1. The facilitator, acting as the Product Owner (PO), has already created several requirements as GitHub Issues in the repository provided to you. Your task is to add these Issues to your [GitHub Project](../learners/reference.md#github-project) for the **Collaborative Multicultural Recipe Book** project.
 
 2. **Add Stories and Tasks to GitHub Project:**
 
@@ -182,7 +178,8 @@ It is important to write clear titles and descriptions for all [Issues](../learn
 
 4. **Adding or Updating Requirements:**
 
-   - You can add new requirements if they come up during discussion with the Stakeholders (represented by the Facilitators), in addition to re-evaluating and MuSCoWing the existing ones.
+* You may add new requirements that emerge during discussions with stakeholders (represented by the facilitators), alongside reviewing and re-prioritising the existing requirements using the MoSCoW method.
+* Any requirements identified during **Challenge 1** that are not already included in the pre-populated GitHub Issues can be created as new issues and added to the GitHub repository.
   
 **Further Instructions:**
 
@@ -217,7 +214,7 @@ An [Epic](../learners/reference.md#epic) field already exists in the template pr
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 3: (15 minutes)
+## Challenge 3: Organise and Refine Your Product Backlog on GitHub (15 minutes)
 
 ### 1. Create additional labels
 
