@@ -214,7 +214,7 @@ An [Epic](../learners/reference.md#epic) field already exists in the template pr
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
-## Challenge 3: (15 minutes)
+## Challenge 3: Organise and Refine Your Product Backlog on GitHub (15 minutes)
 
 ### 1. Create additional labels
 
