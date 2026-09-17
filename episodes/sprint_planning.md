@@ -121,8 +121,8 @@ Remember that since they have already learned Planning Poker, we will not spend 
 ## Challenge 3: Estimate Stories with relative Story Points (10 minutes)
 - Look for a field in your project backlog called "Effort Estimate". (It should already exist in the Project, but might not be visible on the default view.) 
 You can have this field as a number, or modify it to use a "Single select" option to pre-define which values users can enter.
-- In-person: Obtain a packet of Planning Poker cards for your team, and divide them out between each [Development Team](../learners/reference.md#development-team) member.
-- Online: [Scrum Master](../learners/reference.md#scrum-master), use [Scrum Poker Online](https://www.scrumpoker-online.org/en/) to set up an instant room, and share the link with the [Development Team](../learners/reference.md#development-team).
+- In-person: [Scrum Master](../learners/reference.md#scrum-master), obtain a packet of Planning Poker cards for your team from the facilitator, and give one set to each [Development Team](../learners/reference.md#development-team) member.
+- Online: [Scrum Master](../learners/reference.md#scrum-master), use [Scrum Planning Poker for Agile Teams](https://scrumpokerplanning.eu/en/) to set up an instant room, and share the link with the [Development Team](../learners/reference.md#development-team).
 (Each [Developer](../learners/reference.md#developer) should have a full set of agreed numbers.)
 - Then, for each [Issue](../learners/reference.md#issue-github) identified as a candidate for the Sprint Goal in Challenge 2 (starting with the highest priority ones), collaboratively decide on the required effort in story points using the Planning Poker steps covered in [3.3.3 Estimate Stories with Relative Story Points](https://uomresearchit.github.io/Agile-Fundamentals-Training/sprint_planning.md#333estimate-stories-with-relative-story-points) in Course 1 (Agile Fundamentals).
 - Populate the "Effort Estimate" field with this value.
