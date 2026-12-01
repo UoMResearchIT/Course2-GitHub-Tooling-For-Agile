@@ -2,6 +2,14 @@
 title: "Setup"
 ---
 
+This course is adapted from [*Agile Methods for RSE*](https://github.com/UoMResearchIT/Course2-GitHub-Tooling-For-Agile/blob/main/README.md#references), which was originally designed for Research Software Engineers (RSEs) at the University of Manchester.
+
+It has been extensively adapted by [👤 Adina Rahim](https://github.com/Adina-Rahim) for both technical and non-technical digital Research Technical Professionals (dRTPs), with a focus on transferable Scrum practices. Institution-specific and coding-based elements have been replaced with a non-technical project to make the course accessible and relevant to a broader audience.
+
+The course is designed to complement the [*Agile Fundamentals Course*](https://uomresearchit.github.io/Agile-Fundamentals-Training/), which is recommended as a prerequisite.
+
+This adaptation and development were led by [Adina Rahim](https://github.com/Adina-Rahim), with contributions from [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131), [Andrew Gait](https://github.com/andrewgait), [Ann Gledson](https://github.com/AnnAnnFryingPan), and [Aman Goel](https://github.com/amangoel185).
+
 ::::::::::::::::::::::::::::::::: callout
 No prior knowledge of GitHub is required to attend this course. Please see the pre-requisites below for further details.
 :::::::::::::::::::::::::::::::::
