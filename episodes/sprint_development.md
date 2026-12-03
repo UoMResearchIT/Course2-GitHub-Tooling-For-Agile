@@ -52,7 +52,7 @@ This workshop is not about producing a flawless, perfect final product. This is 
 - Any mistakes or typos provide great examples of things you can add to the backlog to fix later.
 - Any breakdown in team organization provides a perfect talking point for your next **Sprint Retrospective** meeting.
 - Continuous improvement is the main goal!
-
+- Some of the goals that may have been provided in the initial request document or by your Product Owner may be "stretch goals" that can't fully be achieved in the time you have available in the current sprint. These are also often good candidates for [Backlog Refinement](../learners/reference.md#backlog-refinement) in a future sprint.
 ::::::::::::::::::::::::::::::::::::: 
 
 
